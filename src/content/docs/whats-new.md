@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: de76333 -->
+<!-- last-portal-commit: 761a708 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-11-30T09:04:06Z -->
+<!-- last-flag-check: 2026-11-30T09:54:11Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,15 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## November 2026
+
+### 30 November
+
+- **Pick a banner's image from thumbnails.** The New banner and Edit banner
+  dialogs now show your image library as thumbnails instead of a list of file
+  names, with an Upload button that adds an image and selects it without
+  leaving the dialog. Past twelve images a name filter appears, and an edited
+  banner whose image has been deleted says so. See
+  [Creating a banner](/targeting/banners/#creating-a-banner).
 
 ### 27 November
 

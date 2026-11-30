@@ -21,8 +21,9 @@ text are offered alongside them and neither is required.
 
 The image follows the same rules as any [signature image](/signatures/images/):
 PNG or JPG, no SVG, sized sensibly since it is attached to every message anyone
-sends while the window is open. It is chosen from the images already uploaded, so
-upload it under Images first if it is not there yet.
+sends while the window is open. You pick it from thumbnails of the images
+already in your library, or upload a new one from the same dialog without
+going to Images first.
 
 The campaign name is how the banner is listed and how its clicks are reported, so
 it is worth naming for the campaign rather than for the file.
@@ -33,23 +34,37 @@ falls back to the campaign name, so a recipient reading with images switched off
 sees something rather than nothing.
 
 You need a role with campaign banners (Admin, Marketing, or a custom role given
-it), and the image must already be uploaded under Images. The Image list is read
-from Images, which needs the templates capability that the Admin and Editor roles
-hold, so somebody with the Marketing role alone sees a permissions error, then an
-Image list that reads "No images uploaded yet", and cannot create a banner. Give them the Editor role as well, or have an Admin
-create it. Once it exists they can preview it, test it, and edit everything
-about it except the image.
+it). Picking or uploading the image also needs the templates capability, which
+the Admin and Editor roles hold, because the thumbnails are your image library.
+Somebody with the Marketing role alone sees a permissions error, then an empty
+Image box that reads "No images uploaded yet", and cannot create a banner. Give
+them the Editor role as well, or have an Admin create it. Once it exists they
+can preview it, test it, and edit everything about it except the image.
 
 1. Open Banners in the portal sidebar.
 2. Choose New banner.
 3. Enter a Campaign name.
-4. Pick the image from the Image list.
+4. Under Image, select the thumbnail of the image you want. A tick marks the
+   one selected, and the file name sits under each thumbnail. To use a new
+   image, choose Upload, pick a PNG or JPG of up to 1 MB, and wait for the
+   button to change back from Uploading…. The new image is selected for you.
 5. Enter a Click-through URL if the banner should be clickable, and Alt text
    if the campaign name is not the right description of it.
 6. Under Placement, choose Below the signature or Above the signature.
 7. Pick the Time zone the window should be read in.
 8. Set Starts and Ends. The end has to be after the start.
 9. Choose Create banner.
+
+Once your library holds more than twelve images, a Filter by name box appears
+above the thumbnails. The image already selected stays in view whatever you
+type. Create banner and Save changes stay unavailable while an upload is still
+going, so the banner cannot be saved with the old image by mistake.
+
+An upload from this dialog goes into the same library as the
+[Images view](/signatures/images/#uploading), under the same rules: the same
+file name rules apply, a file with a name already in the library replaces that
+image everywhere it is used, and the upload is recorded in the
+[change log](/monitoring/change-log/).
 
 The banner appears in the list with its Status alongside, Scheduled until its
 window opens. It goes live at the start time and signatures pick it up
@@ -79,7 +94,8 @@ the image, the link, the alt text, the placement and the window.
 
 1. Open Banners in the portal sidebar.
 2. Choose Edit on the banner's row.
-3. Change what needs changing. Starts and Ends show the window in the time
+3. Change what needs changing. To change the image, select a different
+   thumbnail or choose Upload. Starts and Ends show the window in the time
    zone the banner was scheduled in, not in yours.
 4. Choose Save changes.
 
@@ -90,12 +106,18 @@ changes. A banner that is scheduled, paused or ended saves without asking.
 The portal confirms with "Banner saved", and the edit is written to the
 [change log](/monitoring/change-log/) with what moved.
 
+If the banner's image has since been deleted from Images, the dialog says so
+under the thumbnails, naming the missing file, and asks you to pick another
+image.
+
 Moving the window of an ended banner so that it covers now puts it back on
 signatures immediately, the same as creating it would.
 
 Somebody with the Marketing role alone can edit a banner but cannot give it a
-different image, for the same reason they cannot create one: the Image list is
-empty for them. Leave Image alone and the banner keeps the picture it has.
+different image, for the same reason they cannot create one: they cannot see
+the image library. Because the library looks empty to them, the dialog also
+says the banner's image is no longer in the library. That is not true; leave
+Image alone and the banner keeps the picture it has.
 
 This page used to say a banner could not be edited in the portal and had to be
 deleted and created again. That stopped being true in October 2026.
