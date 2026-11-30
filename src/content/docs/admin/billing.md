@@ -66,9 +66,12 @@ Note that [attribute coverage](/monitoring/attribute-coverage/) counts shared
 mailboxes, because they still need a signature. Its total will not match your
 seat count, and that is expected.
 
-A daily job syncs your seat count to the subscription. Quantity changes do not
-trigger a mid-cycle invoice, so drift never produces a surprise charge partway
-through a month.
+A daily job syncs your seat count to the subscription. If you pay Tophhie Cloud
+directly, a change to your [cost management](/admin/cost-management/) list also
+triggers a recount about a minute later, so the subscription follows the list the
+same day rather than the next morning. Several changes in a row are counted once,
+after the last of them. Quantity changes do not trigger a mid-cycle invoice, so
+drift never produces a surprise charge partway through a month.
 
 Your organisation is counted on its own rather than as one pass through a list of
 every customer, so nobody else's directory problem reaches your invoice. A count
@@ -363,25 +366,36 @@ Two things can stand in for it:
 
 | Situation | What the page shows |
 | --- | --- |
-| Tophhie Cloud corrected your seat count during the day, or a cancelled subscription was reactivated | That newer count, because it is more recent than the night's |
+| You changed your cost management list during the day, Tophhie Cloud corrected your seat count, or a cancelled subscription was reactivated | That newer count, because it is more recent than the night's |
 | No count from the last 26 hours, for example your first day, or a night when Microsoft Graph could not be read | A count taken there and then from your directory, as the page always used to |
 
 Next to the figure, "synced" and a date say when the count last reached your
 subscription. A partner-managed client's sentence ends ", counted" followed by
 the date of the count it is quoting.
 
-The practical effect is that a change made today shows on the Billing view
-tomorrow. A leaver, a new licence or a mailbox you have just
-[excluded](/admin/cost-management/) is reflected after the next nightly count,
-not the moment you reload. The Cost management view still reads your directory
-when you open it, so it shows the change straight away, and the two can
-disagree until the night has passed. That is expected, and the invoice follows
-the nightly figure either way.
+The practical effect depends on what changed:
+
+- A mailbox you add to or remove from your
+  [cost management list](/admin/cost-management/), a group you add, remove or
+  resync there, or a switch of list mode, is recounted about a minute later if
+  you pay Tophhie Cloud directly. Reload the Billing view after a minute or so to
+  see the new figure. On a direct subscription the page's description says so:
+  seats are counted nightly "and again about a minute after any change to your
+  cost management list".
+- A leaver or a new licence in your directory is reflected after the next
+  nightly count, not the moment you reload.
+- If your organisation is billed through a partner, every change waits for the
+  nightly count, including cost management changes.
+
+The Cost management view reads your directory when you open it, so it shows a
+change straight away, and the two can disagree until the recount or the night
+has passed. That is expected, and the invoice follows the counted figure either
+way.
 
 Under the seat figure, See which mailboxes these are opens the
 [Billed mailboxes](/admin/cost-management/#seeing-who-is-billed) tab of Cost
 management, which lists them by name. It reads your directory live too, so it
-can be a day ahead of the figure above it.
+can be ahead of the figure above it until the next count.
 
 ### Seat history
 

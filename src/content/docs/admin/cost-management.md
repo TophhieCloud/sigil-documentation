@@ -486,11 +486,18 @@ The table shows up to 100 rows at a time. On a larger estate it says how many
 it is leaving out, and the filter or the CSV gets you the rest.
 
 The list is read live from your directory, while the seat figure on the
-Billing view, and on your invoice, comes from the count taken overnight. A
-mailbox licensed or excluded today shows here now and in the seat figure
-tomorrow, and the tab says so. If your organisation is not billed per seat, the
-tab says nothing is charged for these mailboxes, though they still count as
-seats.
+Billing view, and on your invoice, comes from a stored count. What the tab says
+about that depends on how you are billed:
+
+- **You pay Tophhie Cloud directly.** Sigil recounts your seats about a minute
+  after any change to your cost management list. The tab says the billing count
+  "updates about a minute after you change your list". A mailbox newly licensed
+  in your directory still waits for the nightly count.
+- **You are billed through a partner.** The count is taken overnight, so a
+  change made today may not show in the billing figure until tomorrow, and the
+  tab says so.
+- **Your organisation is not billed per seat.** The tab says nothing is charged
+  for these mailboxes, though they still count as seats.
 
 When the list is held and you change the cost management list, it is fetched
 again, so the names and the figures beside them never disagree. If your
@@ -525,8 +532,8 @@ are back in.
 | --- | --- |
 | The signature stops | Immediately. The next compose is refused |
 | The signature comes back | At the next compose, or up to ten minutes later for somebody who was composing while excluded |
-| The seat count changes | At the next daily seat sync |
-| The Billing view's seat figure | After the next nightly count. This view shows the change at once, so the two disagree until then |
+| The seat count changes | About a minute after your last change if you pay Tophhie Cloud directly. Several changes in a row are counted once, after the last. Partner-billed organisations wait for the next nightly count |
+| The Billing view's seat figure | Once that count has run: about a minute later for a direct subscription, the next morning for a partner-billed one. This view shows the change at once, so the two disagree until then |
 | The price changes | On your next invoice |
 
 Seat changes never produce a mid-cycle invoice or a credit, so excluding twenty

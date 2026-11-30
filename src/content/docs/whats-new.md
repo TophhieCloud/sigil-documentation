@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 761a708 -->
+<!-- last-portal-commit: 26083f5d -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-11-30T09:54:11Z -->
+<!-- last-flag-check: 2026-11-30T16:57:12Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,12 @@ are available to every organisation.
 
 ### 30 November
 
+- **Seat count follows your cost management list within a minute.** If you pay
+  Tophhie Cloud directly, adding or removing a mailbox or group on your cost
+  management list now triggers a seat recount about a minute later, so the
+  Billing view and your subscription show the new figure the same day instead
+  of the next morning. Partner-billed organisations still wait for the nightly
+  count. See [When the seat figure was counted](/admin/billing/#when-the-seat-figure-was-counted).
 - **Pick a banner's image from thumbnails.** The New banner and Edit banner
   dialogs now show your image library as thumbnails instead of a list of file
   names, with an Upload button that adds an image and selects it without
