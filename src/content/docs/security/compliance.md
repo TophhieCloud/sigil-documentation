@@ -110,9 +110,11 @@ address. Requests about the records Tophhie Cloud controls go to
 `privacy@usesigil.app`, and are answered within one month.
 
 Sigil makes no decision about a person by automated means. It does not profile
-individuals, score them, or decide anything about them without a human, so the
-right not to be subject to a solely automated decision has nothing to bite on
-here. That is worth stating plainly in a review, because a product that reads a
+individuals or decide anything about them without a human, so the right not to
+be subject to a solely automated decision has nothing to bite on here. If your
+organisation turns on satisfaction surveys, the scores come from the people your
+staff write to. Sigil reports them to your organisation per mailbox and draws no
+conclusion from them; what to do with them is your decision. That is worth stating plainly in a review, because a product that reads a
 directory and renders per-person output invites the question.
 
 ## Data processing agreement
@@ -148,6 +150,11 @@ browser session.
 The agreement is versioned. When a revised version is published, an organisation
 whose record still names the earlier one is prompted at the top of every portal
 page until the version on record is the one in force.
+
+The version in force is dated 1 December 2026. It added satisfaction survey
+ratings, and the comments recipients can leave with them, to the data the
+agreement covers. An organisation that accepted an earlier version sees the
+prompt again.
 
 The prompt is a prompt rather than a gate. Nothing stops working while it is
 outstanding, and it can be put off for the rest of the browser session, but it

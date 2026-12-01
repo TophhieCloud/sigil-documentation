@@ -60,9 +60,10 @@ delivery.
 The version you accept is made of two dates, the partner agreement's and the
 [data processing agreement's](/security/compliance/), because accepting one
 accepts the other on the footing described below. A revision to either asks every
-partner to accept again. The partner agreement is dated 22 September 2026, when it
-added the add-on terms in clause 6 described below. The data processing agreement
-is dated 24 September 2026.
+partner to accept again. Both are dated 1 December 2026. That revision named
+customer satisfaction surveys as a second add-on in clause 6, and added survey
+ratings to the data the DPA covers. If you accepted before 1 December, an Owner
+needs to accept again before your team can manage clients.
 
 ## You accept two documents, not one
 
@@ -102,8 +103,9 @@ tighten to match.
 ## What clause 6 says about add-ons
 
 Clause 6 is the billing clause, and it gained a paragraph on add-ons in the
-September 2026 revision. Four commitments are worth knowing before you enable
-one.
+September 2026 revision. Since 1 December 2026 it names two add-ons: the
+[branded link domain](/monitoring/branded-link-domain/) and customer
+satisfaction surveys. Four commitments are worth knowing before you enable one.
 
 An add-on is enabled for a client by you. Your clients cannot enable one
 themselves while you manage them, and Tophhie Cloud does not bill them for one
@@ -115,7 +117,8 @@ discount applies to it.
 
 Disabling an add-on for a client ends the charge for that client and removes what
 it provided. For the branded link domain, that means the client's hostname goes
-and their links return to the shared one.
+and their links return to the shared one. For satisfaction surveys, it means the
+rating strip leaves the client's signatures.
 
 No price appears in the agreement text. Like the per-mailbox rate, an add-on's
 price lives in the portal, so changing it is not a change to the agreement and
