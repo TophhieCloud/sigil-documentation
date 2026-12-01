@@ -310,6 +310,30 @@ The result is that Sigil can tell you a link was clicked 84 times and cannot tel
 you by whom. That is a property of what is stored rather than a policy about who
 may look.
 
+## Satisfaction survey ratings
+
+Only an organisation with the
+[satisfaction surveys](/monitoring/satisfaction-surveys/) add-on records
+ratings. A rating is about a member of your staff, given by somebody they wrote
+to, so it is personal data about the person rated.
+
+Each rating stores the mailbox rated, the score and the scale it was given on,
+the template the strip appeared in, the time, and the same coarse descriptors a
+link click gets: a device class, a browser family and the referring host name.
+If your organisation turns comments on, the comment is stored exactly as the
+recipient wrote it. Nothing is added to it and nothing is worked out from it,
+but it holds whatever they chose to type, which may include their name.
+
+No IP address, full user agent or referring URL is stored. The strip's link is
+the same in every message a mailbox sends, so a rating can't be traced to a
+recipient or a message.
+
+Individual ratings and comments are deleted after 13 months. Daily totals per
+mailbox are kept while your organisation uses Sigil, and are deleted with
+everything else if it is deprovisioned.
+
+Sigil reports the scores to your organisation and draws no conclusion from them.
+
 ## The contact card endpoint
 
 Where a template offers a [contact card link](/signatures/contact-card/), that

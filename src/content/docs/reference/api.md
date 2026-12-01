@@ -422,6 +422,9 @@ templates capability. See
 | `PUT /api/admin/profile-fields/:key` | Admin token, settings capability | Change a field's label, help, type or availability. `enabled: false` hides it and keeps everyone's values |
 | `DELETE /api/admin/profile-fields/:key` | Admin token, settings capability | Delete a field and every value stored against it. Irreversible |
 | `GET/PUT /api/admin/rules` | Admin token, rules capability | Assignment rules, replaced as one ordered list |
+| `GET/PUT /api/admin/rules/survey` | Admin token, rules capability | [Survey rules](/monitoring/satisfaction-surveys/#survey-rules), replaced as one ordered list of up to 100. Each rule has a `name`, a `kind`, a `value` and `csat` set to `show` or `hide`. The write answers 402 when the surveys add-on is not held |
+| `GET/PUT /api/admin/csat` | Admin token, settings capability | [Survey settings](/monitoring/satisfaction-surveys/#choosing-your-survey-settings). A write is a partial update of `question`, `scale`, `lowLabel`, `highLabel`, `faceStyle`, `collectComments`, `thankYou`, `alertEmail` and `alertBelow` |
+| `PUT /api/admin/templates/:id/csat` | Admin token, templates capability | Turn a template's survey switch on or off with `{ "enabled": true }` or `false` |
 | `POST /api/admin/rules/simulate` | Admin token, rules capability | Dry-run the saved rules against one mailbox |
 | `GET /api/admin/rules/groups/search` | Admin token, rules capability | The same group name search, reachable without cost management: how a group name becomes the object id a group rule matches on. Returns an empty list below two characters, and 502 if the directory permission for groups was never granted |
 | `GET/POST /api/admin/banners`, `PUT/DELETE /api/admin/banners/:id` | Admin token, banners capability | Campaign banners. `PUT` is a partial update, and any change to `startsAt` or `endsAt` must carry `timezone` with it |
@@ -472,6 +475,10 @@ tenant answers 404. See [assignment rules](/targeting/assignment-rules/#testing-
 | `GET /api/admin/links` | Admin token, analytics capability | Click totals per tracked link, with a 30-day trend series on each |
 | `GET /api/admin/links/overview` | Admin token, analytics capability | One window of tenant-wide analytics: daily series, campaign rollup, device, client and referrer splits, hour-of-day grid, and the clicks-per-1,000 rate |
 | `GET /api/admin/links/detail/:slug` | Admin token, analytics capability | The same shape for one link |
+| `GET /api/admin/csat/overview` | Admin token, analytics capability | One window of [satisfaction survey](/monitoring/satisfaction-surveys/) figures: totals, daily series, per person, per template and the score split. Takes `days` from 7 to 365, default 30, and an optional `template` |
+| `GET /api/admin/csat/comments` | Admin token, analytics capability | Survey comments, newest first. Takes `days`, `template`, `mailbox`, `limit` (up to 200) and `before`, a cursor for the next older page |
+| `GET /api/admin/csat/people` | Admin token, analytics capability | One person's survey figures. Takes `mailbox` and `days` |
+| `GET /api/admin/csat/export.csv` | Admin token, analytics capability | The survey responses in a window as CSV, oldest first, with ratings that looked automated included and flagged |
 
 Both analytics routes take a `days` query parameter. It is clamped to between 7
 and 365 rather than rejected, and defaults to 30, so a stale bookmark returns a
@@ -521,6 +528,8 @@ telemetry.
 | `GET /api/admin/billing/seat-history` | Admin token, billing capability | The organisation's [seat history](/admin/billing/#seat-history), oldest first, one row per UTC day: licensed mailboxes, prepaid mailboxes and the quantity billed. Pass `days` from 1 to 2200, default 90. `billedQuantity` is null on a day nothing was billed, such as a day billed through a partner. Counts only |
 | `GET /api/admin/billing/adjustments` | Admin token, billing capability | Credits and corrections applied to the account, newest first, each with its category and the reason |
 | `POST /api/admin/billing/addons/link-domain` | Admin token, billing capability | Buy or drop the branded link domain add-on. Refused for a partner-managed client, for an organisation with no live subscription, and until the billing profile and a means of payment are in place. Dropping it removes the domain |
+| `POST /api/admin/billing/addons/csat` | Admin token, billing capability | Buy or drop the [satisfaction surveys](/monitoring/satisfaction-surveys/) add-on, on the same terms as the branded link domain. Dropping it keeps settings, rules and recorded ratings. Not reachable with an API key |
+| `POST /api/admin/billing/addons/csat/trial` | Admin token, billing capability | Start the add-on's 7-day free trial. Direct customers only, once per organisation. Not reachable with an API key |
 | `GET /api/admin/exclusions` | Admin token, cost management capability | The cost management list and the mode that says how it is read: the individually listed mailboxes, each annotated with whether it still resolves in the directory and whether it was billable, the listed groups, the totals across both, and the seats the list bills |
 | `PUT /api/admin/exclusions/mode` | Admin token, cost management capability | Switch between exclusion mode and inclusion mode. Refused while anything is on the list |
 | `POST /api/admin/exclusions` | Admin token, cost management capability | Put one mailbox or many on the list, with an optional note. In exclusion mode that excludes them, in inclusion mode it includes them |
@@ -568,6 +577,7 @@ tenant. They live under `/api/admin/partner`.
 | `GET /clients` | The managed client list |
 | `POST /clients/:tenantId/release` | Release a client back to direct billing |
 | `POST /clients/:tenantId/addons/link-domain` | Enable or disable the [branded link domain](/monitoring/branded-link-domain/) add-on for one client. Disabling removes their domain. Needs the manage permission and an accepted agreement |
+| `POST /clients/:tenantId/addons/csat` | Enable or disable the [satisfaction surveys](/monitoring/satisfaction-surveys/) add-on for one client. Needs the manage permission and an accepted agreement |
 | `GET /invites` | Outstanding client invitations |
 | `POST /invites` | Issue one, returning the consent link and optionally mailing it |
 | `DELETE /invites/:token` | Revoke a pending invitation |

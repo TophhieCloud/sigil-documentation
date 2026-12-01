@@ -18,10 +18,10 @@ capabilities it was given.
 | Capability | Covers | Admin | Editor | Marketing | Viewer | Compliance | Billing |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Templates and signatures | Library, editor, drafts, versions, staged rollouts, images, import and export, preview, download, test email | Yes | Yes | No | No | No | No |
-| Assignment rules | Which template each group or person gets, the org-wide role assignments, [pausing delivery](/signatures/pausing-delivery/), and simulating a mailbox against the rules | Yes | No | No | No | No | No |
+| Assignment rules | Which template each group or person gets, the org-wide role assignments, [pausing delivery](/signatures/pausing-delivery/), and simulating a mailbox against the rules. Also [survey rules](/monitoring/satisfaction-surveys/#survey-rules) | Yes | No | No | No | No | No |
 | Campaign banners | Scheduled promotional banners | Yes | No | Yes | No | No | No |
 | Compliance footers | Legal and disclaimer footers, and [whether a template carries one](/targeting/footers/#keeping-the-footer-off-a-signature) | Yes | No | No | No | Yes | No |
-| Link click analytics | Click tracking and its reports | Yes | No | Yes | Yes | No | No |
+| Link click analytics | Click tracking and its reports, and the [Feedback page](/monitoring/satisfaction-surveys/#the-feedback-page) | Yes | No | Yes | Yes | No | No |
 | Monitoring | Activity feed, attribute coverage, audit log | Yes | Yes | No | Yes | Yes | No |
 | Users and roles | Invite and remove users, and give roles that hold no more than your own | Yes | No | No | No | No | Yes |
 | Billing | Plan, seats, subscription, billing profile and [add-ons](/admin/billing/#add-ons) | Yes | No | No | No | No | Yes |

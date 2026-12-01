@@ -85,6 +85,17 @@ It covers your own mailbox and nothing else. A signature added while you send
 from a shared mailbox is recorded against the shared mailbox, so it does not show
 here.
 
+## Ratings from the people you email
+
+If your organisation uses [satisfaction surveys](/monitoring/satisfaction-surveys/),
+a "What recipients said" card shows on this page. It covers the last 30 days:
+how many ratings you received, their
+average out of 5, the share rated 4 or 5, and up to 50 comments. Nothing on it
+says who rated you. Your organisation's administrators see the same figures on
+their Feedback page.
+
+The card only appears while your organisation holds the surveys add-on.
+
 ## Fixing something you cannot edit here
 
 Ask your IT team. Everything in the read-only panel comes from your Microsoft 365

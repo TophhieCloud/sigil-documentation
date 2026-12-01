@@ -214,9 +214,11 @@ is revoked.
 
 ## Enabling an add-on for a client
 
-Some features cost extra and are not included in the per-mailbox rate. There is
-one today, the [branded link domain](/monitoring/branded-link-domain/), which
-serves a client's tracked links from a hostname of their own.
+Some features cost extra and are not included in the per-mailbox rate. There are
+two: the [branded link domain](/monitoring/branded-link-domain/), which serves a
+client's tracked links from a hostname of their own, and
+[customer satisfaction surveys](/monitoring/satisfaction-surveys/), which put a
+rating strip under the client's chosen signatures.
 
 Enable it from the client's row menu on the Clients view, under Enable branded
 link domain… Owners, Admins and Technicians can, and the current
@@ -250,8 +252,32 @@ it.
 Both directions are recorded in your partner audit log and in the client's own
 [change log](/monitoring/change-log/), attributed to you rather than to them.
 
-See [partner billing](/partners/billing/#add-ons-on-a-client) for how it is
-charged.
+### Customer satisfaction surveys for a client
+
+Owners, Admins and Technicians can enable it, once the current
+[partner agreement](/partners/agreement/) is accepted.
+
+1. Open Clients in the portal sidebar.
+2. Open the Client actions menu on the client's row.
+3. Choose Enable customer satisfaction surveys…
+4. Choose Enable in the confirmation.
+
+The confirmation says it is added to your monthly invoice at your partner rate
+from today. Unlike the branded link domain, it is charged from the day you
+enable it, not from when the client sets anything up. The client's
+administrators then choose which signatures carry the strip and set up the
+survey on their Feedback page.
+
+To take it off, choose Disable customer satisfaction surveys from the same menu
+and confirm with Disable. The strip comes off the client's signatures on the
+next render, and ratings already recorded stay readable until they expire.
+
+A partner-managed client can't buy the add-on or start a free trial of it
+themselves; their Billing view tells them to ask you. Free trials aren't
+available for your own organisation either.
+
+See [partner billing](/partners/billing/#add-ons-on-a-client) for how add-ons
+are charged.
 
 ## Taking over an existing tenant
 

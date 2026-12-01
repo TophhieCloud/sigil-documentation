@@ -42,7 +42,7 @@ A design is a tree of blocks on a canvas.
 | Divider | A horizontal rule |
 | Spacer | Vertical space |
 | HTML | An escape hatch for markup the blocks do not cover |
-| Rating strip | Reserves a spot for a satisfaction survey add-on that is not yet available. It adds nothing to a signature |
+| Rating strip | Marks where the [satisfaction survey](/monitoring/satisfaction-surveys/) strip goes, for organisations with the add-on |
 
 Rows are how you get side-by-side layouts, such as a logo on the left and contact
 details on the right. Columns can be sized as a percentage of the row or at a
@@ -52,10 +52,13 @@ The QR code and Photo blocks behave differently from the rest, because the image
 each one produces depends on who is sending. See
 [per-user images](/signatures/per-user-images/).
 
-The Rating strip tile is on the rail for every organisation, but the add-on it
-belongs to is not on sale yet. A design can hold the block safely. When the
-signature is built, Sigil removes it and leaves nothing in its place, so the
-people who receive the email never see it.
+The Rating strip block places the
+[satisfaction survey](/monitoring/satisfaction-surveys/) strip; it doesn't turn
+it on. The strip shows only where the template's survey switch or a survey rule
+says so, and only while your organisation holds the add-on. The question, scale
+and labels come from the Feedback page. Where the strip isn't showing, the block
+leaves nothing in the signature. A design without the block gets the strip after
+the signature, above any compliance footer.
 
 ### Adding a block
 

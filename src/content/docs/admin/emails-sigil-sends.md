@@ -348,6 +348,21 @@ either that a card is about to be needed would be wrong. So is a suspended
 organisation, and one whose deletion is already scheduled, on the grounds that a
 payment reminder is not their most relevant news.
 
+### Satisfaction surveys
+
+The [satisfaction surveys](/monitoring/satisfaction-surveys/) add-on sends three
+kinds of message.
+
+| Message | When | Who gets it |
+| --- | --- | --- |
+| Your free trial of customer satisfaction surveys ends on a named day | Two days before a free trial ends, in the morning | The same people as the billing notices |
+| Your free trial of customer satisfaction surveys has ended | When the trial ends without being bought. It says nothing was charged and that settings and ratings are kept | The same people as the billing notices |
+| Low rating for a named mailbox | Each time a rating at or below your alert line comes in | The one alert address in your survey settings, if you set one |
+
+The low rating alert names the mailbox, the score and any comment, and links to
+the Feedback page. It is off until you enter an address in Survey settings, and
+ratings that look automated never trigger one.
+
 ## If your organisation is managed by a partner
 
 | Message | Sent when |

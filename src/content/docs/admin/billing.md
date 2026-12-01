@@ -11,8 +11,8 @@ feature included. There is a 14 day free trial.
 Prices exclude VAT. Where VAT applies, it is added to the invoice on top of the
 figure the portal shows. See [VAT](#vat).
 
-One optional add-on is charged on top of that, per organisation rather than per
-mailbox. See [add-ons](#add-ons).
+Two optional add-ons are charged on top of that, per organisation rather than
+per mailbox. See [add-ons](#add-ons).
 
 Billing runs on Stripe. Your organisation is a Stripe customer with one per-seat
 subscription.
@@ -506,15 +506,21 @@ Accept buttons, so it can be accepted from there without opening Billing.
 ## Add-ons
 
 Nearly everything Sigil does is included in the per-seat price. An add-on is a
-feature charged on top of it, and there is one today: the
-[branded link domain](/monitoring/branded-link-domain/), which serves the tracked
-links in your signatures from a hostname of your own rather than Sigil's shared
-one.
+feature charged on top of it, and there are two:
 
-It is priced per organisation rather than per mailbox, so it costs the same
+- The [branded link domain](/monitoring/branded-link-domain/), which serves the
+  tracked links in your signatures from a hostname of your own rather than
+  Sigil's shared one.
+- [Customer satisfaction surveys](/monitoring/satisfaction-surveys/), which put
+  a one-click rating strip under chosen signatures and report the ratings on the
+  Feedback page.
+
+Each is priced per organisation rather than per mailbox, so it costs the same
 whether you have twelve seats or twelve hundred. The Billing view shows the
 current price on the Add-ons card, next to a short description of what it does
-and a button to add it.
+and a button to add it. Customer satisfaction surveys also offers a
+[7-day free trial](/monitoring/satisfaction-surveys/#trying-it-free-for-7-days)
+to direct customers.
 
 | Arrangement | How the add-on is added |
 | --- | --- |
@@ -528,8 +534,8 @@ per drift would be unreadable, so seat changes are not prorated. An add-on is
 bought once on a day you chose, and charging a full month for the last three days
 of one is the kind of thing that produces a support ticket on the first invoice.
 
-Removing it is self-serve in the same place, and takes the branded domain with
-it, since an organisation should not keep serving links from a hostname nobody is
+Removing an add-on is self-serve in the same place. Removing the branded link
+domain takes the domain with it, since an organisation should not keep serving links from a hostname nobody is
 paying for.
 
 An organisation whose subscription is free is the one case that needs a step
@@ -543,7 +549,11 @@ A partner's own NFR organisation is asked for neither. Its add-on goes onto the
 partner invoice at the partner rate, and the partner account's details and
 payment method are the ones that apply.
 
-A lapsed or cancelled subscription takes the add-on with it. The hostname stays
+Removing satisfaction surveys takes the rating strip off your signatures and
+keeps the ratings already recorded. See
+[removing it](/monitoring/satisfaction-surveys/#removing-it).
+
+A lapsed or cancelled subscription takes an add-on with it. A branded hostname stays
 provisioned so links already in sent mail keep resolving, but no new link is
 minted on it until the subscription is live again.
 

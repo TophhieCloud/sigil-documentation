@@ -22,6 +22,11 @@ footer is set on the template itself, not on the rule. See
 [keeping banners off a signature](/targeting/banners/#keeping-banners-off-a-signature)
 and [keeping the footer off a signature](/targeting/footers/#keeping-the-footer-off-a-signature).
 
+If your organisation holds the satisfaction surveys add-on, the Rules page also
+has a Survey rules tab. Those rules decide who gets the rating strip, separately
+from which template they get. See
+[survey rules](/monitoring/satisfaction-surveys/#survey-rules).
+
 ## Creating a rule
 
 You need the Admin role, or a [custom role](/admin/users-and-roles/#custom-roles)

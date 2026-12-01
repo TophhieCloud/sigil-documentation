@@ -25,8 +25,13 @@ them.
 | Published since your last digest | Every template published since the last digest went out, with the date and who published it |
 | Booked publishes | Any [scheduled publish](/signatures/scheduled-publishing/) not yet fired |
 | Running rollouts | Any [staged rollout](/signatures/staged-rollouts/) in flight, and what percentage it is at |
+| Feedback | With the [satisfaction surveys](/monitoring/satisfaction-surveys/) add-on, how many ratings came in, their average out of 5, and the share rated 4 or 5 |
 
-Empty sections are left out rather than printed as zeroes.
+Empty sections are left out rather than printed as zeroes. Feedback is the
+exception: while your organisation holds the surveys add-on it appears in every
+digest, and a quiet period reads "No ratings since your last digest." Its
+heading follows the same periods as the published section below, and it counts
+only ratings that didn't look automated.
 
 Two sections do not follow the digest's own schedule. Apply failures are counted
 since your organisation started using Sigil, not since the last digest, so once

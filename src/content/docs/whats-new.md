@@ -3,14 +3,33 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 26083f5d -->
+<!-- last-portal-commit: 090aae8 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-01T09:03:24Z -->
+<!-- last-flag-check: 2026-12-01T10:53:42Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
 page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
+
+## December 2026
+
+### 1 December
+
+- **Customer satisfaction surveys.** A new add-on puts a one-click rating strip
+  under the signatures you choose, so recipients can rate the person who emailed
+  them. Ratings and optional comments appear per person on a new Feedback page
+  under Monitoring, with a CSV export, low rating alerts and a line in the
+  health digest. Direct customers can try it free for 7 days from the Billing
+  view, and partners enable it for a client from the Clients view. See
+  [Satisfaction surveys](/monitoring/satisfaction-surveys/).
+- **Agreements updated for surveys.** The Data Processing Agreement, Privacy
+  Policy and Partner Agreement are dated 1 December 2026. They add survey
+  ratings and comments to the data Sigil handles, and name surveys as a second
+  add-on. Admins see a prompt to accept the new DPA, and a partner Owner needs
+  to accept again before the team can manage clients. See
+  [When it needs accepting again](/security/compliance/#when-it-needs-accepting-again)
+  and [Partner agreement](/partners/agreement/).
 
 ## November 2026
 

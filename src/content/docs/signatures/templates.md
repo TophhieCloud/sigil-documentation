@@ -105,6 +105,7 @@ in its less usual state:
 | Link tracking | [Link click tracking](/monitoring/link-clicks/) is on for this template |
 | Banners off | [Campaign banners](/targeting/banners/) are switched off for this template |
 | Footer off | The [compliance footer](/targeting/footers/) has been removed from this template. It is shown as a warning, because removing it needs an acknowledgement |
+| Survey | The [satisfaction survey](/monitoring/satisfaction-surveys/#turning-it-on-for-a-template) strip is switched on for this template |
 
 The Draft badge is a yes or no rather than a preview. The library deliberately
 never loads template bodies, since that would mean pulling a full signature per

@@ -312,17 +312,18 @@ The client sees the block too, as described in
 
 ## Add-ons on a client
 
-Some features are charged on top of the per-mailbox rate. There is one today, the
-[branded link domain](/monitoring/branded-link-domain/), and it is enabled for a
-client by you rather than by the client.
+Some features are charged on top of the per-mailbox rate. There are two, the
+[branded link domain](/monitoring/branded-link-domain/) and
+[customer satisfaction surveys](/monitoring/satisfaction-surveys/), and both
+are enabled for a client by you rather than by the client.
 
-The client cannot add it themselves, and is not billed for it. It reaches your
+The client cannot add one themselves, and is not billed for it. It reaches your
 monthly invoice instead, and a client putting a recurring charge on somebody
 else's bill is not something Sigil allows. Their Billing view says as much and
 tells them to ask you.
 
-It is metered the same way seats are: a second nightly count, this time of
-clients that have a branded domain actually live, averaged across the billing
+The branded link domain is metered the same way seats are: a second nightly
+count, this time of clients that have a branded domain actually live, averaged across the billing
 period and invoiced monthly in arrears at the list price shown on your Partner
 billing page. A client whose domain was live for 15 days of a 30-day period adds
 0.5 to the average. Your partner discount reaches it,
@@ -334,7 +335,11 @@ add-ons. A client you have enabled it for costs you nothing until their
 administrators have set a hostname up and its certificate has issued, and a client
 whose domain you disable stops being counted from the next nightly measurement.
 
-Your own organisation is counted on that meter too, at your partner rate, if you
+Customer satisfaction surveys has a meter of its own, counted the same way but
+of clients that hold the add-on. There is nothing for the client to set up
+first, so it counts from the day you enable it until the day you disable it.
+
+Your own organisation is counted on those meters too, at your partner rate, if you
 enable the add-on for it. That is deliberate: an MSP buying the add-on for its own
 signatures should see it on the invoice it already has rather than get a second
 one at list price.
