@@ -33,7 +33,7 @@ The view is split into three tabs. Overview opens first.
 | Tab | What it holds |
 | --- | --- |
 | Overview | The Signature adoption card: adoption across the whole tenant, the latest activity and the never-applied export, described below |
-| Mailboxes | The By mailbox table, one row per mailbox, with the add-in manifest version each one installed |
+| Mailboxes | The By mailbox table, one row per mailbox, with search, status filters, sorting and its own CSV export |
 | Signature log | Every individual request and outcome, read when you search it |
 
 The open tab is kept in the page address, so a link or a refresh of the browser
@@ -58,17 +58,20 @@ what an administrator did on Monday.
 You need the Admin, Editor, Viewer or Compliance role.
 
 1. Open Activity in the portal sidebar, under Monitoring.
-2. Choose the Mailboxes tab and find the person's address in the By mailbox
-   table. Rows are most recent first.
-3. Read the Outcome column. A badge shows the result of the last apply the
+2. Choose the Mailboxes tab.
+3. Type part of the person's address into Search by address. The table narrows
+   as you type.
+4. Read the Outcome column. A badge shows the result of the last apply the
    add-in reported. Fetched only means a signature was requested for that
    mailbox but no apply was ever reported, such as a mailbox that has only
-   opened the "My signature" pane's preview, or one whose report was lost. A
-   mailbox that is [kept out of Sigil](/admin/cost-management/) usually shows
-   `not-activated` here instead, because the add-in reports the refusal as a
-   failed apply.
-4. Read the Applied / failed column for the running counts, and the How column
-   for whether the last apply was automatic or manual.
+   opened the "My signature" pane's preview, or one whose report was lost. No
+   activity means the person is in your directory but Sigil has no request or
+   apply on record for them at all. A mailbox that is
+   [kept out of Sigil](/admin/cost-management/) usually shows `not-activated`
+   here instead, because the add-in reports the refusal as a failed apply.
+5. Read the Applied / failed column for the running counts, and the How · client
+   column for whether the last apply was automatic or manual and which Outlook
+   it came from.
 
 For the full history of one mailbox, choose Log at the end of its row. That
 opens the Signature log tab and searches it for that address straight away.
@@ -77,6 +80,93 @@ cleared, so they cannot hide the rows you asked for. Events are newest first, wi
 and Next to page through them. A search returns the newest 100 events that
 match, although the card's own heading says 500. To reach further back than
 that, set From and To to an earlier range and search again.
+
+## The Mailboxes tab
+
+The By mailbox table has one row for every mailbox Sigil has heard from. Once
+your directory has been read, it also lists the people who have never been
+heard from at all, as No activity rows, so the table and the
+[never-applied list](#the-never-applied-list) cover the same people. If the
+directory could not be read, a line under the status buttons says so, and
+those rows are missing until it can.
+
+The table shows 15 mailboxes a page, with Prev and Next underneath when there
+is more than one page. The count in the card's heading says how many mailboxes
+there are, or how many of them the filters are showing.
+
+### Columns
+
+| Column | What it shows |
+| --- | --- |
+| Mailbox | The mailbox address |
+| Last activity | How long ago the mailbox was last heard from, whether by a request or by an apply, whichever is newer. Hover over it for the full date and time |
+| How · client | How the last apply was triggered, with the Outlook it ran in underneath, such as Outlook on the web |
+| Outcome | The result of the last apply, or Fetched only, or No activity |
+| Applied / failed | Running counts of successful and failed applies |
+| Add-in | The add-in manifest version the mailbox last applied from. See [which add-in version people are on](#which-add-in-version-people-are-on) |
+
+At the end of each row, Log opens the mailbox's history in the signature log,
+and Privacy, if you can reach [privacy requests](/admin/privacy-requests/),
+looks the person up there. A No activity row has no Log button, because there
+is nothing in the log to show.
+
+### Filtering by status
+
+The status buttons above the table each show how many mailboxes they would
+list with your other filters as they are.
+
+| Status | Lists |
+| --- | --- |
+| All | Every mailbox |
+| Working | Mailboxes whose last apply succeeded |
+| Failing | Mailboxes whose last apply failed |
+| Never applied | People in your directory who have never applied a signature. The same people the Signature adoption card counts on the Overview |
+| Old add-in | Mailboxes that applied a signature in the last 30 days from an older add-in manifest than the one Sigil serves. The same people the add-in notice counts |
+
+### Finding mailboxes that need attention
+
+1. Open Activity in the portal sidebar, under Monitoring.
+2. Choose the Mailboxes tab.
+3. Choose a status button, such as Failing or Never applied.
+4. To narrow it further, choose an Outlook from Client, or choose a period from
+   Last activity. Client lists the Outlooks your mailboxes have reported, plus
+   None reported for mailboxes that have not. Last activity offers Any time,
+   Active in the last 7 days, Quiet for 7+ days and Quiet for 30+ days.
+5. To sort, choose the Mailbox, Last activity, Applied / failed or Add-in
+   column heading. Choose it again to reverse the order. Rows with nothing to
+   sort on, such as a No activity row under Last activity or Add-in, stay at
+   the end whichever way the column runs.
+6. To start again, choose Clear filters.
+
+Quiet means a mailbox that was heard from and then went silent. A No activity
+row is never counted as quiet, because it never started. Find those under
+Never applied instead.
+
+Status, client, last activity, sort order and page are kept in the page
+address, so you can bookmark a view or send the link to a colleague. The
+search text is not kept there. An address typed into the search stays in your
+browser and is cleared when you follow a link into the tab.
+
+### Opening the tab from elsewhere
+
+A few places in the view open the Mailboxes tab already filtered:
+
+- On the Overview's Signature adoption card, the Never applied figures open it
+  on Never applied, and See all mailboxes, beside Latest activity, opens it
+  unfiltered.
+- On the add-in notice, See who opens it on Old add-in.
+
+### Exporting the table
+
+Choose Export (CSV) at the top of the card. The download is a file called
+mailbox-activity.csv holding every mailbox the current search and filters
+show, across all pages, in the order shown. Its columns are Mailbox, Status,
+Last activity (UTC), How, Outcome, Reason, Client, Applied, Failed and Add-in.
+Status reads Working, Failing, Fetched only or No activity.
+
+The file is built in your browser from what is already on screen.
+
+## The Signature log tab
 
 ### Filtering the signature log
 
@@ -184,7 +274,8 @@ So every apply reports the manifest version behind it, and the per-mailbox table
 carries it in an Add-in column. When any mailbox that has composed in the last
 30 days is on an older manifest than the one Sigil serves, the Overview and
 Mailboxes tabs show a notice naming the manifest version Sigil now serves and how many of the
-mailboxes active in the last 30 days are still on an older one.
+mailboxes active in the last 30 days are still on an older one. Choose See who on
+the notice to list them on the Mailboxes tab.
 
 The notice opens the steps rather than only naming the problem. It walks through
 the four things the update needs, with a button through to Integrated apps and

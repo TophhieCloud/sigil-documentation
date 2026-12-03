@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 895dc8a1 -->
+<!-- last-portal-commit: e79fb2a7 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-03T09:03:46Z -->
+<!-- last-flag-check: 2026-12-03T16:15:53Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,19 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 3 December
+
+- **Search and filter the Mailboxes tab.** The By mailbox table on Activity now
+  has a search box, status buttons with counts (Working, Failing, Never applied
+  and Old add-in), client and last-activity filters, sortable columns and
+  paging. People in your directory who have never been heard from now appear as
+  No activity rows, and Export (CSV) downloads the view you have filtered. See
+  [The Mailboxes tab](/monitoring/activity/#the-mailboxes-tab).
+- **Links from the figures to the people behind them.** The Never applied
+  figures on the Signature adoption card, and See who on the add-in notice,
+  open the Mailboxes tab already filtered to those mailboxes. See
+  [Opening the tab from elsewhere](/monitoring/activity/#opening-the-tab-from-elsewhere).
 
 ### 1 December
 

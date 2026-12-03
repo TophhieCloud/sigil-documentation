@@ -205,7 +205,9 @@ do not get whatever the newer manifest declares.
 2. If your organisation is behind, a notice above the Overview and Mailboxes tabs says which
    manifest Sigil now serves and how many mailboxes are on an older one. Choose
    Update to open the steps, with a Copy button for the manifest link.
-3. Choose the Mailboxes tab and read the Add-in column for each mailbox.
+3. Choose See who on the notice. The Mailboxes tab opens on Old add-in, listing
+   the mailboxes that applied a signature in the last 30 days from an older
+   manifest. Read the Add-in column for each one.
 
 If you deployed from the Marketplace you may still see this notice for a while
 after a new version is released, because Microsoft rolls it out over time. The
