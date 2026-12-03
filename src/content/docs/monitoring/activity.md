@@ -59,8 +59,8 @@ You need the Admin, Editor, Viewer or Compliance role.
 
 1. Open Activity in the portal sidebar, under Monitoring.
 2. Choose the Mailboxes tab.
-3. Type part of the person's address into Search by address. The table narrows
-   as you type.
+3. Type part of the person's address into the Mailbox search box. The table
+   narrows as you type.
 4. Read the Outcome column. A badge shows the result of the last apply the
    add-in reported. Fetched only means a signature was requested for that
    mailbox but no apply was ever reported, such as a mailbox that has only
@@ -87,8 +87,8 @@ The By mailbox table has one row for every mailbox Sigil has heard from. Once
 your directory has been read, it also lists the people who have never been
 heard from at all, as No activity rows, so the table and the
 [never-applied list](#the-never-applied-list) cover the same people. If the
-directory could not be read, a line under the status buttons says so, and
-those rows are missing until it can.
+directory could not be read, a line under the filters says so, and those rows
+are missing until it can.
 
 The table shows 15 mailboxes a page, with Prev and Next underneath when there
 is more than one page. The count in the card's heading says how many mailboxes
@@ -112,8 +112,9 @@ is nothing in the log to show.
 
 ### Filtering by status
 
-The status buttons above the table each show how many mailboxes they would
-list with your other filters as they are.
+The Status buttons sit at the end of the filter row, or on a line of their own
+when the window is too narrow. Each shows how many mailboxes it would list with
+your other filters as they are.
 
 | Status | Lists |
 | --- | --- |
@@ -136,7 +137,8 @@ list with your other filters as they are.
    column heading. Choose it again to reverse the order. Rows with nothing to
    sort on, such as a No activity row under Last activity or Add-in, stay at
    the end whichever way the column runs.
-6. To start again, choose Clear filters.
+6. To start again, choose Clear filters at the top of the card, beside the
+   count. It only appears while a search or filter is on.
 
 Quiet means a mailbox that was heard from and then went silent. A No activity
 row is never counted as quiet, because it never started. Find those under
