@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: d418b26 -->
+<!-- last-portal-commit: 32b85c18 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-03T17:11:48Z -->
+<!-- last-flag-check: 2026-12-03T17:31:58Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,12 @@ are available to every organisation.
 
 ### 3 December
 
+- **Long addresses can be looked up, exported and erased.** Privacy requests
+  for someone whose address is longer than 48 characters used to fail, and an
+  erasure stopped at the same step on every retry. They now work. If one of
+  these erasures shows as Failed on the Erasure requests tab, select Retry to
+  finish it. See
+  [If an erasure doesn't finish](/admin/privacy-requests/#if-an-erasure-doesnt-finish).
 - **See where a failed erasure stopped.** On the Erasure requests tab, hover
   over a Failed status to see a short code for the step that failed and why.
   Give it to support if Retry doesn't fix it. See
