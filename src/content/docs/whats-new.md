@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 9e541a6 -->
+<!-- last-portal-commit: d418b26 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-03T16:25:44Z -->
+<!-- last-flag-check: 2026-12-03T17:11:48Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,10 @@ are available to every organisation.
 
 ### 3 December
 
+- **See where a failed erasure stopped.** On the Erasure requests tab, hover
+  over a Failed status to see a short code for the step that failed and why.
+  Give it to support if Retry doesn't fix it. See
+  [If an erasure doesn't finish](/admin/privacy-requests/#if-an-erasure-doesnt-finish).
 - **Search and filter the Mailboxes tab.** The By mailbox table on Activity now
   has a search box, status buttons with counts (Working, Failing, Never applied
   and Old add-in), client and last-activity filters, sortable columns and

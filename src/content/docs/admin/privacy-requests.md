@@ -219,6 +219,11 @@ erasure didn't finish and offers Try again. On the Erasure requests tab, its
 status reads Failed with a Retry button beside it. Either way, Sigil asks you to
 sign in again first.
 
+To see where it stopped, hover over the Failed status. A tooltip shows a short
+code naming the step that failed and why. It never includes the person's
+address or any of their data. If Retry doesn't fix it, give that code to
+Tophhie Cloud support.
+
 ## Erasure requests
 
 The Erasure requests tab lists every erasure in your organisation, with these
