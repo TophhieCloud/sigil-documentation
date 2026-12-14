@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 6f80afe -->
+<!-- last-portal-commit: e6b0349 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-11T09:03:13Z -->
+<!-- last-flag-check: 2026-12-14T09:03:24Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,13 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 12 December
+
+- **Support emails from Help read properly.** The draft that Help starts when
+  you choose the support address used to show plus signs in place of spaces in
+  the subject and in your organisation details. It now shows ordinary spaces.
+  See [Still stuck](/deploy/troubleshooting/#still-stuck).
 
 ### 3 December
 

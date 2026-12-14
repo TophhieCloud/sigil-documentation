@@ -13,8 +13,15 @@ Ask the documentation is a question box inside the portal for exactly that
 moment. You type the question in your own words, and an answer comes back written
 from these pages, with links to the ones it drew on.
 
-It is available to every organisation, with nothing to switch on. Nothing about
-it changes what your users receive, and nothing in the portal depends on it.
+:::note[Switched off at the moment]
+Ask the documentation is turned off for every organisation for now. The sparkle
+button and the question box in Help don't appear, and the rest of this page
+describes how it works when it is back. Until then, search this site or use the
+support email in Help.
+:::
+
+There is nothing to switch on yourself. Nothing about it changes what your users
+receive, and nothing in the portal depends on it.
 
 ## Where it is
 
