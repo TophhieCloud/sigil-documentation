@@ -8,6 +8,10 @@ sidebar:
 Sigil costs £0.70 per licensed mailbox per month, billed monthly, with every
 feature included. There is a 14 day free trial.
 
+Organisations that signed up after the minimum was introduced on 14 December
+2026 and pay Tophhie Cloud directly are billed for at least 5 seats, so at least £3.50 a
+month. See [minimum seats](#minimum-seats).
+
 Prices exclude VAT. Where VAT applies, it is added to the invoice on top of the
 figure the portal shows. See [VAT](#vat).
 
@@ -80,6 +84,59 @@ fails partway through reading your directory, Sigil retries and leaves the
 previous quantity standing until a full read succeeds. A short read and a
 complete one look identical once they are reduced to a number, which is why an
 incomplete one is reported rather than billed.
+
+## Minimum seats
+
+An organisation that signed up after the minimum was introduced on 14 December
+2026 and pays Tophhie Cloud directly has a minimum of 5 seats. With fewer than 5 licensed mailboxes,
+the subscription is billed for 5. Above 5, it follows your seat count as normal.
+
+The minimum is fixed when your organisation is first set up, so it is part of
+the terms you signed up on:
+
+| Organisation | Minimum |
+| --- | --- |
+| Signed up before the minimum was introduced, including trials already running then | None. You keep the pricing you signed up on |
+| Signed up after it was introduced, paying Tophhie Cloud directly | 5 seats |
+| Billed through a partner | None, while a partner manages you |
+| A partner's own organisation | None |
+
+The minimum is never charged to a partner or to a partner's client, because the
+partner arrangement has [no minimum volume](/partners/service-level/#no-minimums).
+A client set up after the minimum was introduced that later leaves its partner and
+pays Tophhie Cloud directly does pick up the 5-seat minimum from then.
+
+[Prepaid mailboxes](#prepaid-mailboxes) count towards the minimum. With 2
+licensed mailboxes and 3 prepaid, the month is billed for 2 seats. With 10
+prepaid, it is billed for none. A suspended organisation is billed for 0 seats,
+minimum or not.
+
+To check whether the minimum applies to you:
+
+1. Open Billing in the portal sidebar.
+2. Stay on the Your subscription tab.
+3. Look under Price per seat. "Minimum 5 seats" appears there when your
+   organisation has one. No note means no minimum.
+
+When the minimum sets your bill, the line under the monthly estimate says so,
+for example "2 licensed mailboxes, billed at the 5-seat minimum: 5 × £0.70 /
+month, excluding VAT". In [seat history](#seat-history), a day billed at the
+minimum reads, for example, "2 licensed mailboxes, billed at the 5-seat
+minimum: 5 − 0 prepaid = 5 billed".
+
+A monthly renewal invoice billed at the minimum carries a line in its footer
+explaining the quantity, such as "Your plan has a minimum of 5 seats. You had 2
+licensed mailboxes at the last count, so this invoice is for the 5-seat
+minimum." An invoice raised and settled at once, such as the first invoice when
+a cancelled subscription is reactivated, does not carry it.
+
+The "Your Sigil trial ends soon" email works out its estimate the same way. If
+you have fewer licensed mailboxes than the minimum, it gives your count, says
+your plan has a minimum of 5 seats, and quotes the monthly figure for 5.
+
+To ask about your organisation's minimum, contact support. Tophhie Cloud can
+change or remove the minimum for one organisation, and any change appears in
+your [change log](/monitoring/change-log/).
 
 ## Paying for fewer mailboxes
 
@@ -405,7 +462,9 @@ Sigil counted, the [prepaid mailboxes](#prepaid-mailboxes) inside that count, an
 the number your subscription was billed for that day. It answers questions such
 as "why was last month's bill for 82?" without a support ticket.
 
-Billed is licensed mailboxes less prepaid, and never goes below zero. Prepaid
+Billed is licensed mailboxes less prepaid, and never goes below zero. If your
+organisation has a [minimum](#minimum-seats) and fewer licensed mailboxes than
+it, billed starts from the minimum instead. Prepaid
 mailboxes are part of the count, not added on top of it. Licensed mailboxes are
 counted after any you have [excluded](/admin/cost-management/).
 

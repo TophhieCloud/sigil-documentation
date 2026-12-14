@@ -77,6 +77,10 @@ month in which you manage no billable mailboxes costs nothing. That is a
 commitment in the [partner agreement](/partners/service-level/#no-minimums)
 rather than a current concession.
 
+The 5-seat [minimum](/admin/billing/#minimum-seats) that applies to newer
+organisations paying Tophhie Cloud directly is never charged to you or to any
+client you manage. Your own organisation has none either.
+
 That is a different model from a direct tenant, which carries a licensed seat
 quantity billed in advance. A partner has no quantity, so there is no proration
 and no mid-cycle invoice, apart from the one shortened invoice a

@@ -71,7 +71,7 @@ organisation who can actually act on it.
 | Sigil health digest | Weekly on a Monday by default, or on the weekday or date your admins choose, to every administrator. Coverage, apply failures and anything waiting on a decision |
 | Sigil health digest, on request | An administrator presses "Send me one" in [settings](/admin/settings/). Goes to that administrator only |
 | Action needed: reconnect Sigil, followed by your organisation's name | Sigil has lost permission to read your directory, so signatures may have stopped updating. Sent to every administrator, once each time it happens. Carries a Reconnect Sigil button |
-| Your Sigil trial ends soon | Three days before the trial ends, and again the day before. The wording depends on whether a card is on file and whether your billing details are complete. Not sent for a trial already set to end |
+| Your Sigil trial ends soon | Three days before the trial ends, and again the day before. The wording depends on whether a card is on file and whether your billing details are complete. Where a [seat minimum](/admin/billing/#minimum-seats) is higher than your licensed mailboxes, the estimate is for the minimum and says so. Not sent for a trial already set to end |
 | Add your billing details before your Sigil trial ends | A trial about to convert still has incomplete billing details, so it has been set to end on its trial date. Names the date and what happens either way |
 | Your Sigil payment failed, or your Sigil invoice is overdue | A payment has failed, or an invoice has gone past its due date. Names the day signatures stop |
 | Your Sigil signatures stop on a named day | About a week before the grace period runs out, if it is still unsettled |

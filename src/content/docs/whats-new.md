@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: e6b0349 -->
+<!-- last-portal-commit: bcbc4ee -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-14T09:03:24Z -->
+<!-- last-flag-check: 2026-12-14T12:27:08Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,15 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 14 December
+
+- **A 5-seat minimum for new direct customers.** Organisations that sign up
+  from now on and pay Tophhie Cloud directly are billed for at least 5 seats,
+  so at least £3.50 a month. Existing organisations, partners and partner
+  clients have no minimum. The Billing view, seat history, renewal invoices and
+  the trial ending email say when the minimum sets the bill. See
+  [Billing and subscription](/admin/billing/#minimum-seats).
 
 ### 12 December
 
