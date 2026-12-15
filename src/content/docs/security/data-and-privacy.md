@@ -195,6 +195,12 @@ Tophhie Cloud processes it as a controller in its own right, on the basis of its
 legitimate interest in helping the people who administer Sigil find their way
 round it. The privacy policy in the portal carries a row saying so.
 
+No searches sent through the [Docs MCP server](/admin/docs-mcp/). Cloudflare's
+AI search service finds and ranks the passages that match, Sigil does not keep
+the search or record where it came from, and no answer is written on Sigil's
+side. The server needs no sign-in, so Sigil does not know who is searching. The
+privacy policy has a row for these searches too.
+
 ## The copy kept on the device
 
 The add-in keeps the last signature each mailbox was served on the device that

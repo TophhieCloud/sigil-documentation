@@ -28,7 +28,7 @@ is composed. See
 | Cloudflare KV | Rendered signature cache, directory lookups, profile photos and per-mailbox rule resolution, cached on the global network and expiring on their own |
 | Cloudflare's headless browser | Rendering the [signature previews](/signatures/previews/) shown in the portal and in Sigil's emails |
 | Cloudflare Email | Invitations, test emails, approval requests, the health digest, billing and trial notices, product updates and service notices |
-| Cloudflare AI Search | Answering questions typed into [Ask the documentation](/admin/ask-the-documentation/). Nothing is kept |
+| Cloudflare AI Search | Answering questions typed into [Ask the documentation](/admin/ask-the-documentation/), and finding the passages that match searches sent to the [Docs MCP server](/admin/docs-mcp/). Nothing is kept |
 | Stripe | Subscriptions, payment methods and invoices |
 | Microsoft Entra ID | Authentication for both the add-in and the portal |
 | Microsoft Graph | Read-only directory attributes for personalisation |

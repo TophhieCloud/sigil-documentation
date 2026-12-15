@@ -95,6 +95,10 @@ Questions typed into [Ask the documentation](/admin/ask-the-documentation/) are
 processed on the legitimate interest in answering them from the documentation.
 Neither the question nor the answer is kept.
 
+Searches that an AI assistant sends to the [Docs MCP server](/admin/docs-mcp/)
+are processed on the legitimate interest in helping people find their way round
+the documentation. Sigil keeps neither the search nor where it came from.
+
 ## Individual rights
 
 The privacy policy sets out the rights a person in the UK or the EEA has over

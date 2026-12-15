@@ -127,6 +127,12 @@ name, address or tenant id to find the right page: "how do I exclude a shared
 mailbox" finds the same passages as the version with the address in it, and
 what you leave out of the question is never sent anywhere.
 
+Tophhie Cloud handles these searches in its own right, on its legitimate
+interest in helping people find their way round this documentation. The server
+needs no sign-in, so it has no way of knowing who is searching. The privacy
+policy in the portal has carried a row for these searches since 15 December
+2026.
+
 ## How it differs from Ask the documentation
 
 Both search the same index of this site. They differ in who writes the answer.

@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 7a53994 -->
+<!-- last-portal-commit: c099085f -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-15T11:26:23Z -->
+<!-- last-flag-check: 2026-12-15T11:34:18Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,10 @@ are available to every organisation.
 
 ### 15 December
 
+- **Privacy policy covers Docs MCP searches.** The privacy policy is now dated
+  15 December 2026 and has a row for searches an AI assistant sends to the Docs
+  MCP server. Sigil does not keep those searches or record where they came
+  from. See [What happens to your searches](/admin/docs-mcp/#what-happens-to-your-searches).
 - **Search this documentation from your AI assistant.** The Docs MCP server
   gives Claude and other AI assistants a search tool over this site, so they
   answer questions about Sigil from the documentation and link the pages they
