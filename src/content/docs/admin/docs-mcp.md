@@ -117,8 +117,7 @@ The portal plays no part: your assistant talks to the search service directly.
 
 | | |
 | --- | --- |
-| Stored by Sigil | No. Searches go to Tophhie Cloud's documentation search service on Cloudflare, and are not written to any Sigil database |
-| Logged by Cloudflare | No. Request logging is off on the gateway the searches pass through |
+| Stored by Sigil | No. Searches go to Tophhie Cloud's documentation search service on Cloudflare, are not written to any Sigil database, and Sigil records nothing about where a search came from |
 | Sent to a model to write an answer | No. The server only returns passages. Models Cloudflare hosts read your search to find and rank the passages that match, and no answer is written on our side |
 | Used to train a model | No. Cloudflare does not use content sent to its AI service to train models |
 | Seen by your AI assistant's provider | Yes. Your assistant sends the search and reads the passages that come back, so its provider handles both under your own agreement with them |
