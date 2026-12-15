@@ -305,10 +305,22 @@ itself.
 | Conversation carried into a follow-up | The last 8 messages, held in your browser and stored nowhere |
 | Pages cited under an answer | Up to 4, and none whose match is weak |
 | How long an answer may take | 25 seconds, then it asks you to try again |
-| How soon a documentation change reaches the answers | Within about six hours |
+| How soon a documentation change reaches the answers | Within about twelve hours |
 | Cost | None. It is not priced and not an add-on |
 
 See [ask the documentation](/admin/ask-the-documentation/).
+
+## Docs MCP
+
+| Item | Value |
+| --- | --- |
+| Tools | One, `search` |
+| Passages returned for a search | Up to 15 by default |
+| Searches | Rate limited at 60 a minute |
+| How soon a documentation change reaches the search | Within about twelve hours |
+| Cost | None. It needs no Sigil account |
+
+See [Docs MCP](/admin/docs-mcp/).
 
 ## The add-in's own requests
 
