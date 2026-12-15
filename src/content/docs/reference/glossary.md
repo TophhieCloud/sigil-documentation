@@ -76,6 +76,11 @@ It is given to people like a built-in role. See
 A tenant that signed up itself and pays for itself, as opposed to one managed by
 a partner.
 
+**Docs MCP**
+A public MCP server, listed in the Claude Directory, that lets Claude and other AI
+assistants search this documentation and cite the pages they used. It needs no
+sign-in and cannot see your organisation. See [Docs MCP](/admin/docs-mcp/).
+
 **Draft**
 A template's unpublished working copy. One per template.
 

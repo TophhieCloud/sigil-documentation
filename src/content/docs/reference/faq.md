@@ -407,6 +407,10 @@ the ones configuring your signatures. The same details are on
 The question box that answered from this documentation is switched off for now.
 See [ask the documentation](/admin/ask-the-documentation/).
 
+If you use Claude or another AI assistant, add the
+[Docs MCP server](/admin/docs-mcp/) and ask it instead. It searches this
+documentation and links the pages it used.
+
 ## Can we run Sigil alongside our existing signature product?
 
 Not usefully. A server-side product that stamps signatures in mail flow will add

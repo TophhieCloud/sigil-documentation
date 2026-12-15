@@ -16,8 +16,9 @@ from these pages, with links to the ones it drew on.
 :::note[Switched off at the moment]
 Ask the documentation is turned off for every organisation for now. The sparkle
 button and the question box in Help don't appear, and the rest of this page
-describes how it works when it is back. Until then, search this site or use the
-support email in Help.
+describes how it works when it is back. Until then, search this site, use the
+support email in Help, or add the [Docs MCP server](/admin/docs-mcp/) to your own
+AI assistant, which searches the same index.
 :::
 
 There is nothing to switch on yourself. Nothing about it changes what your users
@@ -82,8 +83,8 @@ most four, best match first. A page whose match is weak is not listed at all: a
 link under a confident answer is a claim that the page answers the question, and
 listing near misses teaches you to stop reading the links.
 
-When the documentation changes, the index catches up within about six hours, so an
-answer can trail a very recent change by part of a day.
+When the documentation changes, the index catches up within about twelve hours, so
+an answer can trail a very recent change by up to half a day.
 
 ## What it will not answer
 

@@ -14,6 +14,16 @@ are available to every organisation.
 
 ## December 2026
 
+### 15 December
+
+- **Search this documentation from your AI assistant.** The Docs MCP server
+  gives Claude and other AI assistants a search tool over this site, so they
+  answer questions about Sigil from the documentation and link the pages they
+  used. It is listed in the Claude Directory as Sigil by Tophhie Cloud
+  Documentation, needs no sign-in or API key, and is free. A new Docs MCP page
+  under Resources in the portal sidebar has the link, the server address and
+  the Claude Code command. See [Docs MCP](/admin/docs-mcp/).
+
 ### 14 December
 
 - **A 5-seat minimum for new direct customers.** Organisations that sign up
