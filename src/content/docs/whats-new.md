@@ -5,7 +5,7 @@ description: Recent changes to Sigil that admins, partners and mailbox users can
 
 <!-- last-portal-commit: 70c454b0 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-14T15:23:44Z -->
+<!-- last-flag-check: 2026-12-15T09:02:12Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
