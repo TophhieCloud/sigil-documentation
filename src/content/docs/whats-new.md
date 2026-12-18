@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: b1baca8 -->
+<!-- last-portal-commit: 4ff9c93 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-18T10:04:11Z -->
+<!-- last-flag-check: 2026-12-18T11:51:43Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,11 @@ are available to every organisation.
 
 ### 18 December
 
+- **Light mode uses neutral greys.** The portal's light mode had a lilac
+  tint. It now uses plain neutral greys, with white cards and near-black text.
+  Dark mode is unchanged, and the portal still follows your device's light or
+  dark setting. See
+  [Light and dark appearance](/start/quickstart/#light-and-dark-appearance).
 - **Sign-up waits for Microsoft instead of failing.** Microsoft can take a
   minute or two to catch up after an administrator approves Sigil. A new
   organisation now waits on a "Finishing up with Microsoft…" screen for up to

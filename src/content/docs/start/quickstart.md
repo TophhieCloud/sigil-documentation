@@ -98,6 +98,14 @@ the edges of the window. Forms and settings pages, such as Billing, Settings and
 Privacy requests, use a narrower column. Tables, logs, analytics and the
 template editor get a wider one, and most other pages sit between the two.
 
+#### Light and dark appearance
+
+The portal follows your device's light or dark setting. There is no switch in
+the portal itself, so to change it, change the appearance setting on your
+computer or phone. Dark mode uses dark greys with a faint purple tint. Light
+mode uses plain neutral greys with white cards and near-black text. Sigil's
+magenta is the accent colour in both.
+
 ## 3. Design your signature
 
 Open Templates. You already have a starter template. From here you can either
