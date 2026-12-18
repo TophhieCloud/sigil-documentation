@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 4ff9c93 -->
+<!-- last-portal-commit: bde06f4 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-18T11:51:43Z -->
+<!-- last-flag-check: 2026-12-18T12:33:27Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,12 @@ are available to every organisation.
 
 ### 18 December
 
+- **Larger, darker text in the portal.** Nothing you read in the portal is now
+  smaller than 12px, and table cells and figures use the main text colour
+  instead of grey. Links in text and tables match the text around them and
+  underline when you point at them, so magenta is kept for the main button, the
+  selected tab and the current page's icon. See
+  [Light and dark appearance](/start/quickstart/#light-and-dark-appearance).
 - **Light mode uses neutral greys.** The portal's light mode had a lilac
   tint. It now uses plain neutral greys, with white cards and near-black text.
   Dark mode is unchanged, and the portal still follows your device's light or
