@@ -109,8 +109,13 @@ In both modes, Sigil's magenta marks what you can act on or where you are: the
 primary button on a page, the selected tab and the icon of the page you have
 open in the sidebar. Links in text and tables are the same colour as the text
 around them and gain an underline when you point at them. Text in the portal is
-at least 12px, and table cells and figures use the main text colour, with grey
-kept for labels.
+at least 12px, apart from the 11px axis labels on charts, and table cells and
+figures use the main text colour, with grey kept for labels.
+
+The charts for seat history, link clicks and survey responses keep their text
+at the same size however wide the window is, so they stay readable on a phone.
+When you hover over a chart, the reading for that day appears beside the
+pointer, on whichever side has room for it.
 
 ## 3. Design your signature
 

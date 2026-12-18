@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: bde06f4 -->
+<!-- last-portal-commit: ad8a32d -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-18T12:33:27Z -->
+<!-- last-flag-check: 2026-12-18T14:11:15Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,8 +16,14 @@ are available to every organisation.
 
 ### 18 December
 
-- **Larger, darker text in the portal.** Nothing you read in the portal is now
-  smaller than 12px, and table cells and figures use the main text colour
+- **Chart text stays readable on small screens.** The charts for seat history,
+  link clicks and survey responses used to shrink their labels as the card got
+  narrower, so on a phone they were hard to read. The text now stays the same
+  size at any width, and the reading you get by hovering over a day sits beside
+  the pointer on whichever side has room. See
+  [Light and dark appearance](/start/quickstart/#light-and-dark-appearance).
+- **Larger, darker text in the portal.** Apart from the axis labels on charts,
+  nothing you read in the portal is now smaller than 12px, and table cells and figures use the main text colour
   instead of grey. Links in text and tables match the text around them and
   underline when you point at them, so magenta is kept for the main button, the
   selected tab and the current page's icon. See
