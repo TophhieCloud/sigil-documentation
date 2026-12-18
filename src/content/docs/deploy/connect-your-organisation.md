@@ -227,23 +227,48 @@ redirect is unsigned, and the tenant id in it is public, so without that questio
 anybody could have an organisation's record created and its trial started before
 the organisation itself ever arrived.
 
-Two answers count as a definite no. One is that Sigil is not in that directory
-at all. The other is that Sigil is there but holds none of the directory
-permissions it asked for, which is what a person's consent to sign in for
-themselves leaves behind, as opposed to an administrator's consent for the whole
-organisation. If Microsoft gives either answer, and still gives it when asked
-again a couple of seconds later, nothing is created and you
-are returned to the portal with a message saying the consent could not be
-verified yet. Opening the consent link again is the whole remedy. If Microsoft
-cannot answer at all, through an outage or a timeout, provisioning goes ahead as
-normal, because an unanswered question is not evidence against a real customer.
+Two answers count as a definite no, and Sigil treats them differently.
 
-That screen is headed "We couldn't confirm the connection yet":
+- **Sigil is not in that directory at all.** Nothing is created, and you are
+  returned to the portal on a screen headed "We couldn't confirm the connection
+  yet". Opening the consent link again is the whole remedy.
+- **Sigil is there but holds none of the directory permissions it asked for.**
+  This is what Microsoft reports for the first few minutes after an
+  administrator approves, before it has caught up with the approval. It is also
+  what a person's consent to sign in for themselves leaves behind. Nothing is
+  created yet. Instead of a failure, you see a screen headed "Finishing up with
+  Microsoft…".
+
+If Microsoft cannot answer at all, through an outage or a timeout, provisioning
+goes ahead as normal, because an unanswered question is not evidence against a
+real customer.
+
+### Finishing up with Microsoft
+
+The "Finishing up with Microsoft…" screen waits for Microsoft to add Sigil's
+permissions to your organisation. It checks every few seconds, and this usually
+takes a minute or two. You do not need to do anything:
+
+1. Keep the page open. If you reload it, it carries on waiting.
+2. After a minute the message changes to say it is still waiting. That is
+   normal.
+3. Once Microsoft has caught up, the page carries on by itself. Sigil checks
+   consent again from scratch, sets up your organisation and takes you on to the
+   portal. Sign in with Microsoft if you are asked to.
+
+The screen waits for up to five minutes. If Microsoft still has not caught up by
+then, it changes to the "We couldn't confirm the connection yet" screen below.
+
+### We couldn't confirm the connection yet
+
+This screen means nothing was set up. Where it carries a reference, note it
+down, then:
 
 1. Choose Reload.
 2. Sign in with Microsoft if you are asked to.
 3. On the "One more step to set up" screen, choose Approve as an administrator
    and approve on Microsoft's screen again.
+4. If it keeps happening, contact support and quote the reference.
 
 An organisation that is already connected is never refused on this basis, so a
 signature service already in use cannot be affected by it.
@@ -269,10 +294,15 @@ an organisation that had never heard of the invitation.
 
 If the answer is definite that no consent exists, what happens depends on
 whether Sigil already knows your organisation. A new organisation is stopped
-before anything is created, on the "We couldn't confirm the connection yet"
-screen described above, and retrying is the remedy. An organisation that is
-already connected carries on as it was. Either way the invitation is not applied
-and is left unused, so it still works once consent is in place.
+before anything is created. Where Sigil is installed but Microsoft has not yet
+caught up with the approval, you wait on the
+[Finishing up with Microsoft](#finishing-up-with-microsoft) screen, and the
+invitation is applied once setup goes through. Otherwise you land on the
+[We couldn't confirm the connection yet](#we-couldnt-confirm-the-connection-yet)
+screen, and retrying is the remedy. An organisation that is
+already connected carries on as it was. Whenever an attempt is refused, the
+invitation is not applied and is left unused, so it still works once consent is
+in place.
 
 An IT provider's invitation never hands your organisation over by itself. Once
 consent is confirmed, it raises a management request in the provider's name. Your

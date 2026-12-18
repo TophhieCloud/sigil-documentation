@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 323d249 -->
+<!-- last-portal-commit: b1baca8 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-18T09:02:21Z -->
+<!-- last-flag-check: 2026-12-18T10:04:11Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,15 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 18 December
+
+- **Sign-up waits for Microsoft instead of failing.** Microsoft can take a
+  minute or two to catch up after an administrator approves Sigil. A new
+  organisation now waits on a "Finishing up with Microsoft…" screen for up to
+  five minutes, then carries on and finishes setting up by itself, rather than
+  being asked to run the connect step again. See
+  [Connect your organisation](/deploy/connect-your-organisation/#finishing-up-with-microsoft).
 
 ### 15 December
 
