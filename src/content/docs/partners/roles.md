@@ -134,6 +134,23 @@ succession you may be asked to wait a minute.
 These checks apply only to somebody new to the list. Changing the role or scope
 of somebody already on it skips them.
 
+### Somebody who has been renamed
+
+Sigil knows each member of staff by their Microsoft 365 account as well as their
+address. When somebody is renamed in your directory, their place on the list
+moves to the new address the next time they sign in, keeping the same role and
+client access.
+
+If you try to add the new address before that happens, the console refuses it:
+"That person is already staff as" the old address, followed by "Change their
+role there; it moves to" the new address "the next time they sign in." Change
+anything you need on the old row and leave it to move on its own.
+
+A list that already holds two addresses for one person shows a Same person as
+badge on each, naming the other address. Hover over it for the explanation.
+Remove the address you don't need. Removing either one removes the person, as
+described below.
+
 ### The welcome email
 
 Somebody new to the list is emailed a welcome, "You've been added to" your
@@ -155,8 +172,13 @@ To remove somebody:
 2. Choose Remove on their row.
 3. Choose Remove in the confirmation.
 
-They lose access to every client immediately. You cannot remove yourself, and
-a partner must keep at least one Owner.
+They lose access to every client immediately. Removing an address removes the
+person, so if they hold more than one address on the list (see
+[Somebody who has been renamed](#somebody-who-has-been-renamed)), every one of
+them goes. You cannot remove yourself, including an old address of your own,
+and a partner must keep at least one Owner. If any address the person holds is
+an Owner, removing them counts as removing an Owner, and only an Owner can do
+that.
 
 ### Product update emails
 
