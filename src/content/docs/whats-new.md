@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: d84d089 -->
+<!-- last-portal-commit: 939c740 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-19T20:37:55Z -->
+<!-- last-flag-check: 2026-12-19T20:56:38Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,16 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 19 December
+
+- **A short partner link no longer restarts the grace period.** When a partner
+  releases a client, or the client removes the partner's access, a new grace
+  period to add a card now starts only if the link lasted at least as long as
+  the grace period. After a shorter link, an organisation that had a grace
+  period before keeps its old deadline, even one that has passed. A release by
+  Tophhie Cloud always gives a full grace period. See
+  [The grace period after leaving](/partners/clients/#the-grace-period-after-leaving).
 
 ### 18 December
 

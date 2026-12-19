@@ -444,10 +444,12 @@ their own signatures and you are not left paying for them.
 Tophhie Cloud can also release a client on the same terms, one at a time. That
 exists for the case where you cannot: a partner whose staff are locked out cannot
 release anybody, and their clients would otherwise be stranded under a
-partnership that is ending. The client sees no difference either way, because it
-is the same release, with the same return to direct billing, the same grace
-period and the same email to their administrators. It is refused the same way
-for a client with no Admin, until one is granted. See
+partnership that is ending. The client sees almost no difference, because it is
+the same release, with the same return to direct billing and the same email to
+their administrators. The one difference is the grace period: a release by
+Tophhie Cloud always gives the client a full one, as described in
+[the grace period after leaving](#the-grace-period-after-leaving). It is refused
+the same way for a client with no Admin, until one is granted. See
 [leaving the programme](/partners/leaving-the-programme/).
 
 ## A client can end it too
@@ -480,13 +482,32 @@ counting toward your subscription from that point.
 Whichever way a client leaves, by your release, by Tophhie Cloud's or by
 removing your access itself, it goes back to direct billing on a trial that runs
 for the grace period. Signatures carry on during it, and the client adds a card
-before it ends.
+before it ends. The rules below decide whether that is a new grace period or the
+deadline the organisation already had.
 
 An organisation gets one grace period per departure. If it was given one in the
-last 30 days, or within the length of the grace period if that is longer, and it
-leaves a partner again, it keeps the deadline it already had. The clock does not
+last 30 days, or within the length of the grace period if that is longer, and you
+release it or it removes your access, it keeps the deadline it already had. The clock does not
 start again, so joining a partner and leaving straight away does not move the
 day the organisation needs a card.
+
+When you release a client, or the client removes your access, a new grace period
+also depends on how long the client was with you. It starts only if the link
+lasted at least as long as the grace period itself. After a shorter link:
+
+- An organisation that had a grace period before keeps that deadline, even if
+  the day has already passed. If it has, the client needs to add a card straight
+  away to keep signatures running, and any overdue-payment reminders that were
+  under way before it joined you carry on from where they stopped.
+- An organisation that has never had a grace period gets one, once.
+
+Two kinds of departure always give the client a full grace period, whatever its
+history, because the client chose neither of them:
+
+- Tophhie Cloud releasing the client, for example when your own grace period has
+  run out and the client is returned to billing in its own name under clause 7.2
+  of the [partner agreement](/partners/agreement/).
+- Your own organisation being deleted while it still manages the client.
 
 ## Your own tenant
 
