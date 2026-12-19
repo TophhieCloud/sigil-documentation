@@ -14,8 +14,9 @@ Each row carries the client's name and primary domain, the seat count last
 recorded for them, whether they have a published template, and how many people
 hold a portal role in their organisation. A client whose tenant has been
 suspended is badged as such.
-Alongside each row are Manage, which opens the client, and a menu holding
-Release.
+Alongside each row are Manage, which opens the client, and a Client actions
+menu. The menu holds Release client and the add-on switches, and only Owners and
+Admins see it. A Technician sees Manage alone.
 
 The seat figure is the last one the daily count recorded rather than a live
 number, so a client added today shows no seats until the next count runs.
@@ -50,8 +51,9 @@ that kind shows in the client's own [attribute
 coverage](/monitoring/attribute-coverage/) and [activity](/monitoring/activity/)
 views rather than on this list.
 
-Alongside Release, the row menu carries the switch for the
-[branded link domain](/monitoring/branded-link-domain/) add-on. See
+Alongside Release client, the row menu carries the switches for the
+[branded link domain](/monitoring/branded-link-domain/) and
+[customer satisfaction surveys](/monitoring/satisfaction-surveys/) add-ons. See
 [enabling an add-on for a client](#enabling-an-add-on-for-a-client).
 
 ## Adding a client
@@ -158,9 +160,10 @@ assigned to this client." means your [scope](/partners/roles/#client-scoping)
 does not include it. "This client's access is suspended." means the client
 organisation is suspended, and nobody can work inside it until that is lifted.
 
-A Technician still sees Add a client, Request a transfer and Release client in
-the portal, but choosing them is refused with "You don't have access to this
-area." Those actions sit with Owners and Admins.
+A Technician still sees Add a client and Request a transfer in the portal, but
+choosing them is refused with "You don't have access to this area." Those
+actions sit with Owners and Admins. Release client and the add-on switches are
+not offered to a Technician at all.
 
 The portal opens the client's Templates view. A banner at the top reads
 Managing, followed by the client's name, and says that changes are recorded
@@ -227,7 +230,7 @@ client's tracked links from a hostname of their own, and
 rating strip under the client's chosen signatures.
 
 Enable it from the client's row menu on the Clients view, under Enable branded
-link domain… Owners, Admins and Technicians can, and the current
+link domain… Owners and Admins can, and the current
 [partner agreement](/partners/agreement/) has to be accepted first, because it
 adds a charge to your invoice.
 
@@ -240,10 +243,15 @@ The confirmation says the add-on is added to your monthly invoice at your
 partner rate once the client has set a domain up. To take it off again, choose
 Disable branded link domain from the same menu and confirm with Disable.
 
-A Technician can switch it on and cannot then set the hostname up inside the
-client, since that sits under the client's settings and a Technician holds no
-settings capability. The client's own administrators or one of your Owners or
-Admins does that part.
+A Technician can't switch an add-on on or off. An add-on is a decision about
+cost, and disabling the branded link domain removes the client's domain, which a
+Technician can't do from inside the client either. The Client actions menu isn't
+shown to a Technician, and a request made another way, such as through the API,
+is refused with "Only a partner owner or admin can change a client's add-ons."
+
+Setting the hostname up inside the client is for the client's own
+administrators or one of your Owners or Admins, since it sits under the
+client's settings.
 
 The client cannot enable it themselves, since your invoice is not theirs to add
 to. Once you have enabled it, the setup is theirs: the hostname is on their DNS
@@ -260,7 +268,7 @@ Both directions are recorded in your partner audit log and in the client's own
 
 ### Customer satisfaction surveys for a client
 
-Owners, Admins and Technicians can enable it, once the current
+Owners and Admins can enable it, once the current
 [partner agreement](/partners/agreement/) is accepted.
 
 1. Open Clients in the portal sidebar.

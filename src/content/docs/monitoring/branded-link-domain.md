@@ -276,13 +276,13 @@ See [partner billing](/partners/billing/) for how it reaches their invoice.
 | --- | --- |
 | Add, remove or re-check the domain | Admins, a custom role that reaches Tenant settings, and partner Owners and Admins inside a managed client |
 | Buy or drop the add-on | Admins, the Billing role, and a custom role that reaches Subscription and invoices |
-| Enable it for a managed client | Partner Owners, Admins and Technicians |
+| Enable it for a managed client | Partner Owners and Admins |
 
-A partner Technician can switch the add-on on for a client and cannot then set
-the hostname up inside it, because setting up is a settings capability and a
-Technician does not hold one. That is the same line that keeps a Technician out
-of a client's other organisation-wide switches, and it means the client's own
-administrators, or a partner Owner or Admin, finish the job.
+A partner Technician can neither switch the add-on on for a client nor set the
+hostname up inside it. Setting up is a settings capability, and an add-on is a
+cost decision, and a Technician holds neither. That is the same line that keeps
+a Technician out of a client's other organisation-wide switches, so the client's
+own administrators, or a partner Owner or Admin, do both.
 
 Setting a domain up and paying for one are deliberately different permissions.
 The Billing role can decide what the organisation buys without also being able to

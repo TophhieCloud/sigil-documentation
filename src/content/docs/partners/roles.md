@@ -14,7 +14,7 @@ tenant. Each is given a partner role that applies across the client base.
 | --- | --- |
 | Owner | Everything: the client lifecycle, partner billing, staff management and accepting the partner agreement |
 | Admin | The client lifecycle and full configuration inside a client, but not partner billing or staff management |
-| Technician | Signature work inside a client, and correcting what its staff entered about themselves. No client lifecycle, no client user management, no billing |
+| Technician | Signature work inside a client, and correcting what its staff entered about themselves. No client lifecycle, no client add-ons, no client user management, no billing |
 | Billing | Partner billing and per-client usage reports only. No access inside a client at all |
 
 The client lifecycle means adding a client, inviting one, asking to take over an

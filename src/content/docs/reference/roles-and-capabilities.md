@@ -167,7 +167,7 @@ Partner roles apply across a managed client base. See
 | Work inside a managed client at all | Yes | Yes | Yes | No |
 | Exclude a client's mailboxes from Sigil | Yes | Yes | No | No |
 | Create an API key inside a managed client | Yes | Yes | No | No |
-| Switch a client's branded link domain add-on on or off | Yes | Yes | Yes | No |
+| Switch a client's add-ons on or off | Yes | Yes | No | No |
 | Add, invite, transfer or release a client | Yes | Yes | No | No |
 | Partner billing and invoice details | Yes | No | No | Yes |
 | Usage and rebilling export | Yes | No | No | Yes |

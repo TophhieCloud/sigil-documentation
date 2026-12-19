@@ -350,7 +350,7 @@ one at list price.
 
 | | |
 | --- | --- |
-| Enabled by | Partner Owners, Admins and Technicians, from the client's row on the Clients view |
+| Enabled by | Partner Owners and Admins, from the client's row on the Clients view |
 | Charged | Per client with a live domain, averaged over the days it was live, monthly in arrears |
 | Discount | Your partner discount applies |
 | Set up by | The client's own administrators, in their Settings |
