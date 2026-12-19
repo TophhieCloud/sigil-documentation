@@ -156,6 +156,12 @@ Two erasures are refused. You can't erase yourself, so ask another admin. And
 you can't erase your only admin, so make somebody else an admin first. The page
 says so under Erase this person's data, and the button stays greyed out.
 
+If an [IT provider](/partners/overview/) manages your organisation, its staff
+can't erase any of your Admins either. Erasing someone starts by removing their
+access, and your Admins are the people who can end the arrangement with the
+provider. The page tells provider staff to ask one of your Admins, who can make
+the request themselves.
+
 ### Excluding the mailbox as well
 
 Erasing removes what Sigil holds today. It doesn't stop the person using Sigil.

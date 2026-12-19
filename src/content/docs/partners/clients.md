@@ -202,6 +202,12 @@ erasing one person's data from [Privacy requests](/admin/privacy-requests/).
 When you erase somebody, the client's administrators get an email naming you and
 the reference their change log now uses for the person.
 
+You can't demote, remove or erase any of the client's own Admins. They are how
+the client ends the arrangement with you, so only another of their Admins can
+take that access away. You can still invite people and manage everyone else on
+the client's [Users and roles](/admin/users-and-roles/) page. If one of the
+client's Admins needs to go, ask another of their Admins to make the change.
+
 Every key your firm created inside a client is revoked when the partnership with
 that client ends, whichever side ends it. The client's change log records each
 revocation, so an integration that stops working the day after a release has an

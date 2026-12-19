@@ -90,6 +90,9 @@ and Admins count as Admins here while they work inside your tenant. They can
 invite your colleagues and define custom roles. The Users & roles page does not
 offer them the Admin role, though, and shows each of your Admins as read-only,
 so granting, changing or removing an Admin is a job for one of your own Admins.
+Sigil refuses a provider's attempt to demote or remove one of your Admins
+however the request is made, with "A provider can't take admin access away from
+the organisation's own admins. Ask one of their admins to make the change."
 Its Technicians cannot manage users at all.
 
 The Admin role is also the only built-in role that reaches
