@@ -103,7 +103,7 @@ invoice and credit lists, whose rows carry links that pay an invoice and the
 commercial reasoning behind concessions; `PUT /api/admin/users`
 and `POST /api/admin/users/remove`; the custom role routes that write; `PUT /api/admin/settings`, `GET /api/admin/approvals`
 and the draft submit and reject routes; `POST /api/admin/dpa/accept`; everything
-under `/api/admin/managed`, `/api/admin/partner` and `/api/admin/platform`; the
+under `/api/admin/managed` and `/api/admin/partner`; the
 onboarding routes; and the `/api/admin/api-keys` routes themselves. See
 [API keys](/admin/api-keys/).
 
