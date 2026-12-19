@@ -159,8 +159,12 @@ time, and that may have changed. It is refused, and nothing is published, when:
   example because they were removed or moved to a role without it
 - they booked it as staff of your IT provider, and that provider no longer
   manages your organisation, or no longer gives them access to it
-- it was booked with an [API key](/admin/api-keys/), and no key of that name is
-  still live with the templates capability
+- it was booked with an [API key](/admin/api-keys/), and that same key has since
+  been revoked, expired, made read-only or lost the templates capability.
+  Another key with the same name does not count.
+- it was booked with a key your IT provider created, and that provider no longer
+  manages your organisation, is suspended, or has not accepted the current
+  [partner agreement](/partners/agreement/)
 - [publish approval](/signatures/approvals/) has been switched on since, and
   they are not an Admin (or, for provider staff, an Owner or Admin of the
   provider)
@@ -173,6 +177,16 @@ again themselves.
 
 If somebody's sign-in address changes, the bookings they have pending move to
 the new address with them, so a rename on its own does not cause a refusal.
+
+### When your IT provider stops managing your organisation
+
+If your organisation is released from its IT provider, any scheduled publish
+that the provider's staff or keys booked and that has not fired yet is cancelled
+straight away. Bookings your own people made are left alone. Each cancellation
+writes a Scheduled publish entry to the [change log](/monitoring/change-log/)
+with the reason "the provider that booked it no longer manages this
+organisation". To put the change live anyway, an Admin can open the template
+and publish it, or book it again.
 
 A failed schedule is not retried. A publish that threw once will almost certainly
 throw again fifteen minutes later, and a schedule silently retrying forever is

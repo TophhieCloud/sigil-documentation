@@ -512,6 +512,12 @@ publish, also writes an entry against them, showing "refused" and the time it wa
 booked for. See
 [scheduled publishing](/signatures/scheduled-publishing/#when-the-person-who-booked-it-can-no-longer-publish).
 
+When your organisation is released from its IT provider, each scheduled publish
+or staged rollout the provider booked that had not finished is cancelled, and
+each one writes an entry with the reason "the provider that booked it no longer
+manages this organisation". See
+[releasing a client](/partners/clients/#releasing-a-client).
+
 ## Append-only
 
 Entries are never edited or removed. Nothing prunes the log, so it is kept for

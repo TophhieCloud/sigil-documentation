@@ -430,6 +430,14 @@ The confirmation says you lose access immediately, that billing returns to
 them, and that they need to add a payment method to keep signatures running.
 The client leaves your list.
 
+Anything your staff or your keys booked in that client that has not happened
+yet is called off as part of the release. Pending
+[scheduled publishes](/signatures/scheduled-publishing/) are cancelled and
+running [staged rollouts](/signatures/staged-rollouts/) are cancelled. The live
+signature stays as it was, and anyone in a rollout's slice goes back to it. The client's change log records
+each one with the reason "the provider that booked it no longer manages this
+organisation". Bookings the client's own people made are not touched.
+
 Do this when a relationship ends, so the client is not left unable to administer
 their own signatures and you are not left paying for them.
 

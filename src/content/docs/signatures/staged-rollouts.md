@@ -262,7 +262,10 @@ check.
 Each time the evaluation is about to step a rollout up or promote it, Sigil checks
 that the person who started it could still do so now. If they have lost the
 templates capability, their IT provider no longer gives them access, the key
-that started it is no longer live, or
+that started it is no longer live (another key with the same name does not
+count), a key their IT provider created stopped working because the provider is
+suspended or has not accepted the current
+[partner agreement](/partners/agreement/), or
 [publish approval](/signatures/approvals/) has been switched on and they are not
 an Admin, the rollout is cancelled instead of advancing. The slice goes back to
 the current version, as it would after Roll back, and nothing is republished.
@@ -270,6 +273,13 @@ The change log records the cancellation against the system, with the reason.
 
 Rolling back and the 30 day retirement only ever reduce who sees the new
 version, so neither depends on who started the rollout.
+
+If your organisation is released from its IT provider, any rollout that the
+provider's staff or keys started and that is still running is cancelled at
+once, rather than at its next step. The slice goes back to the current version,
+as it would after Roll back. The change log records each one with the
+reason "the provider that booked it no longer manages this organisation".
+Rollouts your own people started carry on.
 
 It also assumes the add-in is deployed and reporting. During the initial
 deployment, before propagation has finished, there is nothing to measure. Get to
@@ -281,7 +291,8 @@ one.
 
 The [change log](/monitoring/change-log/) records who started the rollout, each
 step up, and how it ended (promoted, rolled back, retired after 30 days, or
-cancelled because the person who started it can no longer publish), with the
+cancelled because the person who started it can no longer publish or because
+your IT provider released your organisation), with the
 reason the evaluation gave. Passes that decide to hold at the current step
 are not logged, and neither is a rollout cancelled because the template was
 published over it. A
