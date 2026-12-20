@@ -611,7 +611,14 @@ one contact: the work email address of the admin who signed your organisation
 up. Your billing email is used instead when that admin is not known, or when the
 address belongs to Tophhie Cloud, which happens when Tophhie Cloud staff set an
 organisation up on someone else's behalf. With neither, no contact is sent. Sigil
-holds no name for that admin, so none is sent. Directory attributes, mailboxes, templates, usage
+holds no name for that admin, so none is sent.
+
+An organisation that a partner manages gets no contact at all, however it is
+billed. Its commercial relationship is with its provider, so the contact sits
+on the partner's own account record instead. The organisation's company record
+and its link to the partner are still kept. A contact recorded before the
+organisation was linked to the partner is left as it was, and nothing new is
+written to it. Directory attributes, mailboxes, templates, usage
 telemetry and portal activity never go into it. HubSpot is not a sub-processor,
 because it holds none of the data Sigil processes for you, which is why the
 [sub-processor list](/security/compliance/#sub-processors-and-where-data-is-stored)
