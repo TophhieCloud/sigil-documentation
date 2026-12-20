@@ -119,6 +119,17 @@ After looking a person up, you have two downloads.
 date. It holds every record the look-up counts, in full, including other
 people's addresses where a record names them. It's meant for your own records.
 
+Two kinds of record are shaped differently:
+
+- A record written by Tophhie Cloud support, such as a notice sent to your
+  organisation or a note on your account, names its author as
+  "Sigil operator" with the operator's reference, such as `OP-7K3F`, just as
+  your [change log](/monitoring/change-log/) does.
+- When your partner's staff export someone in your organisation, billing emails
+  in the person's account emails show that an email was sent and when, but not
+  its subject or content. Partner roles don't cover your organisation's billing.
+  Your own Admins get these emails in full. The report follows the same rule.
+
 **Download report** downloads a readable HTML file named
 `sigil-privacy-report-` followed by the date, to send to the person who asked.
 It contains the person's header, the table, each of their records in plain
