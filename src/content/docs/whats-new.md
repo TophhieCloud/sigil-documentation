@@ -16,24 +16,6 @@ are available to every organisation.
 
 ### 21 December
 
-- **Seat reductions no longer wait 24 hours.** The one-day wait described in the
-  two entries below has been removed, along with its notes and badges. Taking
-  mailboxes out of Sigil in Cost management now lowers your seat count about a
-  minute later if you pay Tophhie Cloud directly, or at the next nightly count if
-  you are billed through a partner. See
-  [When a reduction counts](/admin/cost-management/#when-a-reduction-counts).
-- **See when a seat reduction will count.** While a cost management reduction
-  waits out its 24 hours, Billing and the Billed mailboxes tab now show the count
-  still used for billing, the count it will move to, and when the wait ends.
-  Partners see a badge on each client affected, on the Seats by client tab of
-  Partner billing. See
-  [When a reduction counts](/admin/cost-management/#when-a-reduction-counts).
-- **Seat reductions count after a full day.** If you pay Tophhie Cloud directly,
-  taking mailboxes out of Sigil in Cost management now lowers your seat count once
-  your settings have gone 24 hours without a change, at the next nightly count.
-  Signatures still stop straight away, and increases are still counted about a
-  minute later. See
-  [When a reduction counts](/admin/cost-management/#when-a-reduction-counts).
 - **Clearer result when a card is declined on reactivation.** If the first payment
   is declined when you reactivate a cancelled subscription, the portal now says
   so and undoes the attempt. The invoice is voided, you owe nothing for it, and
