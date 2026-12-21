@@ -489,20 +489,15 @@ The list is read live from your directory, while the seat figure on the
 Billing view, and on your invoice, comes from a stored count. What the tab says
 about that depends on how you are billed:
 
-- **You pay Tophhie Cloud directly.** The tab says a mailbox you add counts
-  about a minute after you change your list, and one you take off the bill stops
-  counting once your list has
-  [stayed unchanged for a day](#when-a-reduction-counts). A mailbox newly
-  licensed in your directory still waits for the nightly count.
-- **You are billed through a partner.** The tab says the count is taken
-  overnight, so a change made today may not show in the billing figure yet. A
-  mailbox you take off the bill waits for the same unchanged day.
+- **You pay Tophhie Cloud directly.** Sigil recounts your seats about a minute
+  after any change to your cost management list. The tab says the billing count
+  "updates about a minute after you change your list". A mailbox newly licensed
+  in your directory still waits for the nightly count.
+- **You are billed through a partner.** The count is taken overnight, so a
+  change made today may not show in the billing figure until tomorrow, and the
+  tab says so.
 - **Your organisation is not billed per seat.** The tab says nothing is charged
   for these mailboxes, though they still count as seats.
-
-While a reduction is waiting out that day, a note above the table gives the count
-still used for billing, the count it will move to, and when the wait ends. See
-[the note while a reduction waits](#the-note-while-a-reduction-waits).
 
 If you change the cost management list after this one has loaded, it is fetched
 again, so the names and the figures beside them never disagree. If your
@@ -537,10 +532,9 @@ are back in.
 | --- | --- |
 | The signature stops | Immediately. The next compose is refused |
 | The signature comes back | At the next compose, or up to ten minutes later for somebody who was composing while excluded |
-| The seat count goes up | About a minute after your last change if you pay Tophhie Cloud directly. Several changes in a row are counted once, after the last. Partner-billed organisations wait for the nightly count |
-| The seat count goes down | At the first nightly count after your settings have gone a full 24 hours without a change in Sigil, however you are billed. See [when a reduction counts](#when-a-reduction-counts) |
-| The Billing view's seat figure | Once the change has been counted. The Cost management view shows it at once, so the two disagree until then |
-| The price changes | On the next invoice raised after the seat count has changed |
+| The [seat count changes](#when-a-reduction-counts) | About a minute after your last change if you pay Tophhie Cloud directly. Several changes in a row are counted once, after the last. Partner-billed organisations wait for the next nightly count |
+| The Billing view's seat figure | Once that count has run: about a minute later for a direct subscription, the next morning for a partner-billed one. This view shows the change at once, so the two disagree until then |
+| The price changes | On your next invoice |
 
 Seat changes never produce a mid-cycle invoice or a credit, so excluding twenty
 mailboxes today does not refund part of this month. That is the same treatment a
@@ -548,91 +542,37 @@ leaver already gets. See [billing](/admin/billing/).
 
 ### When a reduction counts
 
-Taking mailboxes out of Sigil stops their signatures straight away, but your
-seat count does not fall until your cost management settings have gone a full 24
-hours without a change made in Sigil. The settings are the mode and the list of
-mailboxes and groups. Until then the count stays where it was.
+Taking mailboxes out of Sigil lowers your seat count at the next count. There is
+no waiting period, and adding mailboxes is counted at the same speed.
 
-For an organisation that pays Tophhie Cloud directly:
-
-- Exclude ten mailboxes at 10:00 on Monday. The recount a minute later and
-  Monday night's count both still include them. Tuesday night's count leaves them
-  out, and your subscription follows.
-- Change the settings again on Tuesday, even to add a mailbox back, and the 24
-  hours start again from that change.
-- Choosing Refresh on a group's row also starts the 24 hours again if the
-  group's membership has changed. The nightly refresh of your groups never does,
-  whatever it finds. If a group on your list changes in Entra and nobody has
-  changed the settings in Sigil in the last 24 hours, a reduction it brings is
-  counted that same night.
-- An increase is never held back. It is counted about a minute later.
-- While the 24 hours run, a drop for any other reason, such as a leaver, waits
-  with it.
-
-To have a reduction on your next invoice:
-
-1. Open Billing in the portal sidebar and check your renewal date.
-2. Make the change in Cost management at least two full days before that date.
-3. Leave the mode and the list alone, and do not choose Refresh on a group,
-   until the count has moved.
-4. Open Billing again after the second night and check the seat figure has
-   dropped.
-
-#### The note while a reduction waits
-
-While a reduction is waiting, the portal shows a note with both counts and the
-time the 24 hours end. For example:
-
-> The count used for billing is still 40, not 30, because the cost management
-> list changed in the last day. A reduction counts once the list has stayed
-> unchanged for a day, so without further changes the count moves to 30 at the
-> first seat update after 22 Dec, 10:14. Any seat minimum or prepaid seats still
-> apply.
-
-| Where | When you see it |
+| How you are billed | When the count moves |
 | --- | --- |
-| The [Billed mailboxes](#seeing-who-is-billed) tab of Cost management | As soon as the list is read after the change |
-| The Billing view, below the seat figure | Once the recount has run, about a minute after the change. Reload the page to see it. Only for an organisation that pays Tophhie Cloud directly |
+| You pay Tophhie Cloud directly | About a minute after your last change |
+| Through a partner | At the next nightly count |
 
-To find out when a reduction will count:
+To check that a reduction has been counted on a direct subscription:
 
-1. Open Cost management in the portal sidebar, then the Billed mailboxes tab.
-2. Read the note above the table. If there isn't one, no reduction is waiting
-   out the 24 hours.
-3. Leave the mode and the list alone, and do not choose Refresh on a group,
-   until the count has moved. Another change starts the 24 hours again, even one
-   made after the time in the note but before that night's count.
-
-The time is when the 24 hours end, not when the figure moves. The note goes away
-at that time, and the lower count normally follows at that night's count, so for
-a few hours the Billing view can still show the higher figure with no note
-beside it.
-
-Both numbers are mailbox counts. A [seat minimum](/admin/billing/#minimum-seats)
-or prepaid seats are applied afterwards, so the amount you pay may not change
-when the count does. An organisation that is not billed per seat never sees the
-note.
-
-#### If a partner bills you
-
-If your organisation is billed through a partner, the same 24 hours apply to the
-nightly count your provider is billed from. The note on the Billed mailboxes tab
-then speaks of "the count used for your partner's billing", which moves at the
-first nightly count after the time shown. See
-[when a reduction counts](/partners/billing/#when-a-reduction-counts) on the
-partner side.
+1. Make the change in Cost management.
+2. Wait a minute or two, then open Billing in the portal sidebar. If it was
+   already open, reload the page.
+3. Compare the seat figure with the number of mailboxes on the
+   [Billed mailboxes](#seeing-who-is-billed) tab. A
+   [seat minimum](/admin/billing/#minimum-seats) or
+   [prepaid mailboxes](/admin/billing/#prepaid-mailboxes) are applied after the
+   count, so the amount you pay may not change when the count does.
 
 ### On a partner's invoice
 
 An IT provider whose partner invoice is worked out on the period's average sees
 it sooner. There is still no mid-cycle invoice, but the excluded mailboxes stop
-counting towards that average once your settings have stood unchanged for a
-full day, so the current period's charge already reflects them. See
-[when a reduction counts](/partners/billing/#when-a-reduction-counts).
+counting towards that average from the day they are measured, so the current
+period's charge already reflects them. See
+[how the average is worked out](/partners/billing/#how-the-average-is-worked-out).
 
 ### When a mailbox goes back
 
-Putting a mailbox back has one delay worth knowing about. The seat returns on the next invoice, and Sigil serves the
+Putting a mailbox back works the same way in reverse, with one delay worth
+knowing about. The seat returns on the next invoice, and Sigil serves the
 signature to the next message that asks for it. The add-in may not ask straight
 away: a mailbox that was refused in the last ten minutes has that refusal noted
 on the device, and an automatic message inside the window stops without

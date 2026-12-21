@@ -51,11 +51,7 @@ bill. See [cost management](/admin/cost-management/).
 
 Where a group is excluded, its membership is re-read each night just before the
 seat count is calculated, so a joiner or a leaver reaches the invoice within a
-day or two of the change in your directory. Somebody leaving an excluded group
-raises your count that night. Somebody joining one lowers it that night too,
-unless somebody has changed your cost management settings in Sigil in the last
-24 hours. In that case
-[the reduction waits](/admin/cost-management/#when-a-reduction-counts).
+day of the change in your directory.
 
 An account that was invited into your organisation stays outside the seat count
 even if it was later converted to a member account and given a licensed mailbox
@@ -76,14 +72,9 @@ seat count, and that is expected.
 
 A daily job syncs your seat count to the subscription. If you pay Tophhie Cloud
 directly, a change to your [cost management](/admin/cost-management/) list also
-triggers a recount about a minute later, so an increase reaches the subscription
-the same day rather than the next morning. Several changes in a row are counted
-once, after the last of them. A reduction you make there is held until your cost
-management settings have gone a full 24 hours without a change in Sigil, and
-comes off at the next nightly count after that. See
-[when a reduction counts](/admin/cost-management/#when-a-reduction-counts).
-
-Quantity changes do not trigger a mid-cycle invoice, so
+triggers a recount about a minute later, so the subscription follows the list the
+same day rather than the next morning. Several changes in a row are counted once,
+after the last of them. Quantity changes do not trigger a mid-cycle invoice, so
 drift never produces a surprise charge partway through a month.
 
 Your organisation is counted on its own rather than as one pass through a list of
@@ -152,9 +143,7 @@ your [change log](/monitoring/change-log/).
 Licensed mailboxes that never send mail from Outlook can be taken off the bill.
 Excluding one stops its signature and removes its seat, and Sigil will point out
 which mailboxes are candidates by naming the ones that have never applied a
-signature. The seat comes off once your settings have stood unchanged for a full
-day, so make the change at least two days before your renewal. See
-[cost management](/admin/cost-management/).
+signature. See [cost management](/admin/cost-management/).
 
 ## Prepaid mailboxes
 
@@ -447,15 +436,9 @@ The practical effect depends on what changed:
   [cost management list](/admin/cost-management/), a group you add, remove or
   resync there, or a switch of list mode, is recounted about a minute later if
   you pay Tophhie Cloud directly. Reload the Billing view after a minute or so to
-  see the new figure. An increase shows then. A reduction does not: the figure
-  stays where it was until the settings have gone
-  [a full 24 hours without a change](/admin/cost-management/#when-a-reduction-counts).
-  On a direct subscription the page's description says the same: seats are
-  counted again "about a minute after a change to your cost management list adds
-  mailboxes", and a mailbox taken off the bill "stops counting once the list has
-  stayed unchanged for a day". While a reduction waits, a note below the seat figure
-  gives the count still used for billing, the count it will move to, and
-  [when the wait ends](/admin/cost-management/#the-note-while-a-reduction-waits).
+  see the new figure. On a direct subscription the page's description says so:
+  seats are counted nightly "and again about a minute after any change to your
+  cost management list".
 - A leaver or a new licence in your directory is reflected after the next
   nightly count, not the moment you reload.
 - If your organisation is billed through a partner, every change waits for the
@@ -484,11 +467,6 @@ organisation has a [minimum](#minimum-seats) and fewer licensed mailboxes than
 it, billed starts from the minimum instead. Prepaid
 mailboxes are part of the count, not added on top of it. Licensed mailboxes are
 counted after any you have [excluded](/admin/cost-management/).
-
-On a night when [a reduction is waiting](/admin/cost-management/#when-a-reduction-counts),
-the two figures differ, and looking up the day shows both. With ten of 80
-mailboxes just excluded and none prepaid, it reads "70 licensed mailboxes at the
-nightly count · billed on 80 − 0 prepaid = 80 billed".
 
 To read it:
 

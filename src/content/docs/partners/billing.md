@@ -16,7 +16,7 @@ Partner billing is in the portal sidebar for the Owner and Billing
 | Tab | What it holds |
 | --- | --- |
 | Your subscription | Any payment warnings, the [figures for the period so far](#checking-the-period-so-far), your partner discount, the card on file or your invoice terms, and the buttons for the card and Stripe's customer portal |
-| Seats by client | Today's billable mailboxes for each client, with a badge on any client that has a [prepaid block](#prepaid-mailboxes-for-a-client) or a [reduction waiting to count](#seeing-which-clients-are-waiting) |
+| Seats by client | Today's billable mailboxes for each client, with a badge on any client that has a [prepaid block](#prepaid-mailboxes-for-a-client) |
 | Billing details | The [details your invoices are addressed to](#your-invoice-details) |
 | Documents | Your [invoices and credits](#how-you-pay). It only appears once your partner subscription exists |
 
@@ -42,11 +42,8 @@ disabled accounts and accounts invited in from outside the client's organisation
 excluded. See [what counts as a seat](/admin/billing/#what-counts-as-a-seat).
 
 Mailboxes kept out of Sigil through [cost management](/admin/cost-management/)
-come off that count too, partway through a period rather than at its boundary.
-A reduction counts once the client's cost management settings have stood
-unchanged for a full day, so it usually comes off at the second nightly
-measurement after the change rather than the first. See
-[when a reduction counts](#when-a-reduction-counts). Because your charge is an [average of the days](#how-the-average-is-worked-out),
+come off that count too, from the next daily measurement rather than at a period
+boundary. Because your charge is an [average of the days](#how-the-average-is-worked-out),
 an exclusion made late in the month takes only the remaining days off. A mailbox
 trimmed on the 29th has still been served for 28 days, and is billed for them.
 Partner Owners and
@@ -141,54 +138,6 @@ Refresh seats, on the Partner billing page, only fills in a day that nothing has
 measured yet. A mailbox excluded in the afternoon and added back in the evening
 therefore cannot rewrite the day it was served.
 
-### When a reduction counts
-
-A client's measurement can fall below its last measured day only once its cost
-management settings, the mode and the list of excluded or included mailboxes,
-have gone a full 24 hours without a change. Until then the night's figure for
-that client stays at its last measured day's count.
-
-- Exclude ten mailboxes at 10:00 on Monday. Monday night's measurement is less
-  than 24 hours later, so it still counts them. Tuesday night's measurement
-  leaves them out.
-- Change the client's settings again on Tuesday and the 24 hours start again
-  from that change. Choosing Refresh on one of the client's groups does the same
-  if the group's membership has changed.
-- The nightly refresh of the client's groups does not start the 24 hours. If a
-  group changes in Entra and nobody has changed the settings in Sigil in the
-  last 24 hours, a reduction it brings is measured that same night.
-- An increase is never held back. Adding mailboxes, or putting an excluded one
-  back, counts from the next nightly measurement.
-- A client that stops being billed to you, because it is suspended, made exempt
-  or released, counts as zero from that night as usual. The hold only applies to
-  cost management changes.
-
-#### Seeing which clients are waiting
-
-The Partner billing page counts seats live, so Seats in use falls as soon as a
-client's list changes, while the night's measurement may not. To see which
-clients are still counted at an earlier figure:
-
-1. Open Partner billing in the portal sidebar. On the Your subscription tab,
-   look under Seats in use for a line such as "10 more still counted while a
-   reduction waits a day (see Seats by client)". If there is no such line, no
-   client's reduction is waiting out the 24 hours.
-2. Open the Seats by client tab. Each client with a reduction waiting has a
-   badge beside its name, such as "Counted at 40 until after 22 Dec, 10:14". The
-   Seats column still shows its live count.
-3. Hover over the badge to read both counts and the reason in full.
-
-The client's measurement moves down at the first nightly count after the time on
-the badge, as long as nobody changes its cost management settings again before
-then. The badge goes away at that time, which can be a few hours before the
-nightly count. The figures are mailbox counts, before any
-[prepaid block](#prepaid-mailboxes-for-a-client).
-
-The client sees the same explanation on the Billed mailboxes tab of its own
-[Cost management](/admin/cost-management/#the-note-while-a-reduction-waits) view.
-
-#### Moving between partners, and suspension
-
 A client that moves from one partner to another is counted once a day, for
 whichever partner measured it first that day. The same rule decides which
 partner's usage export lists it for that day, so the report you rebill from
@@ -221,7 +170,7 @@ note and the billing buttons sit in a strip beneath them.
 | Figure | What it shows |
 | --- | --- |
 | Status | Your partner subscription's state: Active, Trial, Not set up, Payment failed or Cancelled. Not set up is shown in the warning colour, and Payment failed and Cancelled in red |
-| Seats in use | Today's billable mailboxes across every client, with how many clients that covers, as in "across 12 clients". While a reduction is waiting, a second line says how many more mailboxes are [still counted](#seeing-which-clients-are-waiting) |
+| Seats in use | Today's billable mailboxes across every client, with how many clients that covers, as in "across 12 clients" |
 | Average this period | The average so far, to two decimal places, with how many days have been measured. It shows a dash until the first night of the period has been measured. Where a [prepaid block](#prepaid-mailboxes-for-a-client) applies, this is the average after the block, and the average as measured is shown beside it, as in "34.20 measured, before prepaid" |
 | Prepaid mailboxes | Only shown while one of your clients has a prepaid block. The prepaid mailboxes across all your clients today, "netted off your clients' usage" |
 | This month, estimated | Your seats and any [add-ons](#add-ons-on-a-client) for the period so far, at your rates and less your partner discount. Seats are the average so far, after any prepaid block; before your account moves to the average, they are today's count instead. When add-ons are part of the figure, a line below splits it, as in "£0.00 seats + £12.00 add-ons". While a [change of invoice date](#changing-your-invoice-date) is cutting the period short, it is scaled to the days that invoice covers and reads, for example, "for 9 of 31 days" |
