@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 1308166 -->
+<!-- last-portal-commit: 8a39a30 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-21T09:02:38Z -->
+<!-- last-flag-check: 2026-12-21T09:46:56Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,14 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 21 December
+
+- **No product updates for a managed organisation's own admins.** If an MSP
+  partner manages your organisation, your own admins no longer receive product
+  update emails, whatever your settings say. Your provider's staff receive them
+  instead, and service notices still reach your admins as before. See
+  [Product updates](/admin/emails-sigil-sends/#product-updates).
 
 ### 19 December
 

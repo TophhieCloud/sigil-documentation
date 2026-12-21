@@ -336,6 +336,20 @@ that an admin in their organisation can approve or decline it.
 
 Nothing moves until it is approved. A transfer request is a request, not a claim.
 
+The request is checked again at the moment the administrator chooses Approve,
+not only when you sent it. The approval is refused, and nothing moves, if
+either of these has changed in the meantime:
+
+- The organisation has been linked to a provider since the request was sent.
+  The administrator is told it is already managed by a provider and that the
+  existing arrangement has to end first.
+- Your firm can't take on new organisations at the moment, for example because
+  it has been suspended or hasn't yet accepted the
+  [partner agreement](/partners/agreement/) now in force. The administrator is
+  told the request can't be approved.
+
+Declining always works, whatever has changed.
+
 Approving it stops the organisation's own subscription before its seats move onto
 your bill, so nobody pays twice for the same month. If that step fails, the
 organisation is not moved onto your billing: it is told plainly that it is still
