@@ -185,10 +185,9 @@ that.
 The same page holds the partner's product update switch, which only Owners can
 change in the console. With it on, which is the default, the partner's Owners and Admins receive the occasional round-up of
 what has changed in Sigil, and turning it off stops them for all partner staff.
-It does not change what a client's own administrators receive: an
-organisation you manage gets no product updates for its own admins, whatever its
-[settings](/admin/settings/#product-update-emails) say, so for that client your
-staff are the only people who hear about them. And anybody can still stop product updates for their own address from the link at
+It does not change what a client's own administrators receive, since they
+decide in their own [settings](/admin/settings/#product-update-emails), and
+anybody can still stop product updates for their own address from the link at
 the bottom of one. See
 [emails Sigil sends](/admin/emails-sigil-sends/#product-updates).
 

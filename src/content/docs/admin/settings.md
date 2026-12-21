@@ -94,13 +94,6 @@ It is on by default, like the digest. The people it reaches already run Sigil
 for your organisation, the mail is about the service they use, and every copy
 carries its own way out.
 
-If an MSP partner manages your organisation, your own admins don't receive
-product updates at all, whichever way this switch is set. Product updates count
-as marketing, and Sigil doesn't add an organisation that a partner manages to
-its marketing. Your provider's staff receive them instead, under their own
-[partner switch](/partners/roles/#product-update-emails). Service messages still
-reach your admins as usual.
-
 That way out is personal. Each product update has a link at the bottom that
 stops them for that one address, with no sign-in, and nobody else can undo it.
 The same page offers Start them again, so the person can change their mind.

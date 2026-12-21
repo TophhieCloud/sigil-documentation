@@ -246,14 +246,10 @@ reminder is skipped for a suspended organisation or one being deleted.
 A product update is the one message on this page that is news rather than
 service. It tells your administrators what has changed in Sigil and asks nothing
 of them, so it is also the one you can stop. It only goes to organisations Sigil
-is serving, never to one that has left.
-
-It also never goes to the administrators of an organisation that an MSP partner
-manages. A product update is marketing, and Sigil doesn't add a managed
-organisation to its marketing, so the provider's staff receive it instead. This
-is checked again when the email is sent, so an organisation linked to a partner
-after an update was scheduled still doesn't get it. Service notices are not
-affected and reach a managed organisation's administrators as before.
+is serving, never to one that has left. An organisation that an MSP partner
+manages is treated like any other: its own administrators receive product
+updates under its own setting, and the provider's staff receive them under the
+partner's switch.
 
 There are two ways to stop them, and either is enough:
 
@@ -425,9 +421,8 @@ same way a lapsed organisation is, because terms are announced to partners still
 on them. Both kinds can be addressed this way, a service notice and a product
 update alike.
 
-A [product update](#product-updates) can reach partner staff the same way,
-but unlike a service notice it never reaches a managed client's own
-administrators. The partner has its own switch for it on Partner staff in the console, which covers
+A [product update](#product-updates) can reach partner staff the same way. The
+partner has its own switch for it on Partner staff in the console, which covers
 its Owners and Admins and nobody else. Tophhie Cloud can also turn it off at the
 partner's request. Each person can still stop them for their own address from
 the link at the bottom of one.
