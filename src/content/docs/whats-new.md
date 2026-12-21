@@ -14,21 +14,6 @@ are available to every organisation.
 
 ## December 2026
 
-### 21 December
-
-- **Managed organisations get product updates again.** Earlier today, product
-  update emails stopped reaching the own admins of an organisation that an MSP
-  partner manages. That change has been undone. Your admins receive them again
-  under your organisation's own setting, and anyone can still stop them for
-  their own address from the link in each email. See
-  [Product updates](/admin/emails-sigil-sends/#product-updates).
-
-- **No product updates for a managed organisation's own admins.** If an MSP
-  partner manages your organisation, your own admins no longer receive product
-  update emails, whatever your settings say. Your provider's staff receive them
-  instead, and service notices still reach your admins as before. See
-  [Product updates](/admin/emails-sigil-sends/#product-updates).
-
 ### 19 December
 
 - **A short partner link no longer restarts the grace period.** When a partner
