@@ -152,7 +152,7 @@ See [branded link domain](/monitoring/branded-link-domain/).
 | Template publish | Seconds |
 | Staged publish, for the mailboxes in the slice | Seconds |
 | Promoting or abandoning a staged rollout | Seconds |
-| Scheduled publish | Within 15 minutes after its instant, never before |
+| Scheduled publish | Normally within a minute of its instant, never before |
 | Version restore | Seconds |
 | Image upload or replacement | Seconds |
 | Footer edit | Seconds |
@@ -235,7 +235,8 @@ Both conditions on the last two rows must hold before a rollout is pulled. See
 | --- | --- |
 | Pending schedules per template | One. Booking a second replaces the first |
 | Furthest ahead a publish may be booked | 365 days |
-| How often schedules are checked | Every 15 minutes |
+| When a booked publish fires | Normally within a minute of its instant, never before |
+| How often Sigil checks for a booking that was missed | Every 15 minutes |
 | Retries after a failed schedule | None. The failure and its reason are kept |
 
 See [scheduled publishing](/signatures/scheduled-publishing/).

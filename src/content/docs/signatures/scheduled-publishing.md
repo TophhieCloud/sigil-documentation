@@ -85,12 +85,16 @@ which is the version of the warning you see without opening anything.
 
 ## When it fires
 
-Schedules are checked every fifteen minutes. A publish lands within fifteen
-minutes after its instant, and never before it.
+A booked publish normally lands within a minute of the time you chose, and never
+before it. The Schedule dialog in both editors says the same.
 
-Sigil says "within fifteen minutes" rather than implying second precision,
-because that is what it can honestly promise. If you need something to be live by
-09:00, book it for 08:30.
+Sigil also checks every fifteen minutes for any booking that is due and has not
+fired. If the timed publish is lost or delayed, the next of those checks fires it,
+so on a bad day it can land up to about fifteen minutes late. If something must be
+live by 09:00 with no exceptions, book it for 08:30.
+
+The same timing applies to a booking made only a few minutes ahead, and to
+several templates booked close together.
 
 A schedule missed while Sigil was unavailable fires late rather than never. Late
 is recoverable and visible. Never is neither.
@@ -136,7 +140,7 @@ A message confirms the scheduled publish is cancelled and the banner goes.
 
 A schedule that cannot publish is marked failed with the reason, and the row is
 kept rather than removed. It is not retried, because a publish that failed once
-will almost certainly fail again fifteen minutes later.
+will almost certainly fail again on the next try.
 
 The portal does not show a failed schedule. The Scheduled badge and the editor's
 banner simply disappear and the live body is unchanged. Most failures write no
@@ -189,7 +193,7 @@ organisation". To put the change live anyway, an Admin can open the template
 and publish it, or book it again.
 
 A failed schedule is not retried. A publish that threw once will almost certainly
-throw again fifteen minutes later, and a schedule silently retrying forever is
+throw again on the next try, and a schedule silently retrying forever is
 worse than one you can see has failed and why.
 
 ## What is recorded

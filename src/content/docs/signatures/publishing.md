@@ -264,7 +264,7 @@ effect immediately:
 | --- | --- |
 | Template publish | Seconds |
 | Staged publish | Seconds, for the mailboxes in the slice only |
-| Scheduled publish | Within 15 minutes after the instant you booked, never before |
+| Scheduled publish | Normally within a minute of the instant you booked, never before |
 | Image upload or replacement | Seconds |
 | Banner window opening or closing | Immediately |
 | Footer edit | Seconds |

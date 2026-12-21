@@ -114,7 +114,7 @@ either way.
 ## Can we make a signature change go live at a particular time?
 
 Yes. A [scheduled publish](/signatures/scheduled-publishing/) books the change for
-an instant you choose and fires within fifteen minutes after it, never before.
+an instant you choose. It normally fires within a minute of that time, never before.
 The body is captured when you book it, so an edit made in between cannot silently
 change what goes live overnight.
 

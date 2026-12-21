@@ -164,8 +164,8 @@ Cloud can narrow it to those with a recently active mailbox on an add-in older
 than a given version, those on a particular plan or holding a particular add-on,
 or the clients of one partner. Narrowing only ever takes organisations out of
 the audience above, never adds any. An announcement can also be written ahead
-and scheduled for up to 30 days later. It goes out within 15 minutes of the time
-chosen, and who receives it is worked out when it is sent, so an organisation
+and scheduled for up to 30 days later. It normally goes out within a minute of the
+time chosen, and who receives it is worked out when it is sent, so an organisation
 that joins or leaves in the meantime is treated as it stands on the day.
 
 An announcement about a change to one of the published agreements (the data

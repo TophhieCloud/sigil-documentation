@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: ea8c272c -->
+<!-- last-portal-commit: a31dbc00 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-21T21:47:44Z -->
+<!-- last-flag-check: 2026-12-21T22:17:00Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,11 @@ are available to every organisation.
 
 ### 21 December
 
+- **Scheduled publishes land on time.** A publish you book now normally goes live
+  within a minute of the time you chose, and never before it. It used to take up
+  to 15 minutes. If the timed publish is missed, a check every 15 minutes still
+  picks it up. See
+  [When it fires](/signatures/scheduled-publishing/#when-it-fires).
 - **Mailboxes can't be taken off the bill in the 3 days before renewal.** If you
   pay Tophhie Cloud directly, Cost management now shows the date and time to
   exclude mailboxes by, and the buttons that take mailboxes off are disabled from
