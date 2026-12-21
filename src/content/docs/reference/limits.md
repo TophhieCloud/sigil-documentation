@@ -377,6 +377,7 @@ See [API keys](/admin/api-keys/).
 | Renewal or invoice day | Any day from the 1st to the 28th, moved by Tophhie Cloud on request. See [changing your renewal day](/admin/billing/#changing-your-renewal-day) |
 | Notice before a renewal or invoice day move | At least 3 full days |
 | Pause on taking mailboxes off the bill | The 3 days before a direct subscription renews. Adding them back always works. See [the pause before a renewal](/admin/cost-management/#the-pause-before-a-renewal) |
+| Cost alert | Sent when the next bill is set to change by 5%, 10%, 20% or 50% (10% by default), and by at least 3 mailboxes. Direct customers only. See [cost alerts](/admin/cost-management/#cost-alerts) |
 | Seat figure on the Billing view | Last night's count, or a newer daytime correction. Counted live only when there is none from the last 26 hours |
 | Exclusion suggestion window | 90 days without a successful apply |
 | Exclusion note | 200 characters |

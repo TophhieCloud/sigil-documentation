@@ -75,6 +75,7 @@ organisation who can actually act on it.
 | Add your billing details before your Sigil trial ends | A trial about to convert still has incomplete billing details, so it has been set to end on its trial date. Names the date and what happens either way |
 | Your Sigil payment failed, or your Sigil invoice is overdue | A payment has failed, or an invoice has gone past its due date. Names the day signatures stop |
 | Your Sigil signatures stop on a named day | About a week before the grace period runs out, if it is still unsettled |
+| Your next Sigil bill is going up, or is going down | Your next bill is set to change by at least the percentage you chose, 10% by default, and by at least 3 mailboxes. Gives the two mailbox counts and the approximate monthly difference. See [cost alerts](/admin/cost-management/#cost-alerts) |
 | Prepaid mailboxes added to your plan | Tophhie Cloud has recorded a [prepaid block](/admin/billing/#prepaid-mailboxes) for you. Gives the number of mailboxes and the days it runs from and to |
 | Prepaid mailboxes on your plan have ended | Tophhie Cloud has ended a prepaid block early. Names the day it stopped applying, and says mailboxes are billed monthly at your usual rate from then |
 | Your prepaid mailboxes end on a named day | Thirty days before a [prepaid block](/admin/billing/#prepaid-mailboxes) ends, once per block. Says that mailboxes are billed monthly at your usual rate after that |
@@ -273,7 +274,7 @@ messages in the table above.
 
 ### The billing notices
 
-The five billing messages go to everybody who could do something about them:
+The billing messages go to everybody who could do something about them:
 every Admin and every holder of the Billing [role](/admin/users-and-roles/),
 plus the billing email on your [billing profile](/admin/billing-profile/) if you
 have set one. Duplicates are removed, so somebody who is both is mailed once.
@@ -350,6 +351,12 @@ an organisation on a free arrangement are both left alone, because telling
 either that a card is about to be needed would be wrong. So is a suspended
 organisation, and one whose deletion is already scheduled, on the grounds that a
 payment reminder is not their most relevant news.
+
+A cost alert goes to the same people, in the morning, when your next bill is set
+to move by the percentage chosen on the Alerts tab of Cost management. It is on at
+10% unless you change it, and only organisations that pay Tophhie Cloud directly
+get one. See [cost alerts](/admin/cost-management/#cost-alerts) for when it is
+sent and how to turn it off.
 
 ### Satisfaction surveys
 

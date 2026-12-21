@@ -47,6 +47,7 @@ organisation.
 | Including a mailbox in Sigil, or taking it out | Yes |
 | Listing an Entra group in cost management, and every later change to who it covers | Yes |
 | Changing the cost management mode | Yes |
+| Changing or turning off [cost alerts](/admin/cost-management/#cost-alerts) | Yes |
 | Creating or revoking an API key | Yes |
 | Looking up, exporting, downloading a report for, or erasing one person's data from [Privacy requests](/admin/privacy-requests/) | Yes |
 | Adding, changing, hiding or deleting a profile field | Yes |

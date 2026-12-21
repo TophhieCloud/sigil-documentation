@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: f85b1b9c -->
+<!-- last-portal-commit: b336a04f -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-21T22:34:00Z -->
+<!-- last-flag-check: 2026-12-21T22:56:00Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,12 @@ are available to every organisation.
 
 ### 21 December
 
+- **An email when your next bill is set to change.** If you pay Tophhie Cloud
+  directly, Sigil now emails your billing contacts when the next bill is set to
+  move by 10% or more, up or down, and by at least 3 mailboxes. Choose a
+  different percentage or turn it off on the new Alerts tab in Cost management.
+  Existing customers start getting alerts after their next renewal. See
+  [Cost alerts](/admin/cost-management/#cost-alerts).
 - **Scheduled publishes land on time.** A publish you book now normally goes live
   within a minute of the time you chose, and never before it. It used to take up
   to 15 minutes. If the timed publish is missed, a check every 15 minutes still

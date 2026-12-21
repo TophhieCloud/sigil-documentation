@@ -25,7 +25,7 @@ capabilities it was given.
 | Monitoring | Activity feed, attribute coverage, audit log | Yes | Yes | No | Yes | Yes | No |
 | Users and roles | Invite and remove users, and give roles that hold no more than your own | Yes | No | No | No | No | Yes |
 | Billing | Plan, seats, subscription, billing profile and [add-ons](/admin/billing/#add-ons) | Yes | No | No | No | No | Yes |
-| Cost management | Which mailboxes and Entra groups have Sigil, which way round that list reads, and the suggestions behind it | Yes | No | No | No | No | Yes |
+| Cost management | Which mailboxes and Entra groups have Sigil, which way round that list reads, the suggestions behind it, and [cost alerts](/admin/cost-management/#cost-alerts) | Yes | No | No | No | No | Yes |
 | Settings | The organisation-wide switches (publish approval, profile editing, the health digest and product update emails), which [profile fields](/admin/profile-fields/) exist, and the [branded link domain](/monitoring/branded-link-domain/) | Yes | No | No | No | No | No |
 | Staff profile details | See and correct what a named colleague entered in their own [profile fields](/admin/profile-fields/) | Yes | No | No | No | No | No |
 

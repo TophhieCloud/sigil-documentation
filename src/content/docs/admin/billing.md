@@ -77,6 +77,10 @@ same day rather than the next morning. Several changes in a row are counted once
 after the last of them. Quantity changes do not trigger a mid-cycle invoice, so
 drift never produces a surprise charge partway through a month.
 
+If you pay Tophhie Cloud directly, Sigil also emails you when your next bill is
+set to be noticeably higher or lower than your last one. See
+[cost alerts](/admin/cost-management/#cost-alerts).
+
 Your organisation is counted on its own rather than as one pass through a list of
 every customer, so nobody else's directory problem reaches your invoice. A count
 that could not be completed is not sent to Stripe at all: if Microsoft Graph

@@ -25,13 +25,15 @@ use, and the section on modes says which parts read the other way round.
 
 ## The page's tabs
 
-Cost management is split into four tabs.
+Cost management is split into tabs. There are five if you pay Tophhie Cloud
+directly, and four otherwise, because Alerts is only for direct customers.
 
 | Tab | What it holds |
 | --- | --- |
 | Excluded mailboxes | The headline figures, any suggestions you asked for, and the mailboxes you listed one by one. It reads Included mailboxes in inclusion mode |
 | Groups | The Entra groups on the list, with their member counts and last refresh |
 | Billed mailboxes | Every mailbox that counts towards your seats, by name. See [seeing who is billed](#seeing-who-is-billed) |
+| Alerts | How far your next bill has to move before you are emailed. See [cost alerts](#cost-alerts) |
 | Mode | Which way round the list reads, and the switch between the two |
 
 The Suggest mailboxes and Exclude a mailbox buttons sit at the top of the page
@@ -661,6 +663,90 @@ Opening the "My signature" pane and pressing Apply skips the wait, because the
 pane always asks. See
 [a refusal is remembered for ten minutes](/start/how-it-works/#a-refusal-is-remembered-for-ten-minutes).
 
+## Cost alerts
+
+If you pay Tophhie Cloud directly, Sigil emails you when your next bill is set to
+be noticeably higher or lower than your last one. You hear about it before the
+invoice, while there may still be time to change it.
+
+Alerts are on for every direct customer, set to 10%. An email is sent when the
+number of mailboxes you'll be billed for changes by at least that percentage and
+by at least 3 mailboxes. At 10%, that works out as:
+
+| Your last bill covered | You are emailed at |
+| --- | --- |
+| 10 mailboxes | 7 or fewer, or 13 or more |
+| 40 mailboxes | 36 or fewer, or 44 or more |
+| 200 mailboxes | 180 or fewer, or 220 or more |
+
+A drop is worth knowing about as well as a rise. It can mean that a change to a
+group or to your Microsoft 365 licences has switched off people's signatures.
+
+### Changing or turning off cost alerts
+
+You need [access to cost management](#who-can-use-it).
+
+1. Open Cost management in the portal sidebar, then the Alerts tab.
+2. Under Cost alerts, choose Off, 5%, 10%, 20% or 50% from the list.
+3. The choice saves straight away. The portal confirms with "Cost alerts
+   updated." or "Cost alerts turned off."
+
+The setting is for the whole organisation. The 3-mailbox minimum can't be
+changed.
+
+### How the comparison works
+
+Sigil checks once each morning, using the overnight mailbox count. It compares
+what your next bill would cover with what your last one did, after any
+[seat minimum](/admin/billing/#minimum-seats) and
+[prepaid mailboxes](/admin/billing/#prepaid-mailboxes). A change they absorb
+costs you nothing, so it sends nothing.
+
+After an alert, the next one is measured from the number in that email, so the
+same change isn't reported every morning. Each new monthly bill starts the
+comparison again.
+
+Changes you made yourself count too. If you exclude enough mailboxes to cross the
+line, you get the email.
+
+### What the email says
+
+The subject is "Your next Sigil bill is going up" or "Your next Sigil bill is
+going down". It gives the two mailbox counts and the approximate monthly
+difference before VAT. It never names a mailbox.
+
+When the bill is going up, the email also gives the date and time to take
+mailboxes off by, in UTC. If [the pause before a renewal](#the-pause-before-a-renewal)
+has already started, it says when the pause ends instead.
+
+It goes to your Admins, everyone with the Billing role, and the billing email on
+your [billing profile](/admin/billing-profile/). A custom role with the costs
+capability can change the setting but isn't sent the email.
+
+If you get one you didn't expect:
+
+1. Choose Open Cost management in the email.
+2. Open the [Billed mailboxes](#seeing-who-is-billed) tab to see who counts now.
+3. Check the Groups tab for a listed group whose membership has changed.
+4. If the number still looks wrong, check for licences added or removed in
+   Microsoft 365.
+
+### When no alert is sent
+
+- During a trial, or before Sigil has recorded a bill to compare with. Recording
+  began on 21 December 2026, so if you were already a customer, alerts start
+  after your first renewal from then.
+- When the seat minimum or your prepaid mailboxes themselves change. The
+  comparison starts again from the new figure.
+- When your subscription has been cancelled and ends before another bill.
+- While your organisation is suspended, scheduled for deletion or exempt from
+  billing.
+- When you are billed through a partner. Partners don't get cost alerts for their
+  clients either.
+
+If your directory can't be read overnight, the previous count stands and the
+check uses that.
+
 ## What a mailbox kept out of Sigil sees
 
 This is the same whether the mailbox was excluded by name or simply never
@@ -741,7 +827,8 @@ inclusion mode is logged as one being excluded. Reading the log does not require
 knowing which mode the list was in.
 
 Changing the mode is its own entry, because it is the one change that moves the
-bill without naming anybody.
+bill without naming anybody. Changing [cost alerts](#cost-alerts) is logged too,
+with the old and new percentage.
 
 This is the one thing outside signature editing that changes what a colleague's
 outgoing mail looks like, so "who switched off my signature" has to be
