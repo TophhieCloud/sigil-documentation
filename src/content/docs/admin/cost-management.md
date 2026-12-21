@@ -130,6 +130,10 @@ or partner Owner or Admin inside a managed client.
 4. Choose Switch (nobody until I add them) for inclusion mode, or Switch for
    exclusion mode.
 
+Switching to inclusion mode takes everybody off the bill, so it isn't available
+during [the pause before a renewal](#the-pause-before-a-renewal). Switching to
+exclusion mode always is.
+
 A message confirms the new mode, and the page's wording, buttons and headline
 figures change to match it.
 
@@ -330,6 +334,9 @@ if that was an alias of it, and says it gets no signature and comes off the
 next invoice. The mailbox appears in the list on the Excluded mailboxes tab
 with the note, the date and who added it.
 
+If the button is disabled, your bill is about to renew. See
+[the pause before a renewal](#the-pause-before-a-renewal).
+
 ## Excluding an Entra group
 
 Ticking 120 boxes is a poor way to manage 120 warehouse staff who are already a
@@ -379,6 +386,10 @@ moment HR edits a group.
 
 If you have just changed the group in Entra and want it applied now, press
 Refresh on the group's row.
+
+In the 3 days before a renewal, people the group would take off the bill wait
+until the first refresh afterwards. See
+[the pause before a renewal](#the-pause-before-a-renewal).
 
 ### The two lists do not overwrite each other
 
@@ -495,7 +506,8 @@ about that depends on how you are billed:
   in your directory still waits for the nightly count.
 - **You are billed through a partner.** The count is taken overnight, so a
   change made today may not show in the billing figure until tomorrow, and the
-  tab says so.
+  tab says so. Mailboxes you add back can show sooner, because
+  [that day's count is updated](/partners/billing/#how-the-average-is-worked-out).
 - **Your organisation is not billed per seat.** The tab says nothing is charged
   for these mailboxes, though they still count as seats.
 
@@ -526,13 +538,16 @@ by that group starts receiving signatures again, and that anybody you also
 excluded individually stays excluded. A message then says how many mailboxes
 are back in.
 
+You can put mailboxes back at any time, including during
+[the pause before a renewal](#the-pause-before-a-renewal).
+
 ## When each half takes effect
 
 | Effect | When |
 | --- | --- |
 | The signature stops | Immediately. The next compose is refused |
 | The signature comes back | At the next compose, or up to ten minutes later for somebody who was composing while excluded |
-| The [seat count changes](#when-a-reduction-counts) | About a minute after your last change if you pay Tophhie Cloud directly. Several changes in a row are counted once, after the last. Partner-billed organisations wait for the next nightly count |
+| The [seat count changes](#when-a-reduction-counts) | About a minute after your last change if you pay Tophhie Cloud directly. Several changes in a row are counted once, after the last. Partner-billed organisations wait for the next nightly count, except that adding mailboxes back can raise the current day's count |
 | The Billing view's seat figure | Once that count has run: about a minute later for a direct subscription, the next morning for a partner-billed one. This view shows the change at once, so the two disagree until then |
 | The price changes | On your next invoice |
 
@@ -542,8 +557,10 @@ leaver already gets. See [billing](/admin/billing/).
 
 ### When a reduction counts
 
-Taking mailboxes out of Sigil lowers your seat count at the next count. There is
-no waiting period, and adding mailboxes is counted at the same speed.
+Taking mailboxes out of Sigil lowers your seat count at the next count. On a
+direct subscription you can't do it in
+[the 3 days before a renewal](#the-pause-before-a-renewal). At any other time
+there is no waiting period.
 
 | How you are billed | When the count moves |
 | --- | --- |
@@ -561,12 +578,73 @@ To check that a reduction has been counted on a direct subscription:
    [prepaid mailboxes](/admin/billing/#prepaid-mailboxes) are applied after the
    count, so the amount you pay may not change when the count does.
 
+### The pause before a renewal
+
+If you pay Tophhie Cloud directly, you can't take mailboxes off your bill in the
+3 days before it renews. You can add mailboxes back at any time.
+
+While your subscription is due to renew, the line at the top of the page gives
+the date to act by, in your own time zone. For example: "Your next bill is on 25 Jan.
+Exclude mailboxes by 22 Jan, 14:00 to take them off it."
+
+Once the pause starts, a notice headed "We're finalising your bill" appears on
+every tab and says when it ends. The buttons it affects are disabled. Hover over
+one to see the reason, which the Mode tab shows beside its button.
+
+| Action | During the pause |
+| --- | --- |
+| Exclude a mailbox or a group | Waits |
+| Exclude a [suggested mailbox](#suggested-exclusions), or all of them | Waits |
+| Switch to inclusion mode | Waits |
+| In inclusion mode, stop including a mailbox or remove a group | Waits |
+| Put a mailbox back, or stop excluding a group | Works |
+| In inclusion mode, include a mailbox or a group | Works |
+| Switch to exclusion mode | Works |
+
+To take mailboxes off your next bill:
+
+1. Open Cost management in the portal sidebar and read the date at the top of
+   the page.
+2. Make your changes before that date and time.
+3. If the pause has already started, note when the notice says it ends, and make
+   the change after that. It then counts towards the following bill.
+
+Be careful when you put a mailbox back during the pause. It will be on the coming
+bill, and you can't exclude it again until the pause ends. The confirmation says
+so before you choose Put back.
+
+[Groups](#excluding-an-entra-group) are still refreshed. In exclusion mode,
+somebody who leaves a group gets their signature back as usual, but somebody who
+joins one keeps their signature and stays on the bill until the first refresh
+after the pause. In inclusion mode it is the other way round: joiners are added,
+and leavers wait. If you press Refresh on a group's row, the message says how
+many mailboxes are staying on this bill.
+
+Disabled accounts and removed licences still come off the bill as normal, because
+they change your directory rather than your list.
+
+When the pause applies depends on your subscription:
+
+| Your situation | The pause |
+| --- | --- |
+| Active, or with a payment overdue | The 3 days before renewal. It can run up to an hour past the renewal time while the bill is raised |
+| A [renewal day move](/admin/billing/#changing-your-renewal-day) is scheduled | The 3 days before the move's invoice, as well as before any ordinary renewal that comes first |
+| Cancelled, or due to end | The 3 days before the subscription ends and the 3 days after, unless you reactivate it sooner. The notice reads "Your subscription is ending or has just ended" |
+| On a trial, or cancelled during one | None |
+| Billed through a partner | None |
+| Not billed for Sigil | None |
+
+An [erasure request](/admin/privacy-requests/#excluding-the-mailbox-as-well) is
+never held up. If you choose to exclude the mailbox as well, that happens
+straight away.
+
 ### On a partner's invoice
 
 An IT provider whose partner invoice is worked out on the period's average sees
 it sooner. There is still no mid-cycle invoice, but the excluded mailboxes stop
 counting towards that average from the day they are measured, so the current
-period's charge already reflects them. See
+period's charge already reflects them. There is no pause before a partner's
+invoice. A mailbox added back to a client is counted for that same day. See
 [how the average is worked out](/partners/billing/#how-the-average-is-worked-out).
 
 ### When a mailbox goes back

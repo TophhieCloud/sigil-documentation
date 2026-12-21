@@ -160,6 +160,10 @@ audit 400 licences by hand: it already records whether a signature was ever
 successfully applied, so it can list the billable mailboxes that have never once
 used one. Nothing is excluded until you choose it.
 
+If you pay Tophhie Cloud directly, do it more than 3 days before your renewal.
+Mailboxes can't be taken off the bill during
+[the pause before a renewal](/admin/cost-management/#the-pause-before-a-renewal).
+
 If those people are already a group in your directory, you can exclude the group
 instead of the mailboxes. Membership keeps up on its own, so a new warehouse
 starter never quietly appears on the bill.

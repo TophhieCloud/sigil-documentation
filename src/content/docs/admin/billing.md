@@ -145,6 +145,11 @@ Excluding one stops its signature and removes its seat, and Sigil will point out
 which mailboxes are candidates by naming the ones that have never applied a
 signature. See [cost management](/admin/cost-management/).
 
+Make the change more than 3 days before your renewal. In the last 3 days
+mailboxes can't be taken off the bill, though you can still add them back. Cost
+management shows the exact date and time to act by. See
+[the pause before a renewal](/admin/cost-management/#the-pause-before-a-renewal).
+
 ## Prepaid mailboxes
 
 An organisation can pay for a block of mailboxes up front for a fixed term, such
@@ -441,8 +446,9 @@ The practical effect depends on what changed:
   cost management list".
 - A leaver or a new licence in your directory is reflected after the next
   nightly count, not the moment you reload.
-- If your organisation is billed through a partner, every change waits for the
-  nightly count, including cost management changes.
+- If your organisation is billed through a partner, changes wait for the nightly
+  count, including mailboxes you take off in cost management. Mailboxes you add
+  back there can raise the current day's count about a minute later.
 
 The Cost management view reads your directory when you open it, so it shows a
 change straight away, and the two can disagree until the recount or the night
@@ -743,7 +749,7 @@ Cloud can move it for you:
    offered, because a month without that day would push the renewal earlier and
    it would drift from then on.
 2. Support schedules the move for the next time that day comes round, at least
-   two days away, so there is time to change your mind.
+   three full days away, so there is time to change your mind.
 3. Every billing contact is emailed "Your Sigil renewal date is moving to the
    1st", or whichever day you chose. That is your administrators, everyone with
    the Billing role, and the invoice email on your
@@ -770,7 +776,9 @@ still never do, as [what counts as a seat](#what-counts-as-a-seat) explains.
 
 The amount is worked out at your seat count on the day of the move rather than
 the count on your last invoice. The email does not quote an amount for that
-reason: the count can still change before the day.
+reason: the count can still change before the day. In the 3 days before the move
+you can add mailboxes back but not
+[take them off the bill](/admin/cost-management/#the-pause-before-a-renewal).
 
 To stop a move, email support@usesigil.app before the day. The email names that
 date. Asking for a different day replaces the move already scheduled, since

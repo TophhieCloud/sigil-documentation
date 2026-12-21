@@ -372,9 +372,10 @@ See [API keys](/admin/api-keys/).
 | Invoices listed in the portal | The most recent 24 |
 | Purchase order reference | 140 characters |
 | Seat sync | Daily, with no mid-cycle proration |
-| Seat change through cost management | Counted about a minute after your last change if you pay Tophhie Cloud directly, or at the next nightly count through a partner. See [when a reduction counts](/admin/cost-management/#when-a-reduction-counts) |
+| Seat change through cost management | Counted about a minute after your last change if you pay Tophhie Cloud directly, or at the next nightly count through a partner, where adding mailboxes back can also raise the current day's count. See [when a reduction counts](/admin/cost-management/#when-a-reduction-counts) |
 | Renewal or invoice day | Any day from the 1st to the 28th, moved by Tophhie Cloud on request. See [changing your renewal day](/admin/billing/#changing-your-renewal-day) |
-| Notice before a renewal day move | At least 2 days |
+| Notice before a renewal or invoice day move | At least 3 full days |
+| Pause on taking mailboxes off the bill | The 3 days before a direct subscription renews. Adding them back always works. See [the pause before a renewal](/admin/cost-management/#the-pause-before-a-renewal) |
 | Seat figure on the Billing view | Last night's count, or a newer daytime correction. Counted live only when there is none from the last 26 hours |
 | Exclusion suggestion window | 90 days without a successful apply |
 | Exclusion note | 200 characters |

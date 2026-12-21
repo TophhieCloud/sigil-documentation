@@ -133,10 +133,19 @@ days as they were:
 - A client suspended partway through counts as zero from the day it is
   suspended, as above, and at its full count before that.
 
-Each day's measurement is the one taken overnight, and it is fixed once taken.
-Refresh seats, on the Partner billing page, only fills in a day that nothing has
-measured yet. A mailbox excluded in the afternoon and added back in the evening
-therefore cannot rewrite the day it was served.
+Each day's measurement is taken overnight. After that it can go up but never
+down:
+
+- Adding a client's mailbox back in
+  [cost management](/admin/cost-management/) recounts that client about a minute
+  later. If the new count is higher, that day's figure is raised to match.
+- Taking a mailbox off changes nothing until the next overnight count.
+- Refresh seats, on the Partner billing page, only fills in a day that nothing
+  has measured yet.
+
+The [pause before a renewal](/admin/cost-management/#the-pause-before-a-renewal)
+that direct customers have does not apply to your clients. You can exclude their
+mailboxes on any day of the month.
 
 A client that moves from one partner to another is counted once a day, for
 whichever partner measured it first that day. The same rule decides which
@@ -216,7 +225,7 @@ different day suits your cashflow, Tophhie Cloud can move it:
    1st to the 28th. Later days are not offered, because a month without that day
    would move the invoice earlier and it would drift from then on.
 2. Support schedules the change for the next time that day comes round, at least
-   two days away.
+   three full days away.
 3. Your billing contacts are emailed "Your Sigil invoice date is moving to the
    1st", or whichever day you chose. That is the billing email on your
    [invoice details](#your-invoice-details) and every Owner and Billing member of

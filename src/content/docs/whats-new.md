@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 4403e8be -->
+<!-- last-portal-commit: ea8c272c -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-21T21:23:52Z -->
+<!-- last-flag-check: 2026-12-21T21:47:44Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,22 @@ are available to every organisation.
 
 ### 21 December
 
+- **Mailboxes can't be taken off the bill in the 3 days before renewal.** If you
+  pay Tophhie Cloud directly, Cost management now shows the date and time to
+  exclude mailboxes by, and the buttons that take mailboxes off are disabled from
+  then until your bill has renewed. You can still add mailboxes back. Trials and
+  organisations billed through a partner are not affected. See
+  [The pause before a renewal](/admin/cost-management/#the-pause-before-a-renewal).
+- **Adding a client's mailbox back counts the same day.** For partners, putting a
+  mailbox back in a client's cost management list now recounts that client about
+  a minute later and can raise that day's figure. Taking a mailbox off still
+  counts from the next overnight measurement. See
+  [How the average is worked out](/partners/billing/#how-the-average-is-worked-out).
+- **Moving a renewal or invoice day needs 3 full days' notice.** Support now
+  schedules a move for the next time your chosen day comes round at least three
+  full days away. See
+  [Changing your renewal day](/admin/billing/#changing-your-renewal-day) and
+  [Changing your invoice date](/partners/billing/#changing-your-invoice-date).
 - **Clearer result when a card is declined on reactivation.** If the first payment
   is declined when you reactivate a cancelled subscription, the portal now says
   so and undoes the attempt. The invoice is voided, you owe nothing for it, and
