@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: a31dbc00 -->
+<!-- last-portal-commit: f85b1b9c -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-21T22:17:00Z -->
+<!-- last-flag-check: 2026-12-21T22:34:00Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
