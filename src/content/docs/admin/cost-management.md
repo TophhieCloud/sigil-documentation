@@ -500,7 +500,11 @@ about that depends on how you are billed:
 - **Your organisation is not billed per seat.** The tab says nothing is charged
   for these mailboxes, though they still count as seats.
 
-When the list is held and you change the cost management list, it is fetched
+While a reduction is waiting out that day, a note above the table gives the count
+still used for billing, the count it will move to, and when the wait ends. See
+[the note while a reduction waits](#the-note-while-a-reduction-waits).
+
+If you change the cost management list after this one has loaded, it is fetched
 again, so the names and the figures beside them never disagree. If your
 directory cannot be read, you see an error rather than an empty list, since an
 empty list would read as nobody being billed.
@@ -574,8 +578,47 @@ To have a reduction on your next invoice:
 4. Open Billing again after the second night and check the seat figure has
    dropped.
 
+#### The note while a reduction waits
+
+While a reduction is waiting, the portal shows a note with both counts and the
+time the 24 hours end. For example:
+
+> The count used for billing is still 40, not 30, because the cost management
+> list changed in the last day. A reduction counts once the list has stayed
+> unchanged for a day, so without further changes the count moves to 30 at the
+> first seat update after 22 Dec, 10:14. Any seat minimum or prepaid seats still
+> apply.
+
+| Where | When you see it |
+| --- | --- |
+| The [Billed mailboxes](#seeing-who-is-billed) tab of Cost management | As soon as the list is read after the change |
+| The Billing view, below the seat figure | Once the recount has run, about a minute after the change. Reload the page to see it. Only for an organisation that pays Tophhie Cloud directly |
+
+To find out when a reduction will count:
+
+1. Open Cost management in the portal sidebar, then the Billed mailboxes tab.
+2. Read the note above the table. If there isn't one, no reduction is waiting
+   out the 24 hours.
+3. Leave the mode and the list alone, and do not choose Refresh on a group,
+   until the count has moved. Another change starts the 24 hours again, even one
+   made after the time in the note but before that night's count.
+
+The time is when the 24 hours end, not when the figure moves. The note goes away
+at that time, and the lower count normally follows at that night's count, so for
+a few hours the Billing view can still show the higher figure with no note
+beside it.
+
+Both numbers are mailbox counts. A [seat minimum](/admin/billing/#minimum-seats)
+or prepaid seats are applied afterwards, so the amount you pay may not change
+when the count does. An organisation that is not billed per seat never sees the
+note.
+
+#### If a partner bills you
+
 If your organisation is billed through a partner, the same 24 hours apply to the
-nightly count your provider is billed from. See
+nightly count your provider is billed from. The note on the Billed mailboxes tab
+then speaks of "the count used for your partner's billing", which moves at the
+first nightly count after the time shown. See
 [when a reduction counts](/partners/billing/#when-a-reduction-counts) on the
 partner side.
 

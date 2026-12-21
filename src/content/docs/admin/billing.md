@@ -453,7 +453,9 @@ The practical effect depends on what changed:
   On a direct subscription the page's description says the same: seats are
   counted again "about a minute after a change to your cost management list adds
   mailboxes", and a mailbox taken off the bill "stops counting once the list has
-  stayed unchanged for a day".
+  stayed unchanged for a day". While a reduction waits, a note below the seat figure
+  gives the count still used for billing, the count it will move to, and
+  [when the wait ends](/admin/cost-management/#the-note-while-a-reduction-waits).
 - A leaver or a new licence in your directory is reflected after the next
   nightly count, not the moment you reload.
 - If your organisation is billed through a partner, every change waits for the

@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 6727a7b -->
+<!-- last-portal-commit: 1991fe0 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-21T20:28:30Z -->
+<!-- last-flag-check: 2026-12-21T20:46:35Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,12 @@ are available to every organisation.
 
 ### 21 December
 
+- **See when a seat reduction will count.** While a cost management reduction
+  waits out its 24 hours, Billing and the Billed mailboxes tab now show the count
+  still used for billing, the count it will move to, and when the wait ends.
+  Partners see a badge on each client affected, on the Seats by client tab of
+  Partner billing. See
+  [The note while a reduction waits](/admin/cost-management/#the-note-while-a-reduction-waits).
 - **Seat reductions count after a full day.** If you pay Tophhie Cloud directly,
   taking mailboxes out of Sigil in Cost management now lowers your seat count once
   your settings have gone 24 hours without a change, at the next nightly count.
