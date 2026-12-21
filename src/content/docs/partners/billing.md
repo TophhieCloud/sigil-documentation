@@ -42,8 +42,11 @@ disabled accounts and accounts invited in from outside the client's organisation
 excluded. See [what counts as a seat](/admin/billing/#what-counts-as-a-seat).
 
 Mailboxes kept out of Sigil through [cost management](/admin/cost-management/)
-come off that count too, from the next daily measurement rather than at a period
-boundary. Because your charge is an [average of the days](#how-the-average-is-worked-out),
+come off that count too, partway through a period rather than at its boundary.
+A reduction counts once the client's cost management settings have stood
+unchanged for a full day, so it usually comes off at the second nightly
+measurement after the change rather than the first. See
+[when a reduction counts](#when-a-reduction-counts). Because your charge is an [average of the days](#how-the-average-is-worked-out),
 an exclusion made late in the month takes only the remaining days off. A mailbox
 trimmed on the 29th has still been served for 28 days, and is billed for them.
 Partner Owners and
@@ -137,6 +140,24 @@ Each day's measurement is the one taken overnight, and it is fixed once taken.
 Refresh seats, on the Partner billing page, only fills in a day that nothing has
 measured yet. A mailbox excluded in the afternoon and added back in the evening
 therefore cannot rewrite the day it was served.
+
+### When a reduction counts
+
+A client's measurement can fall below its last measured day only once its cost
+management settings, the mode and the list of excluded or included mailboxes,
+have gone a full 24 hours without a change. Until then the night's figure for
+that client stays at its last measured day's count.
+
+- Exclude ten mailboxes at 10:00 on Monday. Monday night's measurement is less
+  than 24 hours later, so it still counts them. Tuesday night's measurement
+  leaves them out.
+- Change the client's settings again on Tuesday and the 24 hours start again
+  from that change.
+- An increase is never held back. Adding mailboxes, or putting an excluded one
+  back, counts from the next nightly measurement.
+- A client that stops being billed to you, because it is suspended, made exempt
+  or released, counts as zero from that night as usual. The hold only applies to
+  cost management changes.
 
 A client that moves from one partner to another is counted once a day, for
 whichever partner measured it first that day. The same rule decides which
@@ -360,6 +381,11 @@ Enabling or disabling an add-on is recorded in your own partner log, and again i
 the client's [change log](/monitoring/change-log/) attributed to you. Their
 administrators would otherwise find a feature they never asked for with nothing to
 explain where it came from.
+
+You cannot enable an add-on for a client that is exempt from billing. Its
+add-ons are arranged by Tophhie Cloud, so the Clients view shows "This client is
+billing-exempt, so Sigil adds its add-ons. Contact Sigil support." instead.
+Disabling an add-on for an exempt client still works.
 
 An add-on can only be enabled once you have accepted the current
 [partner agreement](/partners/agreement/), in the same way as inviting a client or

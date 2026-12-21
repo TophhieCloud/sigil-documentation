@@ -532,7 +532,7 @@ are back in.
 | --- | --- |
 | The signature stops | Immediately. The next compose is refused |
 | The signature comes back | At the next compose, or up to ten minutes later for somebody who was composing while excluded |
-| The seat count changes | About a minute after your last change if you pay Tophhie Cloud directly. Several changes in a row are counted once, after the last. Partner-billed organisations wait for the next nightly count |
+| The seat count changes | About a minute after your last change if you pay Tophhie Cloud directly. Several changes in a row are counted once, after the last. Partner-billed organisations wait for the nightly count, and a reduction only counts once your settings have gone a full day without a change |
 | The Billing view's seat figure | Once that count has run: about a minute later for a direct subscription, the next morning for a partner-billed one. This view shows the change at once, so the two disagree until then |
 | The price changes | On your next invoice |
 
@@ -542,9 +542,9 @@ leaver already gets. See [billing](/admin/billing/).
 
 An IT provider whose partner invoice is worked out on the period's average sees
 it sooner. There is still no mid-cycle invoice, but the excluded mailboxes stop
-counting towards that average from the day they are measured, so the current
-period's charge already reflects them. See
-[how the average is worked out](/partners/billing/#how-the-average-is-worked-out).
+counting towards that average once your settings have stood unchanged for a
+full day, so the current period's charge already reflects them. See
+[when a reduction counts](/partners/billing/#when-a-reduction-counts).
 
 Putting a mailbox back works the same way in reverse, with one delay worth
 knowing about. The seat returns on the next invoice, and Sigil serves the
