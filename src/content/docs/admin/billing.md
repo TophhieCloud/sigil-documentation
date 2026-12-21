@@ -51,7 +51,9 @@ bill. See [cost management](/admin/cost-management/).
 
 Where a group is excluded, its membership is re-read each night just before the
 seat count is calculated, so a joiner or a leaver reaches the invoice within a
-day of the change in your directory.
+day or two of the change in your directory. Somebody leaving an excluded group
+raises your count that night. Somebody joining one lowers it, and
+[a reduction takes a day longer](/admin/cost-management/#when-a-reduction-counts).
 
 An account that was invited into your organisation stays outside the seat count
 even if it was later converted to a member account and given a licensed mailbox
@@ -72,9 +74,14 @@ seat count, and that is expected.
 
 A daily job syncs your seat count to the subscription. If you pay Tophhie Cloud
 directly, a change to your [cost management](/admin/cost-management/) list also
-triggers a recount about a minute later, so the subscription follows the list the
-same day rather than the next morning. Several changes in a row are counted once,
-after the last of them. Quantity changes do not trigger a mid-cycle invoice, so
+triggers a recount about a minute later, so an increase reaches the subscription
+the same day rather than the next morning. Several changes in a row are counted
+once, after the last of them. A reduction is held until your cost management
+settings have gone a full 24 hours without a change, and comes off at the next
+nightly count after that. See
+[when a reduction counts](/admin/cost-management/#when-a-reduction-counts).
+
+Quantity changes do not trigger a mid-cycle invoice, so
 drift never produces a surprise charge partway through a month.
 
 Your organisation is counted on its own rather than as one pass through a list of
@@ -143,7 +150,9 @@ your [change log](/monitoring/change-log/).
 Licensed mailboxes that never send mail from Outlook can be taken off the bill.
 Excluding one stops its signature and removes its seat, and Sigil will point out
 which mailboxes are candidates by naming the ones that have never applied a
-signature. See [cost management](/admin/cost-management/).
+signature. The seat comes off once your settings have stood unchanged for a full
+day, so make the change at least two days before your renewal. See
+[cost management](/admin/cost-management/).
 
 ## Prepaid mailboxes
 
@@ -438,7 +447,9 @@ The practical effect depends on what changed:
   you pay Tophhie Cloud directly. Reload the Billing view after a minute or so to
   see the new figure. On a direct subscription the page's description says so:
   seats are counted nightly "and again about a minute after any change to your
-  cost management list".
+  cost management list". An increase shows then. A reduction does not: the figure
+  stays where it was until the settings have gone
+  [a full 24 hours without a change](/admin/cost-management/#when-a-reduction-counts).
 - A leaver or a new licence in your directory is reflected after the next
   nightly count, not the moment you reload.
 - If your organisation is billed through a partner, every change waits for the
@@ -467,6 +478,11 @@ organisation has a [minimum](#minimum-seats) and fewer licensed mailboxes than
 it, billed starts from the minimum instead. Prepaid
 mailboxes are part of the count, not added on top of it. Licensed mailboxes are
 counted after any you have [excluded](/admin/cost-management/).
+
+On a night when [a reduction is waiting](/admin/cost-management/#when-a-reduction-counts),
+the two figures differ, and looking up the day shows both. With ten of 80
+mailboxes just excluded and none prepaid, it reads "70 licensed mailboxes at the
+nightly count · billed on 80 − 0 prepaid = 80 billed".
 
 To read it:
 
@@ -871,6 +887,28 @@ account with no payment method on file, which reads "There's no payment method
 to charge yet. Add a card, then try again." Add the card and choose Reactivate
 subscription again. Sigil does not replay the earlier refusal, so the retry
 succeeds once the card is saved.
+
+### If the card is declined
+
+If your bank declines the first payment, the subscription is not restarted. The
+portal says "Your card was declined, so billing hasn't restarted. Update your
+card and try again." The attempt is undone: the new subscription is cancelled and
+its invoice is voided, so you owe nothing for it. Your organisation stays
+cancelled and signatures stay off.
+
+To try again:
+
+1. Open Billing in the portal sidebar and stay on Your subscription.
+2. Choose Add payment method, or Update payment method if a card is still shown,
+   and save a card. You may need to enter the same card again, because a cancelled
+   subscription [does not keep one](#the-card-is-released-when-it-ends).
+3. Choose Reactivate subscription, then Reactivate and start billing.
+
+If the same card is declined again, ask your bank why, or use a different card.
+Each try is a fresh payment, so an earlier decline does not block a working card.
+
+None of this applies on invoice terms, where the first invoice is emailed rather
+than charged.
 
 ### The card is released when it ends
 

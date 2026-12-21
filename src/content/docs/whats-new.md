@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: c33aa6b -->
+<!-- last-portal-commit: 35a3c58 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-21T13:20:30Z -->
+<!-- last-flag-check: 2026-12-21T20:14:44Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,20 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 21 December
+
+- **Seat reductions count after a full day.** If you pay Tophhie Cloud directly,
+  taking mailboxes out of Sigil in Cost management now lowers your seat count once
+  your settings have gone 24 hours without a change, at the next nightly count.
+  Signatures still stop straight away, and increases are still counted about a
+  minute later. See
+  [When a reduction counts](/admin/cost-management/#when-a-reduction-counts).
+- **Clearer result when a card is declined on reactivation.** If the first payment
+  is declined when you reactivate a cancelled subscription, the portal now says
+  so and undoes the attempt. The invoice is voided, you owe nothing for it, and
+  you can try again with a working card. See
+  [If the card is declined](/admin/billing/#if-the-card-is-declined).
 
 ### 19 December
 

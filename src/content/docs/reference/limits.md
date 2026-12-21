@@ -290,6 +290,7 @@ twenty client organisations is twenty separate callers rather than one.
 | What counts in the second | Test email, the banner preview's Send test to me, and sending the health digest on demand |
 | Over the limit | 429 with a message saying to wait a moment. Nothing is changed or sent |
 | An API key's share | Its own, so a key cannot spend a person's allowance |
+| Opening or using the Billing and Partner billing pages | 60 requests a minute from an allowance of its own, shared between the two. Opening the Billing page uses four or five |
 | Searching the directory from an address box | 120 a minute from an allowance of its own, so typing into a picker never uses up what previews need |
 | Asking the documentation a question | 20 a minute from an allowance of its own, since an answer is a model writing prose rather than a database read. See [ask the documentation](/admin/ask-the-documentation/) |
 
@@ -371,6 +372,7 @@ See [API keys](/admin/api-keys/).
 | Invoices listed in the portal | The most recent 24 |
 | Purchase order reference | 140 characters |
 | Seat sync | Daily, with no mid-cycle proration |
+| Seat reduction through cost management | Counted once the settings have gone 24 hours without a change. See [when a reduction counts](/admin/cost-management/#when-a-reduction-counts) |
 | Renewal or invoice day | Any day from the 1st to the 28th, moved by Tophhie Cloud on request. See [changing your renewal day](/admin/billing/#changing-your-renewal-day) |
 | Notice before a renewal day move | At least 2 days |
 | Seat figure on the Billing view | Last night's count, or a newer daytime correction. Counted live only when there is none from the last 26 hours |
