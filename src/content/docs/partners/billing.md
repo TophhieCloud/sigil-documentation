@@ -152,7 +152,11 @@ that client stays at its last measured day's count.
   than 24 hours later, so it still counts them. Tuesday night's measurement
   leaves them out.
 - Change the client's settings again on Tuesday and the 24 hours start again
-  from that change.
+  from that change. Choosing Refresh on one of the client's groups does the same
+  if the group's membership has changed.
+- The nightly refresh of the client's groups does not start the 24 hours. If a
+  group changes in Entra and nobody has changed the settings in Sigil in the
+  last 24 hours, a reduction it brings is measured that same night.
 - An increase is never held back. Adding mailboxes, or putting an excluded one
   back, counts from the next nightly measurement.
 - A client that stops being billed to you, because it is suspended, made exempt

@@ -489,14 +489,14 @@ The list is read live from your directory, while the seat figure on the
 Billing view, and on your invoice, comes from a stored count. What the tab says
 about that depends on how you are billed:
 
-- **You pay Tophhie Cloud directly.** Sigil recounts your seats about a minute
-  after any change to your cost management list. The tab says the billing count
-  "updates about a minute after you change your list". That is true of an
-  increase. A reduction takes [a day longer](#when-a-reduction-counts). A mailbox
-  newly licensed in your directory still waits for the nightly count.
-- **You are billed through a partner.** The count is taken overnight, so a
-  change made today may not show in the billing figure until tomorrow, and the
-  tab says so.
+- **You pay Tophhie Cloud directly.** The tab says a mailbox you add counts
+  about a minute after you change your list, and one you take off the bill stops
+  counting once your list has
+  [stayed unchanged for a day](#when-a-reduction-counts). A mailbox newly
+  licensed in your directory still waits for the nightly count.
+- **You are billed through a partner.** The tab says the count is taken
+  overnight, so a change made today may not show in the billing figure yet. A
+  mailbox you take off the bill waits for the same unchanged day.
 - **Your organisation is not billed per seat.** The tab says nothing is charged
   for these mailboxes, though they still count as seats.
 
@@ -534,7 +534,7 @@ are back in.
 | The signature stops | Immediately. The next compose is refused |
 | The signature comes back | At the next compose, or up to ten minutes later for somebody who was composing while excluded |
 | The seat count goes up | About a minute after your last change if you pay Tophhie Cloud directly. Several changes in a row are counted once, after the last. Partner-billed organisations wait for the nightly count |
-| The seat count goes down | At the first nightly count after your settings have gone a full 24 hours without a change, however you are billed. See [when a reduction counts](#when-a-reduction-counts) |
+| The seat count goes down | At the first nightly count after your settings have gone a full 24 hours without a change in Sigil, however you are billed. See [when a reduction counts](#when-a-reduction-counts) |
 | The Billing view's seat figure | Once the change has been counted. The Cost management view shows it at once, so the two disagree until then |
 | The price changes | On the next invoice raised after the seat count has changed |
 
@@ -546,8 +546,8 @@ leaver already gets. See [billing](/admin/billing/).
 
 Taking mailboxes out of Sigil stops their signatures straight away, but your
 seat count does not fall until your cost management settings have gone a full 24
-hours without a change. The settings are the mode and the list of mailboxes and
-groups. Until then the count stays where it was.
+hours without a change made in Sigil. The settings are the mode and the list of
+mailboxes and groups. Until then the count stays where it was.
 
 For an organisation that pays Tophhie Cloud directly:
 
@@ -556,8 +556,11 @@ For an organisation that pays Tophhie Cloud directly:
   out, and your subscription follows.
 - Change the settings again on Tuesday, even to add a mailbox back, and the 24
   hours start again from that change.
-- A nightly refresh that finds an excluded group's membership has changed is a
-  change to the list too, so it also starts the 24 hours again.
+- Choosing Refresh on a group's row also starts the 24 hours again if the
+  group's membership has changed. The nightly refresh of your groups never does,
+  whatever it finds. If a group on your list changes in Entra and nobody has
+  changed the settings in Sigil in the last 24 hours, a reduction it brings is
+  counted that same night.
 - An increase is never held back. It is counted about a minute later.
 - While the 24 hours run, a drop for any other reason, such as a leaver, waits
   with it.
@@ -566,7 +569,8 @@ To have a reduction on your next invoice:
 
 1. Open Billing in the portal sidebar and check your renewal date.
 2. Make the change in Cost management at least two full days before that date.
-3. Leave the mode and the list alone until the count has moved.
+3. Leave the mode and the list alone, and do not choose Refresh on a group,
+   until the count has moved.
 4. Open Billing again after the second night and check the seat figure has
    dropped.
 
