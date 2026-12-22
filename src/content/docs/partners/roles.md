@@ -119,6 +119,10 @@ needs their email address and a role.
 They appear in the list with their role and, under Client access, either the
 clients named or All clients.
 
+If every organisation in somebody's scope is later deleted from Sigil, Client
+access reads No clients. They reach nobody until you give them a new scope, or
+save them with every switch off for access to all clients.
+
 ### Addresses that cannot be added
 
 Staff sign in from your own Microsoft 365 directory, so Sigil looks the address
