@@ -322,23 +322,13 @@ answered on your own form rather than found on a page.
 Tophhie Cloud staff can reach customer tenants for support, and that access is
 constrained rather than assumed.
 
-Access is an explicit list rather than something implied by working at Tophhie
-Cloud, with two tiers. Support staff get a read-only console plus support tooling:
-tenant overview, exceptions, health, preview, audit, notes, read-only
-impersonation, messaging a tenant's administrators, resending consent, and export.
-Operators additionally get mutations such as suspending, reprovisioning and
-deprovisioning.
+Access is an explicit list of named staff. Working at Tophhie Cloud does not put
+somebody on it.
 
-Read-only impersonation is a session that expires on the server after 30 minutes,
-so a replayed request stops working once the window elapses rather than relying on
-the interface to stop offering it.
-
-Read-only is enforced by the server rather than by the interface: while such a
-session is in force, every request that would change something is refused. The
-single exception is rendering a signature preview, which is a read that has to
-send the template in the body of the request rather than in its address. Without
-it an operator looking at a reported rendering fault would see an empty preview
-pane, which is the one thing they opened the session for.
+A read-only support session expires on the server after 30 minutes. While it is
+open, the server refuses every request that would change something. The one
+exception is rendering a signature preview, which changes nothing but has to send
+the template in the body of the request.
 
 An operator can open an edit session only while the organisation has switched on
 [Sigil support access](/admin/settings/#sigil-support-access), which lasts 1 to
@@ -348,13 +338,6 @@ itself stay out of reach, and the server re-checks the switch on every request.
 Every session, of either kind, requires a stated reason that is copied into the
 organisation's change log.
 
-In the console, a destructive action asks for a fresh interactive sign-in first.
-On the server, every destructive action is refused to anyone without the
-operator tier.
-
-The operator list cannot lock itself out: the last operator cannot be removed or
-demoted.
-
 Every operator action is written to the audit log, and every action taken on your
 organisation is written to your own [change log](/monitoring/change-log/) as
 well. Segregating operator access from customer access is only half a control if
@@ -363,22 +346,13 @@ separation checkable from your side rather than assertable from Tophhie Cloud's.
 
 ## Proactive monitoring
 
-A daily scan reconciles every tenant against Graph and billing and reports
-anything needing attention: directory access that has lapsed, past-due billing,
-trials ending within seven days, unfinished provisioning, seat drift, and a
-suspended tenant whose subscription is still charging.
+Sigil checks every night that it can still read your directory. If your
+organisation's Microsoft 365 consent has been withdrawn, your templates are still
+there, but Sigil can't read the details it fills them in with.
 
-The last of those is a safeguard rather than a health check. Suspending an
-organisation sets its billed seats to zero, so it stops accruing charges, but it
-does not cancel the subscription, which stays open so the suspension can be
-lifted without reprovisioning anything. The scan surfaces the open subscription
-so an operator either restores the organisation or closes it properly, rather
-than leaving one standing indefinitely against a tenant nobody can use.
-
-Lapsed directory access is the one worth knowing about as a customer, because it
-breaks signatures quietly. The template is still there; there is simply no data to
-personalise it with. The scan catches it, and Tophhie Cloud can email your
-administrators a re-consent link.
+When the check finds that consent has gone, Sigil emails your administrators once
+with a button to grant it again. See
+[emails Sigil sends](/admin/emails-sigil-sends/).
 
 ## Retention
 

@@ -422,7 +422,7 @@ are never billed under both at once, and two independently editable copies only
 ever drifted apart.
 
 It can be edited from the Billing details tab of your Partner billing page or from your own tenant's Billing
-view, and either way Stripe receives the same details. Operators can also correct
+view, and either way Stripe receives the same details. Support can also correct
 it on your behalf, which is what unsticks an invoice that has nowhere to go.
 
 Your partner account and your own organisation share one Stripe customer record.

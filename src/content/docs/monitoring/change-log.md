@@ -166,11 +166,9 @@ still be traced.
 The individual is still recorded, in Tophhie Cloud's own copy of the entry. Your
 copy does not carry them. The substitution happens on the server, so the
 operator's address is absent from the API response and from a
-[tenant export](/security/data-and-privacy/) as well as from the screen. It used
-to be done only in the portal, which meant the address was still readable by
-anyone who fetched the log directly. The reference is in all three places: as
-`actor_ref` in the API and the export, and in the Actor column of the portal's
-CSV download.
+[tenant export](/security/data-and-privacy/) as well as from the screen. The
+reference is in all three places: as `actor_ref` in the API and the export, and
+in the Actor column of the portal's CSV download.
 
 That is a deliberate narrowing rather than a hole in the record. Attributing the
 act to a named person is what an audit needs, and Tophhie Cloud holds that
@@ -179,24 +177,10 @@ organisation, and an unfamiliar supplier address in your own change log reads as
 an intruder rather than as support. Ask support if an investigation needs the
 individual named.
 
-This answers a question your own records could not answer before. The data
-processing agreement promises an append-only change log of administrative actions
-visible to you in the portal, and promises that operator access is separated from
-customer access with operator actions logged. The first half was always true. The
-second was true only from Tophhie Cloud's side: operator actions were recorded
-against Tophhie Cloud's own tenant, so a customer could not see that their portal
-had been viewed, their data exported, or their seat count corrected.
-
 Each thing an operator can do is its own kind of entry, so the action tells you
-what was done and not merely that something was. That was not always true. Every
-operator action used to be filed under a single action with the verb buried in
-the entry's stored fields, which is why the badge had to exist: your own
-administrator accepting the
+what was done. Something your own administrator does, such as accepting the
 [data processing agreement](/security/compliance/#data-processing-agreement) in
-the portal was recorded under that same action, so your consent and a supplier
-deleting your tenant were indistinguishable by action alone. Acceptance is now
-its own kind of entry, and the badge stays as the plain visual answer to whether
-this was one of your people or one of ours.
+the portal, is recorded under their name without the badge.
 
 Support entries also say what kind of act it was. One that changed nothing is
 marked Read, and one that destroyed something is marked Destructive. That is the

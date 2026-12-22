@@ -202,7 +202,7 @@ A few grounds cannot wait for a notice period: you asked to be suspended,
 misuse under clause 9.1, insolvency, or a compromised account. On those the
 change can be made at once, but the message telling you still goes before it is
 made. The one case where nothing is sent is where Tophhie Cloud is legally
-unable to tell you, and the console makes the operator write down why.
+unable to tell you, and the reason is recorded.
 
 On insolvency each client's administrators are told as well, as clause 7.3
 says. Their message says your partner account has been suspended and their

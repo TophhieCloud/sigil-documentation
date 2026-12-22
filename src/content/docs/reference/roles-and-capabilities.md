@@ -203,27 +203,13 @@ Partner staff never appear in a client's user list. Their capabilities inside a
 client come from their partner role rather than from anything the client granted,
 so removing somebody at the MSP removes their access to every client at once.
 
-## Vendor operator tiers
+## Tophhie Cloud support
 
-Tophhie Cloud's own staff have a separate, tiered access list. It is not something
-a customer configures, but it is relevant to a security review.
-
-| Capability | Support | Operator |
-| --- | --- | --- |
-| Read-only console, overview, health, exceptions | Yes | Yes |
-| Preview, audit, notes, export | Yes | Yes |
-| Read-only impersonation, expiring after 30 minutes | Yes | Yes |
-| Edit session, only while the organisation allows [support access](/admin/settings/#sigil-support-access) | No | Yes |
-| Message a tenant's administrators, resend consent | Yes | Yes |
-| Suspend, reactivate, reprovision, rename | No | Yes |
-| Billing levers such as seat correction and discounts | No | Yes |
-| Deprovision or purge a tenant | No | Yes |
-
-Every session, read-only or edit, needs a stated reason, which the
-organisation can read in its change log. An edit session can change signature
-content only, holds no role in the organisation, and ends at once if the
-organisation switches support access off.
-
-Destructive actions additionally require a fresh interactive re-authentication.
-The last operator cannot be removed or demoted, so the console cannot lock itself
-out. See [compliance](/security/compliance/).
+Sigil support holds no role in your organisation, so none of the capabilities
+above apply to it. Support sees your portal read-only unless an admin has
+switched on [Sigil support access](/admin/settings/#sigil-support-access), which
+lets them change signature content for up to 24 hours at a time. See
+[vendor operator access](/security/compliance/#vendor-operator-access) for the
+limits on both, and
+[actions taken by Tophhie Cloud support](/monitoring/change-log/#actions-taken-by-tophhie-cloud-support)
+for how to see when it was used.
