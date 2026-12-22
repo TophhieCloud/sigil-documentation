@@ -341,7 +341,8 @@ an unclaimed hostname is one that resolves everybody's links.
 Tophhie Cloud's own support staff can view a tenant read-only through an
 impersonation session that expires on the server after 30 minutes. Destructive
 operator actions require a fresh interactive re-authentication in the moment, and
-every operator action is written to an audit log retained indefinitely.
+every operator action is written to an audit log that keeps each entry for six
+years.
 
 Support can make changes only when your organisation has switched on
 [Sigil support access](/admin/settings/#sigil-support-access), for up to 24 hours

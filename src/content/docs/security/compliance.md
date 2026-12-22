@@ -37,12 +37,15 @@ ask. See [actions taken by Tophhie Cloud
 support](/monitoring/change-log/#actions-taken-by-tophhie-cloud-support).
 
 The operator audit log is the second record. It spans every organisation rather
-than one, which is why it is Tophhie Cloud's copy rather than yours, and it is
-retained indefinitely and can be exported. Keeping both is deliberate: your copy
+than one, which is why it is Tophhie Cloud's copy rather than yours. It can be
+exported, and each entry is deleted six years after it was made. Keeping both is deliberate: your copy
 is deleted with your data, and a record of an operator action that a purge
 destroys would evidence nothing about that purge.
 
-Neither is pruned and neither can be edited.
+Nobody can edit an entry in either, although
+[erasing a person](/admin/privacy-requests/) replaces their address in the
+entries already there. Your change log is kept for as long as your organisation
+uses Sigil, and only the operator audit log has a six-year limit.
 
 ## Subject access requests
 
@@ -366,7 +369,7 @@ with a button to grant it again. See
 | Change log | For as long as your organisation uses Sigil |
 | Record of the notices the agreements require Tophhie Cloud to send you, such as a breach notice or notice of a change to an agreement | For as long as your organisation uses Sigil. Holds what was sent, when, and to which addresses |
 | Record of the emails Sigil sends about your organisation's account | For as long as your organisation uses Sigil. Holds what each email was, when it was sent, to which addresses, and whether it was delivered. A copy of the email itself is kept for 90 days, so support can see what you were sent when you ask about it, and is then removed |
-| Operator audit log | Indefinite |
+| Operator audit log | Six years from each entry, then deleted by a nightly sweep |
 | Tophhie Cloud's own tenant, subscription and billing records, including the account record in its customer relationship management system | For as long as your organisation is a customer, then for up to six years afterwards for accounting and tax |
 | Individual signature requests and apply outcomes | 90 days, then purged by a nightly sweep |
 | Per-mailbox activity rollup and daily apply totals | For as long as your organisation uses Sigil |

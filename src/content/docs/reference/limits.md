@@ -95,7 +95,7 @@ See [assignment rules](/targeting/assignment-rules/).
 | Notes of Microsoft Graph asking Sigil to slow down | 30 days, then purged by a nightly sweep |
 | Signature copy kept on a person's device | 45 days from when it was last written. A compose renews it once it is more than a day old |
 | A refusal noted on a person's device | Ten minutes from the refused compose |
-| Operator audit log | Indefinite |
+| Operator audit log | Six years from each entry, then deleted by a nightly sweep |
 | Onboarding attempt records | Indefinite, and kept after a deprovision |
 | Sign-up diagnostics held on those records | 90 days, then cleared while the attempt stays |
 | Campaign tags on a sign-up | The `utm_` tags stay with the attempt. The Microsoft Advertising click id is cleared at 90 days with the diagnostics |

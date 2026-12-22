@@ -54,6 +54,7 @@ organisation.
 | An administrator editing a colleague's profile values | Yes |
 | A person editing their own profile values | No |
 | Changing an organisation-wide setting | Yes |
+| A change to which [IT provider manages your organisation](#provider-entries), including requests you approve or decline | Yes |
 | Accepting the [data processing agreement](/security/compliance/#data-processing-agreement) | Yes |
 | Adding, removing or losing a [branded link domain](/monitoring/branded-link-domain/), and buying or dropping the add-on behind it | Yes |
 | Anything Tophhie Cloud support did on your organisation | Yes |
@@ -300,6 +301,27 @@ actor on those is the system rather than a person, and the group is named on the
 entry. A refresh that changes nothing writes nothing, so the log stays quiet
 until a membership actually moves.
 
+## Provider entries
+
+Any change to which [IT provider](/partners/overview/) manages your organisation
+is logged as "Changed who manages the organisation". The Detail line says what
+happened and names the provider, for example "linked to" or "released by" with
+the provider's name after it.
+
+Tophhie Cloud can also link your organisation to a provider itself. It has to
+record the reference of the request it acted on, such as a ticket number, and
+that reference is kept on your entry too. To find it:
+
+1. Open Audit log in the portal sidebar, under Monitoring.
+2. Find the "Changed who manages the organisation" entry made by "Sigil
+   operator".
+3. Choose the text in its Detail column. The reference is under Details, beside
+   "instruction".
+4. If you don't recognise the request, email support@usesigil.app and quote the
+   reference.
+
+Links made before 21 December 2026 may not carry a reference.
+
 ## Where to read it in the portal
 
 The change log has a view of its own, under Monitoring, called Audit log.
@@ -533,7 +555,7 @@ than what administrators did.
 
 Operator actions taken by Tophhie Cloud staff appear in this log, as described
 above, and are additionally kept in an operator audit log that spans every
-organisation. That one is retained indefinitely and exportable, and it is what
+organisation. Each entry in that one is kept for six years, and it is what
 Tophhie Cloud reads rather than what you read. See
 [compliance](/security/compliance/).
 
