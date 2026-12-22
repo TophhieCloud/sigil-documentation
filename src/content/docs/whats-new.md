@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 6ed24fa2 -->
+<!-- last-portal-commit: 7ed07574 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-22T09:32:34Z -->
+<!-- last-flag-check: 2026-12-22T17:01:40Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -16,6 +16,11 @@ are available to every organisation.
 
 ### 22 December
 
+- **Attribute coverage shows the gaps that affect signatures.** The page now counts
+  an empty attribute as a gap only when that mailbox's own signature uses it, and
+  lists attributes no signature uses separately. A new By mailbox tab shows what
+  each mailbox is missing, and you can search and switch between people and shared
+  mailboxes. See [Attribute coverage](/monitoring/attribute-coverage/#what-counts-as-a-gap).
 - **Leave a provider whose subscription is inactive.** If your IT provider's own
   Sigil subscription lapses, your portal goes read-only, and that used to block
   removing the provider too. An Admin can now remove their access at any time and

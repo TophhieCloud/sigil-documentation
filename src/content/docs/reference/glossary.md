@@ -32,9 +32,9 @@ An ordered predicate that picks a template for a person by directory attribute o
 Entra group membership. See [assignment rules](/targeting/assignment-rules/).
 
 **Attribute coverage**
-A check of what share of your mailboxes have a value for each directory attribute
-a placeholder can use, so a design is not built around a field much of the
-directory leaves empty. See
+A check of which directory attributes your live signatures use and which mailboxes
+are missing them. It also shows how well filled in the unused attributes are, so
+a design is not built around a field much of the directory leaves empty. See
 [attribute coverage](/monitoring/attribute-coverage/).
 
 **Banner**

@@ -114,9 +114,10 @@ Only real directory attributes are checked. A mistyped placeholder, a derived
 helper such as `anyPhone`, and a field Sigil supplies itself such as
 `contactCardUrl` are not reported.
 
-[Attribute coverage](/monitoring/attribute-coverage/) in the portal is the fuller
-version of the same audit, and the place to go once the digest has told you there
-is something to look at.
+[Attribute coverage](/monitoring/attribute-coverage/) in the portal is the place to
+go once the digest has told you there is something to look at. It checks each
+mailbox against the signature your assignment rules give it, so its figures can
+differ from the digest's, and it lists the mailboxes affected.
 
 ## A healthy week still gets a digest
 

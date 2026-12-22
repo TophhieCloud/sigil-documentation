@@ -769,7 +769,7 @@ asking about it.
 | Report | Effect |
 | --- | --- |
 | The [never-applied list](/monitoring/activity/) | Excluded mailboxes are dropped |
-| [Attribute coverage](/monitoring/attribute-coverage/) | Dropped from the total. The API reports how many were dropped, but the page does not show the figure |
+| [Attribute coverage](/monitoring/attribute-coverage/) | Dropped from the total. The line under the page title shows how many |
 | The [health digest](/monitoring/health-digest/) | Dropped, since it reports on both of the above |
 
 The digest is the important one. Left in, it would email your administrators

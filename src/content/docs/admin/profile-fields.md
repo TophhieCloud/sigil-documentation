@@ -420,8 +420,8 @@ mechanism than the thing it governs, and it would put an administrator between a
 person and their own name.
 
 Profile fields do not appear in [attribute coverage](/monitoring/attribute-coverage/).
-That report measures how populated your Microsoft 365 directory is, and a field
-that was never in the directory would show as a permanent gap in it. Completion
+That report looks for gaps in your Microsoft 365 directory, and a field that was
+never in the directory would show as a permanent gap in it. Completion
 is reported on this page instead.
 
 Profile field definitions and the values people entered against them are included

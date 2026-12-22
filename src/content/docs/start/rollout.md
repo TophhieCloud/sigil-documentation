@@ -36,8 +36,8 @@ recreate the existing design so the change is invisible to recipients. Use the
 [HTML editor](/signatures/html-editor/) if you need exact control.
 
 Run [attribute coverage](/monitoring/attribute-coverage/) before you commit to a
-design. It shows which directory attributes are actually populated across your
-organisation. Designing a signature around `department` only to find a third of
+design. Attributes you haven't used yet are listed under Not used by any
+signature, with how many mailboxes have a value for each. Designing a signature around `department` only to find a third of
 the directory has none is an avoidable problem, and it is much cheaper to find
 now than after rollout.
 

@@ -1,16 +1,44 @@
 ---
 title: Attribute coverage
-description: See which directory attributes are actually populated across your organisation before you design a signature around one.
+description: See which directory attributes your live signatures use, which mailboxes are missing them, and how well filled in the rest are.
 sidebar:
   order: 2
 ---
 
-Attribute coverage audits your directory. For each attribute a signature can use,
-it shows how much of your organisation actually has a value.
+Attribute coverage audits your directory against your live signatures. For each
+attribute a signature uses, it shows which mailboxes have no value for it. It
+also shows how well filled in the attributes you don't use yet are, so you can
+check one before you design around it.
 
-Run it before you design, not after. A signature built around `department` looks
-fine in preview and falls apart in production if a third of the directory has
-none.
+A signature built around `department` looks fine in preview and falls apart in
+production if a third of the directory has none.
+
+## What counts as a gap
+
+A gap is an attribute that a mailbox's own signature uses and that is empty for
+that mailbox. An empty fax number is not a gap for somebody whose signature
+never prints one.
+
+Sigil works out which signatures each mailbox gets from your live
+[assignment rules](/targeting/assignment-rules/), the same way it does when
+somebody writes a message. It then collects the attributes used by:
+
+- the mailbox's new-message template and its reply template
+- the [compliance footer](/targeting/footers/), where the mailbox gets one
+- the [satisfaction survey](/monitoring/satisfaction-surveys/) question, where
+  the survey is shown
+
+Attributes used in the link of a [QR code](/signatures/designer/) count, and so
+does an attribute named only in a condition that shows or hides a section.
+
+Some details affect the figures:
+
+- Only live templates count. Drafts and scheduled versions do not.
+- Each mailbox is checked at its primary address. An alias can get a different
+  signature, and the page does not cover that.
+- The [sender fields](/signatures/placeholders/#sender) count against people
+  only. On a shared mailbox they are filled in from whoever pressed Send, so the
+  shared mailbox's own empty attribute is not a gap.
 
 ## What it covers
 
@@ -19,14 +47,12 @@ identity fields, the phone numbers, job title and department, company name,
 employee ID and employee type, the address components, the manager fields, and
 all fifteen extension attributes.
 
-Four kinds of placeholder are left out, because none has a populated or missing
+Three kinds of placeholder are left out, because none has a populated or missing
 state in the directory to score. The derived helpers `anyPhone`, `anyAddress`,
 `hasPhoto`, `onBehalfOf`, `isGroup` and `notGroup` are computed rather than
 stored. `contactCardUrl` is
 [supplied by Sigil](/signatures/contact-card/) rather than read from the
-directory. The [sender fields](/signatures/placeholders/#sender) describe whoever
-is composing rather than the mailbox being audited, so a gap in one is a gap in
-somebody else's record. And [profile fields](/admin/profile-fields/), the
+directory. And [profile fields](/admin/profile-fields/), the
 `{{custom.…}}` placeholders your colleagues fill in themselves, were never in
 Entra at all. Auditing any of them would report a permanent gap in something that
 was never this mailbox's attribute to hold.
@@ -52,14 +78,15 @@ organisation uses them.
 
 Three situations call for it.
 
-Before designing a template, to find out which attributes you can rely on.
+Before designing a template, to find out which attributes you can rely on. Look
+under Not used by any signature for the ones you haven't used yet.
 
 Before writing an [assignment rule](/targeting/assignment-rules/) that matches on
 an attribute, because a rule matching on `officeLocation` only reaches the people
 who have one.
 
-When a signature is missing a field for some people, to find out whether it is
-one person or a systemic gap.
+When a signature is missing a field for some people, to find out who else has the
+same gap.
 
 ### Running the audit
 
@@ -69,26 +96,73 @@ role, a custom role given Monitoring, or a partner role inside a managed client.
 
 1. Open Attribute coverage in the portal sidebar, under Directory.
 2. Choose Run audit. The button reads Running while the directory is walked.
-3. Read the table. Each row is one attribute, with Populated as a count out of
-   the total and Missing for as the number of mailboxes without a value. A row
-   with nothing missing shows the full count and a dash under Missing for.
+3. Choose which mailboxes to look at: People, Shared and unlicensed, or All. The
+   page opens on People, or on All if there are no people to show. The choice
+   changes the figures and both tabs.
 
-A message confirms how many mailboxes were audited and, where any were left
-out, how many external accounts were excluded.
+People are enabled accounts with a licence, the same test
+[billing](/admin/billing/) uses for a seat. Every other account is under Shared
+and unlicensed.
 
-### Finding which attribute is missing for one person
+A message confirms how many mailboxes were audited and, where any were left out,
+how many external accounts were excluded. The line under the page title shows how
+many mailboxes were checked, how many are excluded in Cost management, and when
+the audit ran.
 
-The view lists the gap per attribute rather than per person, so the answer
-comes from the export.
+The result stays in that browser tab while you use other pages in the portal.
+Reloading the page clears it.
 
-1. Run the audit as above.
-2. In the row for the attribute you are checking, choose Export (CSV). The
-   button only appears on rows with a gap.
-3. Open the download and look for the person's address. The file lists every
-   mailbox missing that attribute, one per row.
-4. Repeat for each attribute the template uses.
+### Reading the figures
 
-The file is named after the attribute, such as missing-department.csv.
+| Figure | What it means |
+| --- | --- |
+| Used attributes with gaps | How many of the attributes your signatures use are empty for at least one mailbox |
+| Mailboxes with gaps | How many mailboxes are missing at least one attribute their own signature uses |
+| Biggest gap | The used attribute missing for the most mailboxes |
+
+### Finding who is missing an attribute
+
+1. Run the audit and stay on the By attribute tab.
+2. Look under Used in your signatures. The biggest gaps come first. Each row
+   shows the share filled in, the count behind it, the number missing, and the
+   templates, footers or survey that use the attribute. The count is out of the
+   mailboxes whose signature uses that attribute, not the whole directory.
+3. Select a row marked missing to list the mailboxes with no value.
+4. To take the list away, choose Export (CSV). The file holds the mailboxes for
+   the filter you chose and is named after the attribute, such as
+   missing-department.csv.
+
+Use Search attributes to find one by its name in Sigil or by its attribute name,
+such as `officeLocation`.
+
+### Checking an attribute you don't use yet
+
+1. On the By attribute tab, open Not used by any signature at the bottom of the
+   list.
+2. Find the attribute. They are grouped as they are in the template editor.
+
+These rows count every mailbox in the filter. A gap here does not affect
+anyone's signature today.
+
+### Finding what one mailbox is missing
+
+1. Run the audit and choose the By mailbox tab.
+2. Enter part of the address in Search mailboxes, or read down the list. The
+   mailboxes with the most gaps come first.
+3. Read the labels beside the address. Each is an attribute that mailbox's own
+   signature uses and that is empty.
+
+A mailbox with no gaps is not listed. If you can't find somebody, check that the
+filter matches their mailbox type.
+
+### If Sigil can't read a group
+
+An assignment rule can match on an Entra group. If Sigil can't read one of those
+groups during the audit, it can't tell which signature each mailbox gets. The
+page then shows a warning and counts every mailbox against every attribute your
+signatures use, so the gaps can look bigger than they are. Run the audit again
+later. If the warning stays, check the groups named in your
+[assignment rules](/targeting/assignment-rules/).
 
 ## What to do about a gap
 
@@ -135,12 +209,10 @@ the more diligently you used cost management. In inclusion mode the same rule
 works the other way round: only the mailboxes on your list are counted, and
 everyone else is left out.
 
-Both are left out deliberately. When an audit finishes, the portal's message
-says how many mailboxes it audited and, where there were any, how many external
-accounts it left out. The number left out by cost management is not shown there.
-If the number of mailboxes looks lower than you expected, check the external
-count in that message, then compare against your
-[cost management](/admin/cost-management/) list.
+Both are left out deliberately. The line under the page title gives the number
+excluded in Cost management, and the message shown when an audit finishes gives
+the number of external accounts. If the number of mailboxes looks lower than you
+expected, check those two figures first.
 
 ## Why the count differs from your seat count
 
@@ -154,15 +226,15 @@ The two numbers answer different questions and are expected to differ.
 
 ## Having the gaps come to you
 
-The [health digest](/monitoring/health-digest/) reports the same gaps by email,
-narrowed to the attributes your default new-message and reply templates
-reference and to those missing on at least 10% of mailboxes. The one exception
-is the manager fields, which the digest currently reports as missing for
-everybody. The figures on this page are the right ones for those.
+The [health digest](/monitoring/health-digest/) reports gaps by email, but it
+counts them differently. It checks only the attributes your default new-message
+and reply templates use, counts them across all your mailboxes, and mentions an
+attribute only when it is missing on at least 10% of them. It also currently
+reports the manager fields as missing for everybody. The figures on this page
+are the right ones for those.
 
-That is the shorter question, answered without anybody opening the portal. This
-page is where you go once it has told you there is something to look at, because
-it covers every attribute rather than only the ones in use.
+This page follows your assignment rules, so its figures can differ from the
+digest's. Use the digest as the prompt and this page to find out who is affected.
 
 ## Who can run it
 

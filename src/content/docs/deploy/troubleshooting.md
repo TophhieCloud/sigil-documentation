@@ -304,8 +304,9 @@ too old to support nested app authentication will report as unsupported.
 ### Missing name, title or phone number
 
 The directory attribute is empty for that person. Run
-[attribute coverage](/monitoring/attribute-coverage/) to see how widespread the
-gap is, then either populate the directory or wrap the affected part of the
+[attribute coverage](/monitoring/attribute-coverage/#finding-what-one-mailbox-is-missing)
+and search the By mailbox tab for their address to see what is missing. The By
+attribute tab shows who else has the same gap. Then either populate the directory or wrap the affected part of the
 template in a [conditional section](/signatures/placeholders/#conditional-sections)
 so it disappears cleanly.
 
