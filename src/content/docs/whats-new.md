@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: b336a04f -->
+<!-- last-portal-commit: b6744ba0 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-22T09:03:13Z -->
+<!-- last-flag-check: 2026-12-22T09:07:14Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,18 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 22 December
+
+- **Leave a provider whose subscription is inactive.** If your IT provider's own
+  Sigil subscription lapses, your portal goes read-only, and that used to block
+  removing the provider too. An Admin can now remove their access at any time and
+  move your organisation back to its own subscription. See
+  [Partner access](/admin/settings/#partner-access).
+- **Answer a provider's request while your own subscription is inactive.** An Admin
+  can now approve or decline a provider's request to manage your organisation
+  after your trial has ended or your subscription has lapsed. See
+  [Taking over an existing tenant](/partners/clients/#taking-over-an-existing-tenant).
 
 ### 21 December
 

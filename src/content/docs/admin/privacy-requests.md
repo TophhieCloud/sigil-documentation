@@ -165,13 +165,22 @@ you the reference your change log now uses for the person, such as
 
 Two erasures are refused. You can't erase yourself, so ask another admin. And
 you can't erase your only admin, so make somebody else an admin first. The page
-says so under Erase this person's data, and the button stays greyed out.
+says so under Erase this person's data, and the button stays greyed out. Both
+checks cover all of the person's addresses, so typing an alias gets the same
+answer.
 
 If an [IT provider](/partners/overview/) manages your organisation, its staff
 can't erase any of your Admins either. Erasing someone starts by removing their
 access, and your Admins are the people who can end the arrangement with the
 provider. The page tells provider staff to ask one of your Admins, who can make
 the request themselves.
+
+Provider staff are also refused while Sigil can't read your directory, because it
+can't tell whose address they typed. They see "The organisation's directory can't
+be read, so we can't check whose address this is. Try again shortly, or ask one
+of their admins to make the request." Your own Admins can still erase somebody
+while that lasts. If the directory stays unreadable, check whether
+[consent has lapsed](/deploy/connect-your-organisation/#consent-has-lapsed).
 
 ### Excluding the mailbox as well
 
@@ -235,6 +244,10 @@ Nothing is marked as erased. On the Look up tab, the progress message says the
 erasure didn't finish and offers Try again. On the Erasure requests tab, its
 status reads Failed with a Retry button beside it. Either way, Sigil asks you to
 sign in again first.
+
+The rules on [who can't be erased](#erase-someones-data) are checked again when
+you retry. If the person is now your only Admin, for example, the retry is
+refused until you make somebody else an Admin.
 
 To see where it stopped, hover over the Failed status. A tooltip shows a short
 code naming the step that failed and why. It never includes the person's

@@ -244,6 +244,11 @@ signatures running. See
 [a client can end it too](/partners/clients/#a-client-can-end-it-too) for what
 happens next.
 
+You can do this even when your provider's own subscription is inactive and the
+rest of your portal is read-only. Your organisation goes back to direct billing,
+and [the grace period after leaving](/partners/clients/#the-grace-period-after-leaving)
+says how long you have to add a card.
+
 ## The Link domain tab
 
 Settings also has a Link domain tab, which holds the card for a

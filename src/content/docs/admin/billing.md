@@ -312,14 +312,20 @@ that cannot be dismissed, naming which of the reasons applies: a cancelled
 subscription, a trial that ended, dunning that ran out, a suspension, or a
 provider whose own subscription lapsed. Where there is something you can do about
 it, it links to Billing. A partner-managed organisation is told to contact its
-provider instead, because the card is not yours to fix.
+provider instead, because the card is not yours to fix. If you would rather not
+wait for them, an Admin can
+[remove the provider's access](/admin/settings/#partner-access) and move your
+organisation back to its own subscription.
 
 The portal also goes read-only at that point. Saving anything is refused rather
 than accepted into an organisation nobody is serving, so a cancelled organisation
 does not spend a fortnight editing templates that reach nobody. Billing itself
-stays open, which is the one thing that has to keep working. So does everything a
-managed service provider does for its clients, since an MSP's own organisation
-lapsing must not stop it running theirs.
+stays open, so you can put the payment right. These keep working too:
+
+- An Admin can remove a provider's access, or approve or decline a provider's
+  request to manage your organisation.
+- A managed service provider can carry on working for its clients, since an MSP's
+  own organisation lapsing must not stop it running theirs.
 
 ## Adding and managing a card
 

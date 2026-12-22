@@ -118,6 +118,10 @@ A pending invitation can be revoked before it is used.
 
 The link stops working at once.
 
+If your access is limited to some clients, the list shows the invitations you
+sent, and you can revoke only those. See
+[client scoping](/partners/roles/#client-scoping).
+
 An invitation is only honoured for an organisation that has genuinely granted
 consent. Microsoft's consent redirect names the tenant it came back for, and
 that name alone is not proof of anything, so Sigil checks the named tenant
@@ -146,9 +150,9 @@ the client's signatures work either way, and only who pays is left to settle.
 
 Open a client and choose Manage. The portal switches into that client's context.
 
-Owners, Admins and Technicians can, for the clients in their scope. The Clients
-list itself shows every client your firm manages, including any outside your own
-scope. Manage is where scope is checked.
+Owners, Admins and Technicians can, for the clients in their
+[scope](/partners/roles/#client-scoping). If you have a scope set, the Clients
+list shows only the clients in it.
 
 1. Open Clients in the portal sidebar.
 2. Choose Manage on the client's row.
@@ -205,7 +209,8 @@ erasing one person's data from [Privacy requests](/admin/privacy-requests/).
 When you erase somebody, the client's administrators get an email naming you and
 the reference their change log now uses for the person.
 
-You can't demote, remove or erase any of the client's own Admins. They are how
+You can't demote, remove or erase any of the client's own Admins, whichever of
+their addresses you use. They are how
 the client ends the arrangement with you, so only another of their Admins can
 take that access away. You can still invite people and manage everyone else on
 the client's [Users and roles](/admin/users-and-roles/) page. If one of the
@@ -350,6 +355,10 @@ either of these has changed in the meantime:
 
 Declining always works, whatever has changed.
 
+An organisation whose trial has ended or whose subscription is inactive can still
+approve or decline, even though the rest of its portal is
+[read-only](/admin/billing/#and-says-so-once-they-have-stopped).
+
 Approving it stops the organisation's own subscription before its seats move onto
 your bill, so nobody pays twice for the same month. If that step fails, the
 organisation is not moved onto your billing: it is told plainly that it is still
@@ -477,6 +486,10 @@ On their side it takes an Admin.
 2. On the Partner access card, which names your organisation, they choose
    Remove their access.
 3. They choose Remove access in the confirmation.
+
+This works even while your own subscription is inactive. The client's portal is
+read-only at that point, but removing your access is one of the few changes it
+still accepts.
 
 Once approved, the client no longer sees a card at the top of every page. The
 sidebar shows a Managed by chip with your organisation's name, and their audit
