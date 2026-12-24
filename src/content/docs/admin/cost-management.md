@@ -358,6 +358,19 @@ of groups excludes the people inside all of them. Members that are not people,
 such as devices and service principals, are ignored because they have no mailbox
 to exclude.
 
+#### Guests in a group
+
+Guests are skipped too, in both modes. A guest is somebody from another
+organisation who was invited into your directory. They have no mailbox in your
+organisation, so there is no signature to switch off and no seat to save. An
+invited account that holds a licence in your directory may have a mailbox, so
+Sigil treats it like any other member of the group.
+
+This means the Mailboxes count on a group's row can be lower than the number of
+members Entra shows for the same group. A guest that Sigil listed before it
+skipped them comes off at the group's next refresh. That lowers the count and
+writes nothing to the change log, because nobody's signature or seat changed.
+
 1. Open Cost management in the portal sidebar.
 2. Open the Groups tab and, under By Entra group, choose Exclude a group. In
    inclusion mode the button reads Include a group.
@@ -844,7 +857,8 @@ sound. Because membership tracks, a mailbox can lose its signature without
 anybody having touched Sigil at all: an edit to a group in Entra is enough. Each
 refresh that changes who is excluded therefore writes an entry naming the group,
 so the question resolves to "the Warehouse Staff group, on the 12th" rather than
-to nobody. A nightly refresh that changes nothing writes nothing, and the entries
+to nobody. A nightly refresh that changes nothing writes nothing, and neither does
+one that only drops [guests](#guests-in-a-group) from the list. The entries
 it does write are recorded against the system, since no person at your
 organisation did anything that day.
 

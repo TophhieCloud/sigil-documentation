@@ -58,7 +58,9 @@ The addresses of any mailboxes excluded from Sigil, with the note an
 administrator wrote against each and who excluded it. Where a whole Entra group
 is excluded, that means the group's identity and the addresses of its members,
 which Sigil holds rather than resolves on demand so that a bill never depends on
-a directory call succeeding. See [cost management](/admin/cost-management/).
+a directory call succeeding. Guests in the group are
+[left out](/admin/cost-management/#guests-in-a-group), unless they hold a licence
+in your directory. See [cost management](/admin/cost-management/).
 
 Telemetry metadata about signature requests and apply outcomes.
 

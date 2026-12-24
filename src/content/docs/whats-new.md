@@ -3,9 +3,9 @@ title: What's new
 description: Recent changes to Sigil that admins, partners and mailbox users can see, newest first.
 ---
 
-<!-- last-portal-commit: 0941f70d -->
+<!-- last-portal-commit: 8885f8e7 -->
 <!-- last-addin-commit: 98b46f0 -->
-<!-- last-flag-check: 2026-12-24T09:02:13Z -->
+<!-- last-flag-check: 2026-12-24T11:01:46Z -->
 
 This page lists changes to Sigil that you can see or need to know about, newest
 first. Each entry is dated by the day the change reached Sigil and links to the
@@ -13,6 +13,14 @@ page that covers it in full. Features still in testing are left off until they
 are available to every organisation.
 
 ## December 2026
+
+### 24 December
+
+- **Guests in a group are left out of cost management.** When you exclude or
+  include an Entra group, Sigil now skips guests who hold no licence in your
+  directory, because they have no mailbox to sign for. A group's mailbox count
+  may drop at its next refresh. Nobody's signature or seat changes. See
+  [Guests in a group](/admin/cost-management/#guests-in-a-group).
 
 ### 22 December
 
