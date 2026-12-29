@@ -385,8 +385,10 @@ with a button to grant it again. See
 Deprovisioning a tenant purges all of it except the onboarding attempt records
 and the diagnostics on them, which describe an attempt to connect rather than a
 live organisation, the operator audit log, a managed service provider's own
-event history, and the product update opt-outs, which belong to a person
-rather than to an organisation. That includes every row above marked "for as
+event history, the billing records, and the product update opt-outs, which belong
+to a person rather than to an organisation. The billing records include your
+seat history and any credits you were given, both deleted six years after the
+purge. That includes every row above marked "for as
 long as your organisation uses Sigil": the change log, activity rollups and
 daily totals have no expiry of their own, and go when the organisation does. A
 sign-in recorded before an organisation connected is purged with that

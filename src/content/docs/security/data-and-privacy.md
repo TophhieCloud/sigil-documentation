@@ -568,15 +568,21 @@ Deprovisioning a tenant cancels billing and purges every record, asset and cache
 entry belonging to it, including the support notes staff have written about it.
 It is destructive and irreversible.
 
-Two things deliberately outlive it. The record of your original attempt to
+Five things deliberately outlive it. The record of your original attempt to
 connect, described under what Sigil stores, is kept, because it describes an
 onboarding rather than a live organisation, and many of its entries belong to
 attempts that never became tenants at all. If you were a partner's client, the
 partner's own event history keeps its record of your account being linked and
-released, because that history belongs to them. And Tophhie Cloud's operator
+released, because that history belongs to them. Tophhie Cloud's operator
 audit log keeps its record of any action its staff took on your organisation,
 because the record of a purge has to survive the purge. Your own copy of those
 entries, in your change log, is purged with everything else.
+
+The other two are billing records. Sigil keeps your
+[seat history](/admin/billing/#seat-history), which holds daily mailbox counts
+and the quantity billed, but no names or addresses. It also keeps the record of
+any credits or credit notes you were given: the amount, the reason and who
+agreed it. Both are deleted by a nightly sweep six years after the purge.
 
 That operator record keeps what was done, when, by which member of Tophhie Cloud
 staff, and to which organisation by its internal reference. It does not keep your
@@ -585,7 +591,7 @@ replaces even that, so nothing in the record points back to a person in
 your organisation. Your organisation's name is not stored in it either. The
 operator log is deleted six years after each entry.
 
-Those three are the whole list, and it is enforced rather than promised. Every
+Those five are the whole list, and it is enforced rather than promised. Every
 place Sigil stores something against an organisation is either purged or named as
 a deliberate exception, and an automated check refuses any new storage that is
 neither. A list of what to delete that nothing verifies is a list that quietly
